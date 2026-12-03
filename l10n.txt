@@ -1,0 +1,3207 @@
+﻿dart.exe : Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+所在位置 行:1 字符: 354
++ ... he\flutter_tools.snapshot'; & $dart $snap test test/l10n 2>&1 | Out-F ...
++                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flutter assets ...st this source!:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 99.0.0 (111.0.0 available)
+  analyzer 12.1.0 (14.7.0 available)
+  cli_util 0.5.2 (0.6.2 available)
+  coverage 1.15.1 (1.16.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  dart_style 3.1.8 (3.1.14 available)
+  device_info_plus 12.3.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  flutter_secure_storage 10.3.4 (11.2.0 available)
+  flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+  flutter_secure_storage_windows 4.1.0 (4.2.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  melos 7.8.2 (8.10.1 available)
+  package_config 2.2.0 (3.0.0 available)
+  package_info_plus 8.3.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  pigeon 27.3.0 (30.0.4 available)
+  pub_updater 0.5.0 (0.6.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  test 1.31.1 (1.33.0 available)
+  test_api 0.7.12 (0.7.15 available)
+  test_core 0.6.18 (0.6.21 available)
+  win32 5.15.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+Got dependencies!
+26 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart
+00:00 +0: C:/7277work/其它/aiMusic/test/l10n/localized_formats_test.dart: percent uses locale spacing, sign order, and fractional input
+00:00 +1: C:/7277work/其它/aiMusic/test/l10n/localized_formats_test.dart: media durations do not wrap, use locale digits, and handle invalid input
+00:00 +2: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: (setUpAll)
+00:00 +2: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: all 13 target locales have complete resources
+00:00 +3: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_de.arb: keys, ICU, types, and descriptions
+00:00 +4: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_en.arb: keys, ICU, types, and descriptions
+00:00 +5: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_es.arb: keys, ICU, types, and descriptions
+00:00 +6: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_fr.arb: keys, ICU, types, and descriptions
+00:01 +7: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_hi.arb: keys, ICU, types, and descriptions
+00:01 +8: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_id.arb: keys, ICU, types, and descriptions
+00:01 +9: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_ja.arb: keys, ICU, types, and descriptions
+00:01 +10: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_ko.arb: keys, ICU, types, and descriptions
+00:01 +11: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_pt_BR.arb: keys, ICU, types, and descriptions
+00:01 +12: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_tr.arb: keys, ICU, types, and descriptions
+00:01 +13: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_vi.arb: keys, ICU, types, and descriptions
+00:01 +14: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_zh_Hans.arb: keys, ICU, types, and descriptions
+00:01 +15: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_zh_Hant.arb: keys, ICU, types, and descriptions
+00:01 +16: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: German resources stay within the approved length budget
+00:01 +16 -1: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: German resources stay within the approved length budget [E]
+  Expected: a value less than or equal to <11.2>
+    Actual: <12>
+     Which: is not a value less than or equal to <11.2>
+  benchMood
+  
+  package:matcher                                     expect
+  package:flutter_test/src/widget_tester.dart 473:18  expect
+  test\l10n\arb_completeness_test.dart 103:7          main.<fn>
+  
+00:01 +16 -1: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: en loads and formats counts, dates, prices, and notifications
+00:02 +17 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +18 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +19 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +20 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +21 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +22 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +23 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +24 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +25 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +26 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +27 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +28 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +29 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:02 +30 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:03 +31 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:03 +32 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:05 +32 -1: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: de language settings and picker on small phone at 1.0
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 477ef437-084d-4378-acdb-9b1983ebe243
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192968
+[http]     X-Nonce: eb8b2a5f-a7f8-4068-8240-70589db60927
+[http]     X-App-Signature: 9c3564b3a3158610fae515180ae147e27bcdfaaa04e7cf05a3c80994a728df4c
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 477ef437-084d-4378-acdb-9b1983ebe243
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192969
+[http]     X-Nonce: a55a9c78-76cb-417f-a486-e9c998cd473d
+[http]     X-App-Signature: d2b3d9ff8439dcc4d835818b3e31f37efd8eb48eb15b9a889d26a01c23911207
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:05 +32 -1: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 06233bd9-b805-458d-a99d-84e1074f5f07
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192969
+[http]     X-Nonce: 279121fd-846a-4c26-b71c-779ea1099e0e
+[http]     X-App-Signature: 3389fe765aa4a95e1078b2553459cc7da8bc5bc934111c97b3f60533578deb93
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 06233bd9-b805-458d-a99d-84e1074f5f07
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ja
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192969
+[http]     X-Nonce: 0ec2ba83-b0b7-4d5b-9286-a3cd70d0992b
+[http]     X-App-Signature: 756a99ffdd6405f0b9838a002eb0447905f5a3521c497a4cf99077a0a3e3572b
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:06 +33 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:06 +34 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:07 +34 -1: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: de language settings and picker on small phone at 3.1176470588235294
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 3ddc97b5-4392-4237-a9d7-ec272d601900
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192970
+[http]     X-Nonce: 7a74c474-a41f-43a6-bd64-de0f92b5a38e
+[http]     X-App-Signature: 7d94a79b3e3341a403df94d4fbf4d9b329ec8b80c21d79c97ba5f7a3bbcb2c96
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 3ddc97b5-4392-4237-a9d7-ec272d601900
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192970
+[http]     X-Nonce: 125ae605-fa4a-4380-b30a-5e417a895e39
+[http]     X-App-Signature: b90fa8e200e7c1777ba91e8846ba4df1a5b4a8feb6c26328014fb1d2d547bcd8
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:07 +34 -1: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: en selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 97986dd7-f476-4564-a90a-b70acbdbd75a
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192970
+[http]     X-Nonce: 63926a8a-25d7-4476-9d07-0c779bb93a7a
+[http]     X-App-Signature: 77926b0ea5bb5aa85d70978ad86ca78d7bbb9fe0c2151d82b2d84973f547892e
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:07 +35 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:08 +35 -1: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: hi language settings and picker on small phone at 1.0
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: c46f1da9-beee-40c0-ac4b-04e1fb867cf0
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: hi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192971
+[http]     X-Nonce: aa9dda35-a7b5-4dee-9e3c-1f78687a69b3
+[http]     X-App-Signature: b8c4599c928c857d64e7a4a8c9d0b5720a163ec67fdad8beff55a805f283fad2
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: c46f1da9-beee-40c0-ac4b-04e1fb867cf0
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: hi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192971
+[http]     X-Nonce: 17c8f6af-359a-4bdf-a121-a15359a403a0
+[http]     X-App-Signature: 2a2a99d60cff5bfa21511db1ca6ae533533aa9cb9b4e896ee1da98105600ce0d
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:08 +36 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+00:08 +36 -1: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: hi language settings and picker on small phone at 3.1176470588235294
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e9c47a2c-e65a-4350-a3ba-6b09bea45d3f
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: hi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192972
+[http]     X-Nonce: 5f44c32d-7082-45e0-99b8-a7a72f445517
+[http]     X-App-Signature: cb892cd1e0a983a20df63bd60fb2168e267c738bddc345885b2c4875a925564b
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e9c47a2c-e65a-4350-a3ba-6b09bea45d3f
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: hi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192972
+[http]     X-Nonce: 76235baa-64af-46bc-abb4-17e436e9c603
+[http]     X-App-Signature: c26febc5bd822f7c881fc31308e902ffda18e7bde1716b00998d8da4190ac2e2
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:09 +36 -1: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/de_P01.png": Pixel test failed, 89.48%, 2829379px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +36 -2: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: en selection changes the real locale and persists
+00:09 +36 -2: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: de P01 golden and layout
+  
+00:09 +37 -2: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: en selection changes the real locale and persists
+00:09 +37 -2: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: vi language settings and picker on small phone at 1.0
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 0b12a422-f986-4956-a4d6-27dba92769ae
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: vi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192973
+[http]     X-Nonce: 80a547cd-3a80-4ec1-ad3a-3a35a53860b6
+[http]     X-App-Signature: 6187ac7412b07a1eb7a0c7eb2428442b94f92f843ce9cb9e3098b8c3ccd1b9bc
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 0b12a422-f986-4956-a4d6-27dba92769ae
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: vi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192973
+[http]     X-Nonce: 28dea323-72e6-469c-a02a-96dc8ffff00c
+00:09 +37 -2: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: en selection changes the real locale and persists
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiration": [
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  en selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +37 -2: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: vi language settings and picker on small phone at 1.0
+[http]     X-App-Signature: 6af1c7984712c4666917cff1e439782bfa7dfc25fbbb92a751ac7eefa4d0ddfb
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:10 +37 -3: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations golden and layout
+00:10 +37 -3: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: en selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: en selection changes the real locale and persists
+  
+00:10 +37 -3: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 6c3787cb-28ca-45a5-aa90-515d5ca9fe82
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192973
+[http]     X-Nonce: 00491f1f-68cb-4c7b-8cc7-611d553053f3
+[http]     X-App-Signature: 4169b273e4a994ab2841ca55059e34ae360e266dbe3f14144ac46402086b4d52
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:10 +38 -3: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations golden and layout
+00:10 +38 -3: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: vi language settings and picker on small phone at 3.1176470588235294
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 2af3dbdf-23fe-4b8a-b51f-7da689a28c71
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: vi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192974
+[http]     X-Nonce: c413274a-e7ca-4b01-b332-6adf92180352
+[http]     X-App-Signature: 37b1f576f6987879e1d0c5437a13fbbe8b468e9e448b87e6d827ff788cdbfd3c
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 2af3dbdf-23fe-4b8a-b51f-7da689a28c71
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: vi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192974
+[http]     X-Nonce: cdfdc022-c45b-45e0-af61-f4a46aa8b989
+[http]     X-App-Signature: b2f5a3f0baf9c5ff0150b77a14176b9f48b58c7e8e6f32cb81066386e58290d6
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:10 +38 -3: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists
+[http] → POST /app/init
+00:10 +38 -3: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'tile.weather_report'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      _walkInspirationGrid (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:89:3)
+<asynchronous suspension>
+#5      _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:32:38)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:112:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart line 89
+The test description was:
+  de P01-inspirations golden and layout
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +38 -4: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists
+00:10 +38 -4: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: de P01-inspirations golden and layout
+  
+00:11 +38 -4: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists
+[http]     content-type: application/json
+[http]     X-Device-ID: 6c3787cb-28ca-45a5-aa90-515d5ca9fe82
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: zh-Hans
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192974
+[http]     X-Nonce: 5e7b86c6-e3bb-4652-aa43-19422fde6488
+[http]     X-App-Signature: 964a81e290617a589c347c0438f2006b9cd873fe4261a2b9779223c73e203bef
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:11 +39 -4: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists
+00:11 +39 -4: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: de settings language group and picker goldens
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 38f2b8ad-7ec4-4248-8aa8-8606388ab1c7
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192975
+[http]     X-Nonce: 8d710f65-c84d-4e71-a724-238d12f8f989
+[http]     X-App-Signature: e3167ad404112eb135b0a695afd20d6c7b94c9a8b44c1f08d2915397b1857a00
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 38f2b8ad-7ec4-4248-8aa8-8606388ab1c7
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192975
+[http]     X-Nonce: b7072d33-6190-4912-8932-bb8c6c596047
+[http]     X-App-Signature: f486425b7e80be24307c002f981c34b01485e237d1c24bdcaa2629d85890c937
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:12 +39 -4: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P03 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:30:3)
+<asynchronous suspension>
+#14     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:112:9)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  de P03 golden and layout
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +39 -5: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists
+00:12 +39 -5: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P03 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: de P03 golden and layout
+  
+00:13 +39 -5: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "灵感": [
+            Text("灵感", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137, blue:
+0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height: 1.2x,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("灵感", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314, blue:
+0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto Sans
+Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5, weight:
+600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  zh-Hans selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +39 -6: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: de settings language group and picker goldens
+00:13 +39 -6: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: zh-Hans selection changes the real locale and persists
+  
+00:13 +39 -6: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hant selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 32c696d1-c722-4d89-b18e-ac23ecab9e26
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192976
+[http]     X-Nonce: 8e3be206-1a43-4b81-a1c1-38400082dacd
+[http]     X-App-Signature: 70a1a083cbbf2be949f784ec7a8da000bc6a341c95b39161c8f0789d766bb710
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 32c696d1-c722-4d89-b18e-ac23ecab9e26
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: zh-Hant
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192977
+[http]     X-Nonce: 8180e9ae-8066-4836-8bb4-b331a74fb8ff
+[http]     X-App-Signature: c915b5715b46f8c4c6888d29c7bec10705dda65ddd6a8e09fe21838ddfbc5a81
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "靈感": [
+            Text("靈感", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137, blue:
+0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height: 1.2x,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("靈感", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314, blue:
+0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto Sans
+Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5, weight:
+600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  zh-Hant selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +39 -7: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: de settings language group and picker goldens
+00:15 +39 -7: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hant selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: zh-Hant selection changes the real locale and persists
+  
+00:15 +39 -7: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ja selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 04e5fff6-0e39-4061-8e86-8554b7c15da8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192979
+[http]     X-Nonce: 9e8c0732-defe-40cc-8dbd-3ae3ad01b914
+[http]     X-App-Signature: 20cf84a155bc399de6ee08769e297d4dc61a678435a87d5e22aad3296b33688d
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:15 +39 -7: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: de settings language group and picker goldens
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<Golden "../goldens/l10n/de_settings_language.png": Pixel test failed,
+95.46%, 3018438px diff detected.
+          Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures>
+
+When the exception was thrown, this was the stack:
+#4      checkRows (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/settings_language_layout_test.dart:15:3)
+#5      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/settings_language_layout_test.dart:145:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/settings_language_layout_test.dart line 15
+The test description was:
+  de settings language group and picker goldens
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +39 -8: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P08 golden and layout
+00:15 +39 -8: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: de settings language group and picker goldens [E]
+  Test failed. See exception logs above.
+  The test description was: de settings language group and picker goldens
+  
+00:15 +39 -8: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P08 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/de_P08.png": Pixel test failed, 99.52%, 3146953px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +39 -9: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ja selection changes the real locale and persists
+00:15 +39 -9: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P08 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: de P08 golden and layout
+  
+00:15 +39 -9: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ja selection changes the real locale and persists
+[http] → POST /app/init
+00:15 +39 -9: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: hi settings language group and picker goldens
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 2c346d9e-f78f-4c71-ac94-d022203106e9
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+00:15 +39 -9: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ja selection changes the real locale and persists
+[http]     content-type: application/json
+[http]     X-Device-ID: 04e5fff6-0e39-4061-8e86-8554b7c15da8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ja
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192979
+[http]     X-Nonce: d27587ad-bbed-4dc2-a0f6-48241455825e
+[http]     X-App-Signature: 498604d3d71627e0d4f2d10bab98346254f3e08ecb584a93e009ec0b536d63e7
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:15 +39 -9: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: hi settings language group and picker goldens
+[http]     X-Device-Model: iPhone
+[http]     X-Language: hi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192979
+[http]     X-Nonce: 7b1d4ca5-8f75-454d-b928-3b5797ef3b38
+[http]     X-App-Signature: a6bcd0751dbdc0810319d6abf303d70b868f25391e9b8a235a0fc9551d783270
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 2c346d9e-f78f-4c71-ac94-d022203106e9
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: hi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192979
+[http]     X-Nonce: 249841ab-dc23-4363-85f3-472dd7a78da5
+[http]     X-App-Signature: 6fb0ba9674902546f18c2c00e1b85339ac04bb8dd6c7f12238d0da2a0cec8e3d
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:17 +39 -9: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ja selection changes the real locale and persists
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "インスピレーション": [
+            Text("インスピレーション", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("インスピレーション", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  ja selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +39 -10: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: hi settings language group and picker goldens
+00:17 +39 -10: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ja selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: ja selection changes the real locale and persists
+  
+00:17 +39 -10: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ko selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: ad04447e-ee66-45f2-8e98-c5e70f407154
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192981
+[http]     X-Nonce: d752f02e-7795-4fc9-9c71-b4d26b1309ab
+[http]     X-App-Signature: a4f05f9f0f5917f3b63ff7458cb2e4d284902a22324feae9c8d21f1dcc18f626
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: ad04447e-ee66-45f2-8e98-c5e70f407154
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ko
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192981
+[http]     X-Nonce: 6cf27a64-3f28-45c8-983a-e0d0cbd49114
+[http]     X-App-Signature: ea93c80dc622d65825b1f6cdf099018ed11887e2b4db3fa5c0e167f36792c1b5
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:18 +39 -10: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P20 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/de_P20.png": Pixel test failed, 96.87%, 3063214px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +39 -11: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: hi settings language group and picker goldens
+00:18 +39 -11: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P20 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: de P20 golden and layout
+  
+00:19 +39 -11: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: hi settings language group and picker goldens
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: FlutterError:<Golden "../goldens/l10n/hi_settings_language.png": Pixel test failed,
+96.04%, 3036862px diff detected.
+          Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures>
+
+When the exception was thrown, this was the stack:
+#4      checkRows (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/settings_language_layout_test.dart:15:3)
+#5      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/settings_language_layout_test.dart:145:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/settings_language_layout_test.dart line 15
+The test description was:
+  hi settings language group and picker goldens
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +39 -12: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ko selection changes the real locale and persists
+00:19 +39 -12: C:/7277work/其它/aiMusic/test/l10n/settings_language_layout_test.dart: hi settings language group and picker goldens [E]
+  Test failed. See exception logs above.
+  The test description was: hi settings language group and picker goldens
+  
+00:19 +39 -12: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ko selection changes the real locale and persists
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "영감": [
+            Text("영감", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137, blue:
+0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height: 1.2x,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("영감", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314, blue:
+0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto Sans
+Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5, weight:
+600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  ko selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +39 -13: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P05 golden and layout
+00:19 +39 -13: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ko selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: ko selection changes the real locale and persists
+  
+00:20 +39 -13: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: de selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: d6acc1cf-7a13-4182-bec4-38a69df1af5c
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192983
+[http]     X-Nonce: 235cfe24-f549-42c0-b008-593b5b09b1c1
+[http]     X-App-Signature: c36c0f33da8a855df8fbd28084a5da1fae5b783dd5ff60dd015cfcc86e8c20c2
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: d6acc1cf-7a13-4182-bec4-38a69df1af5c
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192984
+[http]     X-Nonce: 9c3289ac-ff85-43c6-b0f4-1ada8c6b54ac
+[http]     X-App-Signature: 806238082cd2c4fb0728d6a69bc456d8771eeb838d66c435aaff7e8c38302b4f
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:21 +39 -13: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P05 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/de_P05.png": Pixel test failed, 77.96%, 2465127px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +39 -14: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: de selection changes the real locale and persists
+00:21 +39 -14: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P05 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: de P05 golden and layout
+  
+00:21 +39 -14: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: de selection changes the real locale and persists
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiration": [
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  de selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +39 -15: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P24 golden and layout
+00:21 +39 -15: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: de selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: de selection changes the real locale and persists
+  
+00:21 +39 -15: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: fr selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e6a6a04d-7008-4711-ac28-7b89eeabdafc
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192985
+[http]     X-Nonce: 8047b0b3-f32d-4716-b889-169290c13574
+[http]     X-App-Signature: acbf95e6895fcfad591d3a82a28ae59236b1086538247549dba8c341536b1ef8
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e6a6a04d-7008-4711-ac28-7b89eeabdafc
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: fr
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192985
+[http]     X-Nonce: c22425fe-8d2a-4e7f-98b9-5d1cb59be228
+[http]     X-App-Signature: 515cbefc1c750069c40dfebfe987ab3151a2f839c82062c35646ab4ae524d48a
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiration": [
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  fr selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +39 -16: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P24 golden and layout
+00:23 +39 -16: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: fr selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: fr selection changes the real locale and persists
+  
+00:23 +39 -16: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: es selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 732a77ae-893d-40ca-8586-13ced0f3100a
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192986
+[http]     X-Nonce: 07bae58a-562b-49ac-a27c-9b8ffe986d68
+[http]     X-App-Signature: 53bafca609289b41a4a0ea5e29eab96862d2a8657d4fd972023e851a616abe13
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:23 +39 -16: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P24 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/de_P24.png": Pixel test failed, 94.14%, 2976708px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +39 -17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: es selection changes the real locale and persists
+00:23 +39 -17: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P24 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: de P24 golden and layout
+  
+00:23 +39 -17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: es selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 732a77ae-893d-40ca-8586-13ced0f3100a
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: es
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192987
+[http]     X-Nonce: 230630a7-4a90-4f7f-bf3c-e05ec3c52cf6
+[http]     X-App-Signature: e572aeaca30fa67815d6fe8818e6e6ff6832dd02dee9161e516b4b7bbc53a5d7
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:24 +39 -17: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P08 lower content golden
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 706b1bc4-f015-4115-9677-5f257ef8c04a
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192987
+[http]     X-Nonce: 71dff0b9-39fd-482b-85ec-ace7d3e0742e
+[http]     X-App-Signature: 461615b18e84636bfe12aea3471a99b051c57be4adda7bf1fd5cf5f3ee510cc0
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:25 +39 -17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: es selection changes the real locale and persists
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiración": [
+            Text("Inspiración", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiración", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  es selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:25 +39 -18: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P08 lower content golden
+00:25 +39 -18: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: es selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: es selection changes the real locale and persists
+  
+00:25 +39 -18: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: pt-BR selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 7a13b56c-e223-4a25-a5d8-18ab70623c3e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192988
+[http]     X-Nonce: 673275da-5a19-4d64-b258-2ee762ae7998
+[http]     X-App-Signature: 05f9a35926559c93be723034bf9584eb01cead8c08594f6914a4ef0de0073619
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 7a13b56c-e223-4a25-a5d8-18ab70623c3e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: pt-BR
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192989
+[http]     X-Nonce: 83081959-adde-4893-8c0d-2f96ca2aea03
+[http]     X-App-Signature: 1b871ac77e0bcb65f0d17c7dc257e57b358648a206af941cbb7760da36ea7ff3
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:26 +39 -18: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P08 lower content golden
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/de_P08_bottom.png": Pixel test failed, 99.40%, 3143025px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:123:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +39 -19: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: pt-BR selection changes the real locale and persists
+00:26 +39 -19: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P08 lower content golden [E]
+  Test failed. See exception logs above.
+  The test description was: de P08 lower content golden
+  
+Warning: At least one test in this suite creates an HttpClient. When running a test suite that uses
+TestWidgetsFlutterBinding, all HTTP requests will return status code 400, and no network request
+will actually be made. Any test expecting a real network connection and status code will fail.
+To test code that needs an HttpClient, provide your own HttpClient implementation to the code under
+test, so that your test can consistently provide a testable response to the code under test.
+00:26 +39 -19: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: pt-BR selection changes the real locale and persists
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiração": [
+            Text("Inspiração", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiração", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  pt-BR selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +39 -20: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P20 lower content golden
+00:26 +39 -20: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: pt-BR selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: pt-BR selection changes the real locale and persists
+  
+00:26 +39 -20: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: hi selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 2aa19d8a-81cd-49a5-b615-5d58c547dfa9
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192990
+[http]     X-Nonce: 3397599f-3ca7-48e9-ba4e-53bb247e71a6
+[http]     X-App-Signature: 48a055049eb92e93f1f8c699f0bb8c936884e84f4b99f21481956c532269d606
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 2aa19d8a-81cd-49a5-b615-5d58c547dfa9
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: hi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192990
+[http]     X-Nonce: 4c72816e-1387-4b09-93e3-e4b93bf53684
+[http]     X-App-Signature: 464e0e29d36170c373bed04b7b0418ce39d764f41e47256365bd1e38fdb4edef
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "प्रेरणा": [
+            Text("प्रेरणा", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("प्रेरणा", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  hi selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:28 +39 -21: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P20 lower content golden
+00:28 +39 -21: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: hi selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: hi selection changes the real locale and persists
+  
+00:28 +39 -21: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: id selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: bc2eff52-ebc5-400f-a0dc-efa7da75151e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192992
+[http]     X-Nonce: 281e13f1-1b6a-43a7-a0fa-f1921c073786
+[http]     X-App-Signature: afa7bd971006d0bb8cfab8c2b98ac3597e2ceeb448622790e1a116dad3bdf304
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: bc2eff52-ebc5-400f-a0dc-efa7da75151e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: id
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192992
+[http]     X-Nonce: 911a0965-66e5-4456-b147-b88c0de87901
+[http]     X-App-Signature: c33a739aeac883aca28f706d91f9224f573398e933f42fb4c51649ee3b4a31c0
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:28 +39 -21: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P20 lower content golden
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/de_P20_bottom.png": Pixel test failed, 96.76%, 3059792px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:123:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:28 +39 -22: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: id selection changes the real locale and persists
+00:28 +39 -22: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P20 lower content golden [E]
+  Test failed. See exception logs above.
+  The test description was: de P20 lower content golden
+  
+00:29 +39 -22: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: id selection changes the real locale and persists
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspirasi": [
+            Text("Inspirasi", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspirasi", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  id selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:29 +39 -23: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01 golden and layout
+00:29 +39 -23: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: id selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: id selection changes the real locale and persists
+  
+00:30 +39 -23: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: vi selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 4dcfa103-0260-4d1e-a3c9-4e6e1900f053
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192993
+[http]     X-Nonce: b4aba6be-9549-4c21-be0c-6a7335a96f17
+[http]     X-App-Signature: 18a9d15ca08a2153e463e3e92c6e7b2cb487bfc0a7aa9f48debebdf99f4bf95c
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 4dcfa103-0260-4d1e-a3c9-4e6e1900f053
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: vi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192994
+[http]     X-Nonce: 433db0de-6cf2-41b7-b7a7-5069162f4f25
+[http]     X-App-Signature: 9142fd024c86241dc702f7d6ba6a612323a6422d266d9730baf4cf0756352343
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Cảm hứng": [
+            Text("Cảm hứng", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Cảm hứng", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  vi selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:31 +39 -24: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01 golden and layout
+00:31 +39 -24: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: vi selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: vi selection changes the real locale and persists
+  
+00:31 +39 -24: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: tr selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 6044e28b-564a-4c7a-8570-6068ecf3737d
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192995
+[http]     X-Nonce: 70e0cc07-2824-416a-9bca-a99f5524464e
+[http]     X-App-Signature: bf429018185900cf6eb77ef0a16a1f36c076bc594a91fe6f0b2e03557ac5623b
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 6044e28b-564a-4c7a-8570-6068ecf3737d
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: tr
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192995
+[http]     X-Nonce: ca518fbf-9f26-434a-be81-179310a57e95
+[http]     X-App-Signature: 1b5d6328437cf82abcc84eee8357c592d7bf7e23d8d0f41275ace6d1e4855451
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:32 +39 -24: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/hi_P01.png": Pixel test failed, 90.28%, 2854905px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:32 +39 -25: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: tr selection changes the real locale and persists
+00:32 +39 -25: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: hi P01 golden and layout
+  
+00:33 +39 -25: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: tr selection changes the real locale and persists
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "İlham": [
+            Text("İlham", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("İlham", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  tr selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:33 +39 -26: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01-inspirations golden and layout
+00:33 +39 -26: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: tr selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: tr selection changes the real locale and persists
+  
+00:33 +39 -26: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: system changes only apply in follow-system mode
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 86603401-7447-4190-bd49-68350fb17113
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192996
+[http]     X-Nonce: c94d7fbd-38fb-43cb-9ee8-543097b9478b
+[http]     X-App-Signature: 7a66a0694460ae9a5428cd9e8c2a144dd2ac2bb4694813314cbd0b90c1a65487
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 86603401-7447-4190-bd49-68350fb17113
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ja
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192997
+[http]     X-Nonce: 81f12d37-a502-4e4b-8580-b37069c05ac2
+[http]     X-App-Signature: 70f20820acb2f7949c3b0e836418595cd05883f944ba529bea054c3b80cca969
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:33 +39 -26: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01-inspirations golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'tile.weather_report'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      _walkInspirationGrid (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:89:3)
+<asynchronous suspension>
+#5      _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:32:38)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:112:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart line 89
+The test description was:
+  hi P01-inspirations golden and layout
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:33 +39 -27: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: system changes only apply in follow-system mode
+00:33 +39 -27: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01-inspirations golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: hi P01-inspirations golden and layout
+  
+00:34 +39 -27: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: system changes only apply in follow-system mode
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 86603401-7447-4190-bd49-68350fb17113
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192997
+[http]     X-Nonce: 7be23fbd-de36-4832-b8da-ae39ace5e2a6
+[http]     X-App-Signature: afb8ad3c9f5849927350f2d2742bd791ed78ea2363b6b7422f0a1c56d00953c1
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 86603401-7447-4190-bd49-68350fb17113
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: zh-Hant
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192998
+[http]     X-Nonce: 633a63ba-d36a-4198-9ff4-28cb9f161743
+[http]     X-App-Signature: ef801c4760f59cd25ee731bb4c575c8dd9effd952f80d87754899ef8ebb7810b
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:34 +40 -27: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P03 golden and layout
+00:35 +40 -27: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: dismissal does not change the preference
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 72fed969-5ab9-4719-8352-e4cd6572ae39
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192998
+[http]     X-Nonce: b0a772f2-08ca-43c6-86f9-8922031fb8a7
+[http]     X-App-Signature: 300e3e9fe9a67981b7c876700f02a0fe6f9f54d5de63965533979f1dc01856cf
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 72fed969-5ab9-4719-8352-e4cd6572ae39
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192998
+[http]     X-Nonce: 77be5a51-f169-4c7e-9871-4b5d4d8b06fd
+[http]     X-App-Signature: c0c4c33e5ffbb3b8206d56a5fcc1ad0373b0c3d9b9cd83e59747216d4eb952cd
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:35 +40 -27: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P03 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:30:3)
+<asynchronous suspension>
+#14     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:112:9)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  hi P03 golden and layout
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:35 +40 -28: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: dismissal does not change the preference
+00:35 +40 -28: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P03 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: hi P03 golden and layout
+  
+00:35 +41 -28: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P08 golden and layout
+00:35 +41 -28: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: save failure stays on the picker and preserves selection
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 6c5ca821-3db2-4bf0-8f2a-66a21bebb745
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192999
+[http]     X-Nonce: c1edae6c-322e-4b6b-b301-8c66ad8b97d6
+[http]     X-App-Signature: 9525358e5af65fdecefc30ed91bcc8ec2e69ab7687eae59f14ff7a4ca36b68c9
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 6c5ca821-3db2-4bf0-8f2a-66a21bebb745
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796192999
+[http]     X-Nonce: 012fb420-92af-44c5-be52-98340596db0f
+[http]     X-App-Signature: 5fb385feb3304f8535a7abe7a7d8b5acc7e376b65a702965563cb567f65e5623
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:36 +42 -28: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P08 golden and layout
+00:36 +43 -28: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P08 golden and layout
+00:36 +44 -28: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P08 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/hi_P08.png": Pixel test failed, 99.54%, 3147440px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +44 -29: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P08 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: hi P08 golden and layout
+  
+00:37 +44 -29: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P20 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/hi_P20.png": Pixel test failed, 97.44%, 3081267px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:38 +44 -30: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P20 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: hi P20 golden and layout
+  
+00:38 +44 -30: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P05 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/hi_P05.png": Pixel test failed, 76.20%, 2409686px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:40 +44 -31: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P05 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: hi P05 golden and layout
+  
+00:40 +44 -31: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P24 golden and layout
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/hi_P24.png": Pixel test failed, 94.70%, 2994422px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:113:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:41 +44 -32: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P24 golden and layout [E]
+  Test failed. See exception logs above.
+  The test description was: hi P24 golden and layout
+  
+00:41 +44 -32: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P08 lower content golden
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 09367c2b-b39f-4711-820c-7882128ba33d
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193005
+[http]     X-Nonce: 54de0411-155e-40bf-8d9b-dbde76369062
+[http]     X-App-Signature: 8c83c27cfbbe5b15817992ad4b04cc6df1feb7c0e4ba2adc1398d84f90f27bd0
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/hi_P08_bottom.png": Pixel test failed, 98.97%, 3129494px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:123:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:43 +44 -33: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P08 lower content golden [E]
+  Test failed. See exception logs above.
+  The test description was: hi P08 lower content golden
+  
+00:43 +44 -33: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P20 lower content golden
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/l10n/hi_P20_bottom.png": Pixel test failed, 97.27%, 3075780px diff detected.
+Failure feedback can be found at /C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:123:9)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:45 +44 -34: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P20 lower content golden [E]
+  Test failed. See exception logs above.
+  The test description was: hi P20 lower content golden
+  
+00:45 +44 -34: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 small phone text scale 1.0
+00:45 +45 -34: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 small phone text scale 3.1176470588235294
+00:45 +46 -34: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations small phone text scale 1.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'tile.weather_report'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      _walkInspirationGrid (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:89:3)
+<asynchronous suspension>
+#5      _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:32:38)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart line 89
+The test description was:
+  de P01-inspirations small phone text scale 1.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:46 +46 -35: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations small phone text scale 1.0 [E]
+  Test failed. See exception logs above.
+  The test description was: de P01-inspirations small phone text scale 1.0
+  
+00:46 +46 -35: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations small phone text scale 3.1176470588235294
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 66 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/lib/ui/create/music_create_home_page.dart:352:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#023b3 OVERFLOWING:
+  creator: Column ← SizedBox ← Listener ← _GestureSemantics ← RawGestureDetector ← GestureDetector ←
+    KeyedSubtree-[<'tile.birthday_wish'>] ← Semantics ← MusicTestId ←
+    _IdeaTile-[<'tile.birthday_wish'>] ← RepaintBoundary ← IndexedSemantics ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=148.0, h=196.0)
+  size: Size(148.0, 196.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 66 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/lib/ui/create/music_create_home_page.dart:352:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#51ebe OVERFLOWING:
+  creator: Column ← SizedBox ← Listener ← _GestureSemantics ← RawGestureDetector ← GestureDetector ←
+    KeyedSubtree-[<'tile.love_story'>] ← Semantics ← MusicTestId ← _IdeaTile-[<'tile.love_story'>] ←
+    RepaintBoundary ← IndexedSemantics ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=148.0, h=196.0)
+  size: Size(148.0, 196.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 66 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/lib/ui/create/music_create_home_page.dart:352:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#da669 OVERFLOWING:
+  creator: Column ← SizedBox ← Listener ← _GestureSemantics ← RawGestureDetector ← GestureDetector ←
+    KeyedSubtree-[<'tile.festival'>] ← Semantics ← MusicTestId ← _IdeaTile-[<'tile.festival'>] ←
+    RepaintBoundary ← IndexedSemantics ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=148.0, h=196.0)
+  size: Size(148.0, 196.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: 'Multiple exceptions (3) were detected during the running of the current test, and at
+least one was unexpected.'
+
+When the exception was thrown, this was the stack:
+#4      _expectReadableActions (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:37:3)
+#5      _walkInspirationGrid (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:78:5)
+<asynchronous suspension>
+#6      _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:32:38)
+<asynchronous suspension>
+#7      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#8      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#9      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart line 37
+The test description was:
+  de P01-inspirations small phone text scale 3.1176470588235294
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:46 +46 -36: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations small phone text scale 3.1176470588235294 [E]
+  Test failed. See exception logs above.
+  The test description was: de P01-inspirations small phone text scale 3.1176470588235294
+  
+00:46 +46 -36: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P03 small phone text scale 1.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:30:3)
+<asynchronous suspension>
+#14     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  de P03 small phone text scale 1.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:47 +46 -37: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P03 small phone text scale 1.0 [E]
+  Test failed. See exception logs above.
+  The test description was: de P03 small phone text scale 1.0
+  
+00:47 +46 -37: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P03 small phone text scale 3.1176470588235294
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:30:3)
+<asynchronous suspension>
+#14     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  de P03 small phone text scale 3.1176470588235294
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:48 +46 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P03 small phone text scale 3.1176470588235294 [E]
+  Test failed. See exception logs above.
+  The test description was: de P03 small phone text scale 3.1176470588235294
+  
+00:48 +46 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P08 small phone text scale 1.0
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 4bec3045-5cdc-4a98-9cf9-2346653a7b7d
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193011
+[http]     X-Nonce: f0f7afef-add2-45fb-b77b-203e0f4601f5
+[http]     X-App-Signature: efdb57d74a46b56527a49d0f478fe0814b2e8ca92c4665b39d0d776f73cc98dd
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:48 +47 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P08 small phone text scale 3.1176470588235294
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: be43249e-4c80-47f2-8210-d81fce554d81
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193012
+[http]     X-Nonce: 74affc73-6de3-4d7f-ad33-6ef0f0e88eae
+[http]     X-App-Signature: 25513d4f03bceb30b0c2e0139a2e022d3d9ea8d85c64975fd8bd61643cb44fec
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:48 +48 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P20 small phone text scale 1.0
+00:49 +49 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P20 small phone text scale 3.1176470588235294
+00:49 +50 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P05 small phone text scale 1.0
+00:49 +51 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P05 small phone text scale 3.1176470588235294
+00:49 +52 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P24 small phone text scale 1.0
+00:50 +53 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P24 small phone text scale 3.1176470588235294
+00:50 +54 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01 small phone text scale 1.0
+00:50 +55 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01 small phone text scale 3.1176470588235294
+00:50 +56 -38: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01-inspirations small phone text scale 1.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'tile.weather_report'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      _walkInspirationGrid (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:89:3)
+<asynchronous suspension>
+#5      _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:32:38)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart line 89
+The test description was:
+  hi P01-inspirations small phone text scale 1.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:51 +56 -39: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01-inspirations small phone text scale 1.0 [E]
+  Test failed. See exception logs above.
+  The test description was: hi P01-inspirations small phone text scale 1.0
+  
+00:51 +56 -39: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01-inspirations small phone text scale 3.1176470588235294
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 66 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/lib/ui/create/music_create_home_page.dart:352:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#c5c60 OVERFLOWING:
+  creator: Column ← SizedBox ← Listener ← _GestureSemantics ← RawGestureDetector ← GestureDetector ←
+    KeyedSubtree-[<'tile.birthday_wish'>] ← Semantics ← MusicTestId ←
+    _IdeaTile-[<'tile.birthday_wish'>] ← RepaintBoundary ← IndexedSemantics ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=148.0, h=196.0)
+  size: Size(148.0, 196.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 66 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/lib/ui/create/music_create_home_page.dart:352:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#c3a11 OVERFLOWING:
+  creator: Column ← SizedBox ← Listener ← _GestureSemantics ← RawGestureDetector ← GestureDetector ←
+    KeyedSubtree-[<'tile.love_story'>] ← Semantics ← MusicTestId ← _IdeaTile-[<'tile.love_story'>] ←
+    RepaintBoundary ← IndexedSemantics ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=148.0, h=196.0)
+  size: Size(148.0, 196.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 66 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/lib/ui/create/music_create_home_page.dart:352:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#b9445 OVERFLOWING:
+  creator: Column ← SizedBox ← Listener ← _GestureSemantics ← RawGestureDetector ← GestureDetector ←
+    KeyedSubtree-[<'tile.festival'>] ← Semantics ← MusicTestId ← _IdeaTile-[<'tile.festival'>] ←
+    RepaintBoundary ← IndexedSemantics ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=148.0, h=196.0)
+  size: Size(148.0, 196.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: 'Multiple exceptions (3) were detected during the running of the current test, and at
+least one was unexpected.'
+
+When the exception was thrown, this was the stack:
+#4      _expectReadableActions (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:37:3)
+#5      _walkInspirationGrid (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:78:5)
+<asynchronous suspension>
+#6      _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:32:38)
+<asynchronous suspension>
+#7      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#8      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#9      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart line 37
+The test description was:
+  hi P01-inspirations small phone text scale 3.1176470588235294
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:51 +56 -40: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P01-inspirations small phone text scale 3.1176470588235294 [E]
+  Test failed. See exception logs above.
+  The test description was: hi P01-inspirations small phone text scale 3.1176470588235294
+  
+00:51 +56 -40: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P03 small phone text scale 1.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:30:3)
+<asynchronous suspension>
+#14     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  hi P03 small phone text scale 1.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:52 +56 -41: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P03 small phone text scale 1.0 [E]
+  Test failed. See exception logs above.
+  The test description was: hi P03 small phone text scale 1.0
+  
+00:52 +56 -41: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P03 small phone text scale 3.1176470588235294
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:30:3)
+<asynchronous suspension>
+#14     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  hi P03 small phone text scale 3.1176470588235294
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:53 +56 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P03 small phone text scale 3.1176470588235294 [E]
+  Test failed. See exception logs above.
+  The test description was: hi P03 small phone text scale 3.1176470588235294
+  
+00:53 +56 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P08 small phone text scale 1.0
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e726af86-a2ba-4139-809d-9efd16f1789d
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193017
+[http]     X-Nonce: 58dddace-0ebb-4f50-aecb-9e7b4ec263ee
+[http]     X-App-Signature: c3c21876a1cb3b0c688ff464228874f1f2be48d83439f1e9c1d03a52e3c647e5
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:53 +57 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P08 small phone text scale 3.1176470588235294
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: c1a8a902-f762-444a-87a4-6f2b463fa719
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193017
+[http]     X-Nonce: 49fe94f3-2f41-4d02-9038-d89640ad2b9e
+[http]     X-App-Signature: f220a3665fc17b75e3e004a1b6940acfeeb06384e957de60258df94e28897bcf
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:53 +58 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P20 small phone text scale 1.0
+00:54 +59 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P20 small phone text scale 3.1176470588235294
+00:54 +60 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P05 small phone text scale 1.0
+00:54 +61 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P05 small phone text scale 3.1176470588235294
+00:54 +62 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P24 small phone text scale 1.0
+00:55 +63 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: hi P24 small phone text scale 3.1176470588235294
+00:55 +64 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P01 small phone text scale 1.0
+00:55 +65 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P01 small phone text scale 3.1176470588235294
+00:55 +66 -42: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P01-inspirations small phone text scale 1.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'tile.weather_report'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      _walkInspirationGrid (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:89:3)
+<asynchronous suspension>
+#5      _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:32:38)
+<asynchronous suspension>
+#6      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart line 89
+The test description was:
+  vi P01-inspirations small phone text scale 1.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:56 +66 -43: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P01-inspirations small phone text scale 1.0 [E]
+  Test failed. See exception logs above.
+  The test description was: vi P01-inspirations small phone text scale 1.0
+  
+00:56 +66 -43: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P01-inspirations small phone text scale 3.1176470588235294
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 66 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/lib/ui/create/music_create_home_page.dart:352:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#b14f7 OVERFLOWING:
+  creator: Column ← SizedBox ← Listener ← _GestureSemantics ← RawGestureDetector ← GestureDetector ←
+    KeyedSubtree-[<'tile.birthday_wish'>] ← Semantics ← MusicTestId ←
+    _IdeaTile-[<'tile.birthday_wish'>] ← RepaintBoundary ← IndexedSemantics ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=148.0, h=196.0)
+  size: Size(148.0, 196.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 66 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/lib/ui/create/music_create_home_page.dart:352:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#5e987 OVERFLOWING:
+  creator: Column ← SizedBox ← Listener ← _GestureSemantics ← RawGestureDetector ← GestureDetector ←
+    KeyedSubtree-[<'tile.love_story'>] ← Semantics ← MusicTestId ← _IdeaTile-[<'tile.love_story'>] ←
+    RepaintBoundary ← IndexedSemantics ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=148.0, h=196.0)
+  size: Size(148.0, 196.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════
+The following assertion was thrown during layout:
+A RenderFlex overflowed by 66 pixels on the bottom.
+
+The relevant error-causing widget was:
+  Column
+  Column:file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/lib/ui/create/music_create_home_page.dart:352:18
+
+The overflowing RenderFlex has an orientation of Axis.vertical.
+The edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and
+black striped pattern. This is usually caused by the contents being too big for the RenderFlex.
+Consider applying a flex factor (e.g. using an Expanded widget) to force the children of the
+RenderFlex to fit within the available space instead of being sized to their natural size.
+This is considered an error condition because it indicates that there is content that cannot be
+seen. If the content is legitimately bigger than the available space, consider clipping it with a
+ClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,
+like a ListView.
+The specific RenderFlex in question is: RenderFlex#d9513 OVERFLOWING:
+  creator: Column ← SizedBox ← Listener ← _GestureSemantics ← RawGestureDetector ← GestureDetector ←
+    KeyedSubtree-[<'tile.festival'>] ← Semantics ← MusicTestId ← _IdeaTile-[<'tile.festival'>] ←
+    RepaintBoundary ← IndexedSemantics ← ⋯
+  parentData: <none> (can use size)
+  constraints: BoxConstraints(w=148.0, h=196.0)
+  size: Size(148.0, 196.0)
+  direction: vertical
+  mainAxisAlignment: start
+  mainAxisSize: max
+  crossAxisAlignment: start
+  textDirection: ltr
+  verticalDirection: down
+  spacing: 0.0
+◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: 'Multiple exceptions (3) were detected during the running of the current test, and at
+least one was unexpected.'
+
+When the exception was thrown, this was the stack:
+#4      _expectReadableActions (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:37:3)
+#5      _walkInspirationGrid (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:78:5)
+<asynchronous suspension>
+#6      _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:32:38)
+<asynchronous suspension>
+#7      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#8      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#9      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart line 37
+The test description was:
+  vi P01-inspirations small phone text scale 3.1176470588235294
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:56 +66 -44: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P01-inspirations small phone text scale 3.1176470588235294 [E]
+  Test failed. See exception logs above.
+  The test description was: vi P01-inspirations small phone text scale 3.1176470588235294
+  
+00:56 +66 -44: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P03 small phone text scale 1.0
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:30:3)
+<asynchronous suspension>
+#14     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  vi P03 small phone text scale 1.0
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:57 +66 -45: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P03 small phone text scale 1.0 [E]
+  Test failed. See exception logs above.
+  The test description was: vi P03 small phone text scale 1.0
+  
+00:57 +66 -45: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P03 small phone text scale 3.1176470588235294
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     _show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:30:3)
+<asynchronous suspension>
+#14     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/localized_pages_test.dart:134:11)
+<asynchronous suspension>
+#15     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#16     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  vi P03 small phone text scale 3.1176470588235294
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:57 +66 -46: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P03 small phone text scale 3.1176470588235294 [E]
+  Test failed. See exception logs above.
+  The test description was: vi P03 small phone text scale 3.1176470588235294
+  
+00:57 +66 -46: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P08 small phone text scale 1.0
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 452af3fd-c2ff-4780-ae9d-c631df28a395
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193021
+[http]     X-Nonce: b0b4b8f1-6ad3-4c8a-9990-1d99a916c3e9
+[http]     X-App-Signature: b120f7d45e2152441d97249ff958bb891cb9ceb7bec691b4d6e379d3ea84cfff
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:58 +67 -46: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P08 small phone text scale 3.1176470588235294
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 9f444e3b-9538-45a3-8cf5-23b6653c9cee
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193021
+[http]     X-Nonce: 1b4698fe-4c7b-4e09-aa0a-5ecc2dc92543
+[http]     X-App-Signature: 9b73a81567e95b45149388695b0db40f5eb7a61f139be0ed913185b6616b8223
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:58 +68 -46: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P20 small phone text scale 1.0
+00:58 +69 -46: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P20 small phone text scale 3.1176470588235294
+00:58 +70 -46: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P05 small phone text scale 1.0
+00:59 +71 -46: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P05 small phone text scale 3.1176470588235294
+00:59 +72 -46: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P24 small phone text scale 1.0
+00:59 +73 -46: C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: vi P24 small phone text scale 3.1176470588235294
+00:59 +74 -46: Some tests failed.
+
+Failing tests:
+  C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: German resources stay within the approved length budget
+  C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01 golden and layout
+  C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations golden and layout
+  C:/7277work/其它/aiMusic/test/l10n/localized_pages_test.dart: de P01-inspirations small phone text scale 1.0
+  ... and 42 more

@@ -1,0 +1,975 @@
+﻿dart.exe : Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+所在位置 行:1 字符: 799
++ ... t { "test/pages/" + $_.Name }; & $dart $snap test @pages 2>&1 | Out-F ...
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flutter assets ...st this source!:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 99.0.0 (111.0.0 available)
+  analyzer 12.1.0 (14.7.0 available)
+  archive 4.6.0 (4.7.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  built_value 8.13.0 (8.13.1 available)
+  cli_util 0.5.2 (0.6.2 available)
+  code_assets 2.1.0 (2.2.0 available)
+  coverage 1.15.1 (1.16.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  cupertino_ui 1.1.6 (1.1.7 available)
+  dart_style 3.1.8 (3.1.14 available)
+  device_info_plus 12.3.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  flutter_secure_storage 10.3.4 (11.2.0 available)
+  flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+  flutter_secure_storage_windows 4.1.0 (4.2.2 available)
+  go_router 18.1.2 (18.1.5 available)
+  image 4.12.0 (4.13.1 available)
+  image_picker_ios 0.8.13+14 (0.8.13+16 available)
+  in_app_purchase_storekit 0.4.16 (0.4.17 available)
+  jni 1.1.2 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.10.0 (1.12.0 available)
+  melos 7.8.2 (8.10.1 available)
+  native_toolchain_c 0.19.5 (0.19.6 available)
+  objective_c 9.6.2 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  package_info_plus 8.3.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  pigeon 27.3.0 (30.0.4 available)
+  pub_updater 0.5.0 (0.6.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences_android 2.5.4 (2.5.5 available)
+  shared_preferences_foundation 2.6.1 (2.6.2 available)
+  sqflite 2.4.5 (2.4.6 available)
+  sqflite_android 2.4.5 (2.4.6 available)
+  sqflite_common 2.5.14 (2.5.17 available)
+  sqflite_common_ffi 2.4.5 (2.4.7 available)
+  sqflite_darwin 2.4.4+1 (2.4.6 available)
+  sqflite_platform_interface 2.4.3 (2.4.4 available)
+  sqlite3 3.8.0 (3.9.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test 1.31.1 (1.33.0 available)
+  test_api 0.7.12 (0.7.15 available)
+  test_core 0.6.18 (0.6.21 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  video_player_android 2.12.2 (2.13.0 available)
+  video_player_avfoundation 2.12.3 (2.12.5 available)
+  win32 5.15.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+Got dependencies!
+55 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/7277work/其它/aiMusic/test/pages/composer_layout_test.dart
+00:00 +0: C:/7277work/其它/aiMusic/test/pages/composer_layout_test.dart: iphone-se · A · keyboard down
+00:01 +1: C:/7277work/其它/aiMusic/test/pages/composer_layout_test.dart: iphone-se · A · keyboard down
+00:04 +2: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: P01 default: one grid, the prompt, the summary row and one primary action
+00:04 +3: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:05 +4: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:05 +4: C:/7277work/其它/aiMusic/test/pages/dev_keychain_reset_test.dart: outside DEV (no ENV=dev define) no entry, no section, and nothing to call
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 369f0ddc-2c95-4df5-a2cb-15e849aa91ff
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094117
+[http]     X-Nonce: 08520ca6-80fe-4959-b75f-70a0f7a9174b
+[http]     X-App-Signature: 6afae78f418be0d8ff316827dba1513d6a31e7b784154df7ebd5dc1733eb2747
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:05 +5: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:06 +6: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:06 +6 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:06 +7 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:07 +8 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:08 +9 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:08 +10 ~1: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: a typed prompt enables the action, starts a preview and opens the generating page
+00:09 +11 ~1: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: a typed prompt enables the action, starts a preview and opens the generating page
+00:09 +12 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P02a
+00:09 +13 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P02a
+00:09 +14 ~1: C:/7277work/其它/aiMusic/test/pages/composer_layout_test.dart: iphone-se · B · keyboard up
+00:10 +15 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the play button previews without touching the pick
+00:12 +16 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the play button previews without touching the pick
+00:12 +17 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the play button previews without touching the pick
+00:12 +18 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the play button previews without touching the pick
+00:12 +19 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: cancel asks first, then stops and returns home
+00:13 +20 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:13 +21 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:14 +22 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:14 +23 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:14 +24 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:14 +25 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:15 +26 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:15 +27 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:16 +28 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:16 +29 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:16 +30 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:17 +31 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: one grid under one heading: the server list alone, in sort order
+00:17 +32 ~1: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) the selectors open their panels as routes and come back to the options
+00:18 +33 ~1: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) the selectors open their panels as routes and come back to the options
+00:18 +34 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: after the song opens, the Create tab is back on its home
+00:18 +35 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt a pick starts at a preview whatever default_model says (ADR-0036); the name goes on the action
+00:18 +36 ~1: C:/7277work/其它/aiMusic/test/pages/composer_layout_test.dart: iphone-17-pro · A · keyboard up
+00:18 +37 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:19 +38 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:19 +39 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:20 +40 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:20 +41 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:21 +42 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:22 +43 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:22 +44 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:24 +45 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:24 +46 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:25 +46 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: ac34086c-0666-4cd2-8d35-ecec1569d94a
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094136
+[http]     X-Nonce: b3928294-59b5-49eb-9599-5be5f730618b
+[http]     X-App-Signature: 2f5342f93afe00d6206666aa75e02946feb2c4ff49ea04bca220de891867e9a3
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:25 +47 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:25 +47 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: ac34086c-0666-4cd2-8d35-ecec1569d94a
+[http]     X-Platform: ios
+00:26 +48 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:26 +48 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+00:26 +49 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:26 +49 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094137
+[http]     X-Nonce: 223cf3f5-4b24-4a39-9d41-55f6acdbe2f1
+[http]     X-App-Signature: 8052d5ca1319bc3b442caea6b8d7839168b62d5eeab6620f072cc55c248b2425
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:26 +50 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: no server list (offline, an older server): the 16 templates, still under the heading
+00:26 +51 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03
+00:26 +52 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt the hint follows the language: server zh, English for the rest
+00:27 +53 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt the hint follows the language: server zh, English for the rest
+00:27 +54 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt the hint follows the language: server zh, English for the rest
+00:28 +55 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt the hint follows the language: server zh, English for the rest
+00:28 +56 ~1: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: the primary action and the ledger (ADR-0035) nothing left: no cost promised; pressing lets the server answer and the paywall opens
+00:28 +57 ~1: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: the primary action and the ledger (ADR-0035) nothing left: no cost promised; pressing lets the server answer and the paywall opens
+00:28 +57 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: QUOTA_EXHAUSTED offer=packs: the credit packs lead, the recommended pack preselected
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 8f9c9c10-e794-48bf-a485-77e4d4af401b
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+00:29 +58 ~1: C:/7277work/其它/aiMusic/test/pages/composer_layout_test.dart: iphone-17-pro · C over B · keyboard up
+00:29 +58 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: QUOTA_EXHAUSTED offer=packs: the credit packs lead, the recommended pack preselected
+[http]     X-Timezone: +08:00
+00:29 +59 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: QUOTA_EXHAUSTED offer=packs: the credit packs lead, the recommended pack preselected
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094140
+[http]     X-Nonce: d058ee07-57cc-46aa-9e8a-77c9aaa3b72f
+[http]     X-App-Signature: 40884b210e114d722eb3b09b6f5d4fa50f9c1373160cb51ff067dd210d3ef016
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:29 +60 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: every tile is a photo no cover: the template's bundled photo, else the occasion's; never an icon on a gradient
+00:29 +61 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:30 +62 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:30 +63 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:30 +64 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:30 +65 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:30 +66 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:31 +67 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:31 +68 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:31 +69 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:31 +70 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:32 +71 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:32 +72 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P01-keyboard
+00:32 +73 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a server 40001 on the prompt says what to add, offers no retry, and goes back to edit
+00:32 +74 ~1: C:/7277work/其它/aiMusic/test/pages/composer_layout_test.dart: iphone-17-pro-max · B · keyboard down
+00:33 +75 ~1: C:/7277work/其它/aiMusic/test/pages/composer_layout_test.dart: iphone-17-pro-max · B · keyboard down
+00:33 +76 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: copy per language Traditional Chinese: the local translation, not the Simplified text
+00:33 +77 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt dictation is free input: a picked card drops the voice route
+00:34 +78 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt dictation is free input: a picked card drops the voice route
+00:34 +79 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt dictation is free input: a picked card drops the voice route
+00:34 +80 ~1: C:/7277work/其它/aiMusic/test/pages/composer_layout_test.dart: iphone-17-pro-max · B · keyboard up
+00:34 +81 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: copy per language German: mapped by the English text (template entries by their own name); unknown stays English
+00:34 +82 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: copy per language German: mapped by the English text (template entries by their own name); unknown stays English
+00:35 +83 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03a
+00:35 +84 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03a
+00:35 +85 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03a
+00:35 +86 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt dictation in free input: the words are the prompt
+00:36 +87 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: play the button plays preview_audio_url from its own host; again stops it
+00:36 +88 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: play the button plays preview_audio_url from its own host; again stops it
+00:36 +89 ~1: C:/7277work/其它/aiMusic/test/pages/inspiration_test.dart: play the button plays preview_audio_url from its own host; again stops it
+00:36 +90 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:37 +91 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:37 +92 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:37 +93 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:37 +94 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:37 +95 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:38 +96 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:38 +97 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:38 +98 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:38 +99 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:39 +100 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:39 +101 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:40 +102 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:40 +103 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:40 +104 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:41 +105 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:41 +106 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:41 +107 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:42 +108 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:42 +109 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:42 +110 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:42 +111 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:43 +112 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:43 +113 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:43 +114 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:44 +114 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P14
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 3ce2af5b-f807-4166-8d75-19e1a9ab4a6a
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094156
+[http]     X-Nonce: 07d9dd56-f4ed-4db1-8dbc-9b41a5432774
+[http]     X-App-Signature: 98018d259c95b85eea29dde0e6fcf560dfa74112c1e8d8a2ca351d9e53fbdec1
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:44 +115 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:44 +115 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) the first session in three decisions: pick, name, press — and the body is right
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 6e8f171e-2d36-4495-ac89-3f7069c9c45d
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094156
+[http]     X-Nonce: 6e5fd224-34a2-45b9-889c-18af53a75b10
+[http]     X-App-Signature: a55ab34e2fd6f4fe1cd503037d4736bd17e491c21d0a36c00d8f956b083218b0
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:44 +115 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P15
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: a7358e63-569a-473f-9474-9c9a0d8afebc
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094156
+[http]     X-Nonce: 204042ec-5418-44d2-9d84-7a9263e0c274
+[http]     X-App-Signature: f741c0f69386eaa1c04548260199b06532c0676c7435a1fd282b35092a4cc999
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:44 +116 ~1: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview autoplays once, with the AI badge, timed lyrics and actions
+00:45 +117 ~1: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview autoplays once, with the AI badge, timed lyrics and actions
+00:45 +117 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) the first session in three decisions: pick, name, press — and the body is right
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 6e8f171e-2d36-4495-ac89-3f7069c9c45d
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094157
+[http]     X-Nonce: bf6eb381-270c-4922-9864-175a178b57d1
+[http]     X-App-Signature: 6adf6ca703c236e2fb6b813cedee5353d38e1aef1c0f1be4d2a9462cfebad440
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:45 +118 ~1: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview autoplays once, with the AI badge, timed lyrics and actions
+00:45 +119 ~1: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview autoplays once, with the AI badge, timed lyrics and actions
+00:45 +120 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: more → Details opens P13; delete confirms and removes
+00:45 +121 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: more → Details opens P13; delete confirms and removes
+00:46 +122 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: more → Details opens P13; delete confirms and removes
+00:46 +123 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: more → Details opens P13; delete confirms and removes
+00:46 +124 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) a card never sends the free prompt left behind
+00:46 +125 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) a card never sends the free prompt left behind
+00:47 +125 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Premier lists WAV only once the WAV switch is on
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 4263add9-194e-4fe7-aac6-e5dae0e5bd7f
+00:47 +126 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) a card never sends the free prompt left behind
+00:47 +126 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Premier lists WAV only once the WAV switch is on
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+00:47 +127 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) a card never sends the free prompt left behind
+00:47 +127 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Premier lists WAV only once the WAV switch is on
+[http]     X-Timestamp: 1796094159
+[http]     X-Nonce: f734bec3-7d67-433a-8c41-3d7a53810b50
+[http]     X-App-Signature: 053399abc1e0e1ff32060823cd8ad28297eca8a16ba47a1e2f3d99e9df1eb736
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:47 +128 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) a card never sends the free prompt left behind
+00:47 +129 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) a card never sends the free prompt left behind
+00:47 +130 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) a card never sends the free prompt left behind
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 81d640ca-4154-4692-b8f0-8cdc31a89fe5
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094159
+[http]     X-Nonce: 7b737750-1c24-4945-bc2c-ede095323376
+[http]     X-App-Signature: 3662ed869d25138b576b3ce4737c8a9cbd6b49ffdab2d1fd8d2452f4f7e2f277
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 81d640ca-4154-4692-b8f0-8cdc31a89fe5
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094159
+[http]     X-Nonce: 527329f7-2cfc-4731-9105-e8d38dd6509b
+[http]     X-App-Signature: 9eeb2588e7086ce5d205cddcffa8bdbe1f3b891a5fb8d1111ac2b749ac8aad44
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:48 +130 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall with the WAV switch on, Premier lists MP3 + WAV
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e703a985-d17e-4079-8698-2763da81aa10
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094160
+[http]     X-Nonce: f7310b25-e982-4995-8ec3-9bf34650cb63
+[http]     X-App-Signature: d9c23807097ef6acf7eed57da9de8a3c6bbf2ac4fa9789e2913f78466df81425
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:48 +131 ~1: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview loop toggles through the native player; a lyric line seeks
+00:48 +132 ~1: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview loop toggles through the native player; a lyric line seeks
+00:48 +133 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P20
+00:48 +134 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub ?level preselects; ?from prefills the options and an upgrade of a lyric video is recorded as such
+00:48 +135 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+00:48 +136 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+00:49 +137 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+00:49 +137 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall a pack changes the CTA and drops the renewal terms
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: b4f66fbb-b5c3-44c8-9a20-5eb4131b3b78
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094161
+[http]     X-Nonce: 356abb37-2de3-47f2-bf2c-7edf31091cb7
+[http]     X-App-Signature: 61111e843a30230e5986a0c46778392fafbdb9c9ec1ad4a965dfdbcc4428a77d
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:49 +138 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+00:49 +139 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+00:49 +140 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+[http] → GET /wallet
+00:49 +140 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall offer=packs: the credit packs lead with the recommended one preselected; subscriptions wait behind a link
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e8bed3e8-6dbc-401b-85c4-93939b02de79
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094161
+[http]     X-Nonce: dc690135-ef0c-4f3c-9892-5950b37384b9
+[http]     X-App-Signature: 0faf06884bb5b18cdef44521f1aaa2b08c04903f24c94586104ab553dbd98138
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:49 +140 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+[http]     content-type: application/json
+[http]     X-Device-ID: 091a626b-09f8-4ed7-a8d0-cc1927f6e9fd
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094161
+[http]     X-Nonce: 576e6f15-cefd-4006-af60-09dfe7162033
+[http]     X-App-Signature: bc0bd6fff25941d1386711b2cb4a6f689903c33db550985caafbc0f119736d98
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:50 +141 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 091a626b-09f8-4ed7-a8d0-cc1927f6e9fd
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094162
+[http]     X-Nonce: bf04111a-cd94-47c9-89c9-8c0d53761530
+[http]     X-App-Signature: ce3d61b054eec98670fe6ba1383343dbc5625a62483bc58ce1480fb1ecae1e9c
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:50 +142 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+00:50 +143 ~1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+00:50 +144 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub an estimate that fails offers a retry
+00:50 +145 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall offer=subscription leads with the plans even when a pack was recommended
+00:50 +145 ~2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall offer=subscription leads with the plans even when a pack was recommended
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: abd1e2b7-8a11-4d3e-87b7-5b82503d0a9e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094162
+[http]     X-Nonce: 15088fd6-3f6f-4e19-90f6-ce7a897ec4e6
+[http]     X-App-Signature: c153c3daa9c490f5e2a57e7a6b2c5d6b19f0ecf94405c572a4f26e18f3b81525
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:50 +146 ~2: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview a work without audio on the device shows the missing state
+00:50 +147 ~2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P23
+00:50 +147 ~2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall no offer (only an error code): the plans, with the packs listed too
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 5ca55ffc-2417-4658-9c8c-7a9505aa1615
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094162
+[http]     X-Nonce: 5d34d095-f04d-4567-8a56-a750fb9d1505
+[http]     X-App-Signature: 90d1848c336f484499947036302b3dcd873ed9a983feabd4499db797fa53ccab
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:50 +148 ~2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P23
+00:50 +149 ~2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P23
+00:51 +150 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required false: the card alone — never the style or hint
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: c4f7e2fd-c641-4a27-a82f-26cf23ec346a
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094163
+[http]     X-Nonce: 81572d59-21b4-4fbf-b840-7bfff29dd770
+[http]     X-App-Signature: 2aca90cdb271680aeaade3c642f19084af6218c157bb3e41e84eaf28bbb7602a
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: c4f7e2fd-c641-4a27-a82f-26cf23ec346a
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094163
+[http]     X-Nonce: 99d1877e-9a67-444b-b613-6ec2e1c398ea
+[http]     X-App-Signature: 71c8ac8f208047c25e77e5e41e8584fda199fd7306fb2367fb67a794fd049b67
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:51 +151 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required false: the card alone — never the style or hint
+00:51 +152 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:52 +153 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:52 +154 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:52 +155 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:53 +156 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:53 +157 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:53 +157 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) the offline grid: the template id is the scene slug
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 168cb9c2-c244-4d10-8164-25b2c6e8491e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094164
+[http]     X-Nonce: 581cd20f-2b70-4b7c-931c-44dbe612d9e9
+[http]     X-App-Signature: 22ebec87aaa3150a56ae02cfa98477054dec124fff5948aa0c5a9943c6ff1adb
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 168cb9c2-c244-4d10-8164-25b2c6e8491e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094165
+[http]     X-Nonce: d52d3277-1056-4e72-9622-131ebdcd206d
+[http]     X-App-Signature: 82aa3bcc53d86c820eb63f3d5c9e9b09172eaa051ccc9cb3f3799d28b4a431b7
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:53 +158 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:53 +159 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:53 +160 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:53 +161 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:53 +162 ~2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P11 download Premier, switch on, a song without a WAV render: a note, never the paywall
+00:53 +163 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) free input: no scene, and the folded name and words are not sent
+00:54 +164 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) free input: no scene, and the folded name and words are not sent
+00:54 +165 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) free input: no scene, and the folded name and words are not sent
+00:54 +166 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) free input: no scene, and the folded name and words are not sent
+00:54 +166 ~2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 / P15 settings default lyrics language, about
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 6bc8ee4b-de50-4f88-943e-1508baceea53
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094166
+[http]     X-Nonce: fa1e2c99-de08-44b3-8d06-322990392f4c
+[http]     X-App-Signature: e1fa3f6845308636f65a350b2cfa943330dc9222f8b4cbd689835e2ebbb316ce
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:54 +167 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) free input: no scene, and the folded name and words are not sent
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 8d0ecaf8-8982-41e5-b5a5-4c817824c221
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094166
+[http]     X-Nonce: 9454e569-56d7-4395-9dd5-9f31f634784a
+[http]     X-App-Signature: 6272b69915d3bb48629783913d1016b511cdb21d4f24ac99116c4d30fa2e07a2
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 8d0ecaf8-8982-41e5-b5a5-4c817824c221
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094167
+[http]     X-Nonce: d582ada2-44a3-4b3a-9c3d-3e56f0a7e3f0
+[http]     X-App-Signature: a34247a2db6513e0c7e16cda5ebaf7391119b2ab76cd1e0ea80fbe357063c2ac
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:55 +168 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet after a finished video, "Make another" and short of credits: the sheet
+00:55 +169 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet after a finished video, "Make another" and short of credits: the sheet
+00:55 +170 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet after a finished video, "Make another" and short of credits: the sheet
+00:55 +170 ~2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P30
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: dd96588d-7a2e-44e9-9906-c1862b3734e5
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094167
+[http]     X-Nonce: acd5ab62-2706-42db-9fdf-f7139fa87f93
+[http]     X-App-Signature: 2399a082f42ff77b037cfe12cc2a6288663a26197b4c7a9b79003e346013e408
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:55 +170 ~2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 profile credits and the full account ID; the copy button puts it on the clipboard
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 80096af2-2461-425d-98c4-378c90cf8a59
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094167
+[http]     X-Nonce: 90631add-a6dc-4f35-b889-19b34741e147
+[http]     X-App-Signature: 69e4ae003bb6737fd342d0811fb62182af8e31fd321722890377f7d18af8ead1
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:55 +171 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) an unknown scene refetches the list (40001 details.inspiration)
+00:55 +172 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) an unknown scene refetches the list (40001 details.inspiration)
+00:55 +173 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) an unknown scene refetches the list (40001 details.inspiration)
+00:55 +173 ~2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 profile before the session and the balance are known: dashes, no copy button
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 1fbba8cf-2d1b-40e5-b6bf-e68a92990b61
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094167
+[http]     X-Nonce: 986fdf75-cae5-495f-b2f0-f93afd20df44
+[http]     X-App-Signature: 37174e3d0e463a3cef01f11b5e8a3d0544af71386c4cf27ca4933d8646b5dc1f
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:55 +174 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) an unknown scene refetches the list (40001 details.inspiration)
+00:56 +175 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:56 +176 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:57 +177 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:57 +178 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:57 +179 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:57 +180 ~2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: deep links an unknown link opens the create home
+00:57 +181 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) an artist in the name: the inline error under it, nothing sent
+00:58 +182 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) an artist in the name: the inline error under it, nothing sent
+00:58 +183 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) an artist in the name: the inline error under it, nothing sent
+00:58 +184 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P24 / P25 making rendering: the platform stage, its real percent, the scenes and the time left; the user may leave
+00:58 +185 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) an artist in the three words: the error under them, not in a banner
+00:58 +186 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) an artist in the three words: the error under them, not in a banner
+00:59 +187 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P24 / P25 making cancel while queued: asks, refunds, removes the video and returns to the hub
+00:59 +188 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) own lyrics need the ownership confirmation; the options open to show it
+00:59 +189 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) own lyrics need the ownership confirmation; the options open to show it
+01:00 +190 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) own lyrics need the ownership confirmation; the options open to show it
+01:00 +191 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) own lyrics need the ownership confirmation; the options open to show it
+01:00 +192 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P24 / P25 making P25 a render failure is refunded and retried with the same options
+01:00 +193 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) once the song opens, the Create tab is back on its home, draft kept
+01:01 +194 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) once the song opens, the Create tab is back on its home, draft kept
+01:01 +195 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) once the song opens, the Create tab is back on its home, draft kept
+01:01 +196 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) once the song opens, the Create tab is back on its home, draft kept
+01:01 +197 ~2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) once the song opens, the Create tab is back on its home, draft kept
+01:01 +198 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P26 / P27 video a full video shows the song sections and synced lyrics; a chorus video without a window shows neither
+01:02 +199 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P26 / P27 video a chorus video with its window has the sections of that window
+01:02 +200 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P26 / P27 video Make another opens the hub with this video’s options
+01:02 +201 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P26 / P27 video Save to Photos goes through the native saver
+01:02 +202 ~2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P26 / P27 video landscape: the video beside its panel
+01:02 +202 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P26 / P27 video a video whose file is gone says so
+01:02 +203 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries the song page card opens the hub
+01:03 +204 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries while a video is made the card shows its progress and follows it
+01:03 +205 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries an unfinished song cannot be filmed yet
+01:03 +206 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries the work detail lists every video; each opens where it stands
+01:03 +207 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries the library row carries the video chip
+01:03 +208 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video Premier countdown: nothing charged yet, Cancel stops it
+01:04 +209 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video the lyric video counts down too — it costs credits, so it never starts unseen
+01:04 +210 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video the lyric video being made shows its real progress and opens it
+01:04 +211 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video a finished lyric video offers Watch and the upgrade to a chorus video
+01:04 +212 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video an automatic video that could not start says so and can be dismissed
+01:05 +213 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P28 length panel and the video switch off Premier, a Premier-only song + chorus video; the lyric-video switch sits with Standard in the options
+01:06 +214 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P28 length panel and the video switch on Premier the bundle sets the full song and the chorus video
+01:06 +215 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P28 length panel and the video switch templates made to be posted start with the lyric video on
+01:07 +216 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P29 paywall / P30 settings opened for a video, the video packs lead under their own title; Premier says it also makes videos
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 3dc0fd1d-5a82-4c39-b815-d11cab447f4d
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094179
+[http]     X-Nonce: baac9b8c-0038-4ebc-ac28-f5fddfbca497
+[http]     X-App-Signature: 76d6008164bb4621b168087246d033f71ed9d2d95f7ac8d9152ce79cacc15762
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+01:07 +217 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P29 paywall / P30 settings otherwise the video packs follow the song packs
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 5db04de3-dc0e-46bd-817e-9f1d508d9055
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094179
+[http]     X-Nonce: 6aaf519a-c20d-46b9-8a2c-52c5d18d3e48
+[http]     X-App-Signature: e85c8a3bc52e31b82b01745756c291bb4329e9b57c34ed8b37e9f65cfc81e60a
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+01:07 +218 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P29 paywall / P30 settings settings profile shows unknown credits while the platform does not report them
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 2ff7b4cd-db58-4b27-98b4-a75a6eb34e78
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094179
+[http]     X-Nonce: 960760a6-9dbf-42de-90a4-f1d1bb6dcd6e
+[http]     X-App-Signature: 7e6482bc8027473d9830b3a00fbd74100e52863cb2b31c12d3f3747a7a3f3870
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+01:07 +219 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P29 paywall / P30 settings settings profile shows the credits the platform reports
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 51db4b36-5f13-456e-812d-95812c19624f
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796094179
+[http]     X-Nonce: a4139b66-4c7f-494c-85d1-13c295eb18c5
+[http]     X-App-Signature: 5d024c81475337cf7aa9b2b7f301c5d2a90cf15e49114d14acfd37fbbee07605
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+01:07 +220 ~3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: notifications the copy is localized and opening one goes to the video
+01:07 +221 ~3: All tests passed!

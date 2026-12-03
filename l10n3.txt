@@ -1,0 +1,1591 @@
+﻿dart.exe : Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+所在位置 行:1 字符: 354
++ ... .snapshot'; & $dart $snap test test/l10n/arb_completeness_test.dart t ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flutter assets ...st this source!:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 99.0.0 (111.0.0 available)
+  analyzer 12.1.0 (14.7.0 available)
+  cli_util 0.5.2 (0.6.2 available)
+  coverage 1.15.1 (1.16.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  dart_style 3.1.8 (3.1.14 available)
+  device_info_plus 12.3.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  flutter_secure_storage 10.3.4 (11.2.0 available)
+  flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+  flutter_secure_storage_windows 4.1.0 (4.2.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  melos 7.8.2 (8.10.1 available)
+  package_config 2.2.0 (3.0.0 available)
+  package_info_plus 8.3.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  pigeon 27.3.0 (30.0.4 available)
+  pub_updater 0.5.0 (0.6.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  test 1.31.1 (1.33.0 available)
+  test_api 0.7.12 (0.7.15 available)
+  test_core 0.6.18 (0.6.21 available)
+  win32 5.15.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+Got dependencies!
+26 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart
+00:00 +0: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: (setUpAll)
+00:00 +0: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: all target locales have complete resources
+00:00 +1: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_ar.arb: keys, ICU, types, and descriptions
+00:00 +2: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_de.arb: keys, ICU, types, and descriptions
+00:00 +3: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_en.arb: keys, ICU, types, and descriptions
+00:00 +4: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_es.arb: keys, ICU, types, and descriptions
+00:00 +5: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_fr.arb: keys, ICU, types, and descriptions
+00:00 +6: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_hi.arb: keys, ICU, types, and descriptions
+00:00 +7: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_id.arb: keys, ICU, types, and descriptions
+00:00 +8: C:/7277work/其它/aiMusic/test/l10n/arb_completeness_test.dart: app_it.arb: keys, ICU, types, and descriptions
+00:00 +9: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +10: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +11: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +12: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +13: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +14: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +15: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +16: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +18: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +19: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +20: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +21: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +22: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +23: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +24: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +25: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +26: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +27: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +28: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +29: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +30: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:00 +31: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:01 +32: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:01 +33: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:01 +34: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:01 +35: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:01 +36: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:01 +37: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:01 +38: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+00:01 +39: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: cold start restores locale before the first business page and rebinds notifications
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: dc3bc9a8-c84f-4b46-a040-254a6ab0ca8f
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193505
+[http]     X-Nonce: 2059c714-720a-4a41-8f6d-f14a26e97a82
+[http]     X-App-Signature: 8e075600fcba1cc0767950ee89a6ac430f6a7b0a618b6051bdb8b79f4d6aae7e
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: dc3bc9a8-c84f-4b46-a040-254a6ab0ca8f
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ja
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193505
+[http]     X-Nonce: 0721236b-fa5c-4fce-be23-af91274ae2d0
+[http]     X-App-Signature: fa0f6b5d1b227cb8cb0ab5d860c3d7b69687b537a7c131c5d59ccf583c2a82c6
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:02 +40: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: en selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 60bf378b-5bc5-45c7-8ba4-d072eaf29e26
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193505
+[http]     X-Nonce: f4a76dab-dd3c-4ed3-a393-cf4a0ce5ce4a
+[http]     X-App-Signature: 2ec54f560010ab1d9d802aa529b88513edb3db9ecafbbd0cccbfbb8d3340f2f2
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiration": [
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  en selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +40 -1: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: en selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: en selection changes the real locale and persists
+  
+00:04 +40 -1: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: dc8f8e25-0439-4c19-83e6-a897cf828db8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193507
+[http]     X-Nonce: 114fba29-2556-4cf0-a89a-93be7d53e50c
+[http]     X-App-Signature: 0d0c1e4b2ca64e0884131bc14f05f1f425d708477b97af490e94b4e7b6c0761d
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: dc8f8e25-0439-4c19-83e6-a897cf828db8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: zh-Hans
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193508
+[http]     X-Nonce: 58ab3b03-c331-456f-b01a-08246bfb753f
+[http]     X-App-Signature: 2c22dc3758f33b81b8b5afcc40c600d5ddad8eac3659acda5257dec482aef641
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "灵感": [
+            Text("灵感", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137, blue:
+0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height: 1.2x,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("灵感", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314, blue:
+0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto Sans
+Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5, weight:
+600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  zh-Hans selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:06 +40 -2: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hans selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: zh-Hans selection changes the real locale and persists
+  
+00:06 +40 -2: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hant selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e62c5192-bc45-42d2-9c86-7398c4cdacdd
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193509
+[http]     X-Nonce: 48799326-8471-4a1c-ad91-e9467b58cfe2
+[http]     X-App-Signature: 29a91d334b7a4447bd2d29aeb9e99275a59ae88dd326d4a959308cf6445aba80
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e62c5192-bc45-42d2-9c86-7398c4cdacdd
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: zh-Hant
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193509
+[http]     X-Nonce: 34e93b9c-a422-4a75-b506-78959bea44a7
+[http]     X-App-Signature: f1bbf98ea708b233ace84717614f352c2b23aafb10468ae09839506e2d1c037a
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "靈感": [
+            Text("靈感", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137, blue:
+0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height: 1.2x,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("靈感", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314, blue:
+0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto Sans
+Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5, weight:
+600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  zh-Hant selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +40 -3: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: zh-Hant selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: zh-Hant selection changes the real locale and persists
+  
+00:08 +40 -3: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ja selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 5fbd6769-c92a-45fd-a6c2-f621dae45396
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193511
+[http]     X-Nonce: 2bae6440-adf8-49de-9253-4b069e932d23
+[http]     X-App-Signature: 84e929da6f1070f8df0bcfa4f7bfe022236a85e983157864075f3c271865978a
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 5fbd6769-c92a-45fd-a6c2-f621dae45396
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ja
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193511
+[http]     X-Nonce: ffb28bce-c67f-4d8f-b696-8cf027b11375
+[http]     X-App-Signature: 9f3cff7c9b9dd2cffdc36d788495f19be29159fe7629ccb7e27287feae9e6198
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "インスピレーション": [
+            Text("インスピレーション", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("インスピレーション", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  ja selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +40 -4: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ja selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: ja selection changes the real locale and persists
+  
+00:09 +40 -4: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ko selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 3f8cc386-249b-4030-afa5-30f98f8825a3
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193512
+[http]     X-Nonce: c90fdf53-459f-47fb-bb25-3bf747f49d57
+[http]     X-App-Signature: 3c85c8e3f05f1156ae91f78035cb4d1309393d3b5b4e239491b8a114221b54f0
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 3f8cc386-249b-4030-afa5-30f98f8825a3
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ko
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193513
+[http]     X-Nonce: 4d2a7c57-81c6-42f0-8434-95c6c9abc9aa
+[http]     X-App-Signature: af3fcfb49035b1bd8bd61595ed633afea6ec3d12901cd096c8bbc6546e4fbe54
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "영감": [
+            Text("영감", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137, blue:
+0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height: 1.2x,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("영감", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314, blue:
+0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto Sans
+Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5, weight:
+600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  ko selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +40 -5: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ko selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: ko selection changes the real locale and persists
+  
+00:11 +40 -5: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: de selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: aad859d4-f9f1-497b-b412-27572659e502
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193514
+[http]     X-Nonce: 64b5af38-b3a5-4a73-8037-acd6e6116ec7
+[http]     X-App-Signature: 834bfab84762f37cd6e2409311b1680fcf61541af846131c87fe828f79b67e16
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: aad859d4-f9f1-497b-b412-27572659e502
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193514
+[http]     X-Nonce: 731222a4-0084-410f-a068-50c0ca71e192
+[http]     X-App-Signature: 6eb773e1c9da2b6aec2702a47387b543f4d2c056b0777620f8c519c71bedb291
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiration": [
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  de selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +40 -6: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: de selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: de selection changes the real locale and persists
+  
+00:12 +40 -6: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: fr selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e40a802b-9d5c-42a1-a07b-8c8ac3a00912
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193515
+[http]     X-Nonce: 244291b2-50b9-435b-9d68-9c6dc7c48a1e
+[http]     X-App-Signature: 1404e7889305a5e606d000056fecf219bc98c7467c9919d3596c9b73fce0b07c
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e40a802b-9d5c-42a1-a07b-8c8ac3a00912
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: fr
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193515
+[http]     X-Nonce: a6315dc9-2fc6-41f5-8b12-373a81115bca
+[http]     X-App-Signature: 690eba68083cc2c1e9fd38b4dab88c2cb240eb63ae9e91eb86ecf9ecaa1dd256
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiration": [
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiration", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  fr selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +40 -7: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: fr selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: fr selection changes the real locale and persists
+  
+00:13 +40 -7: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: es selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 171346ad-5231-4637-9eb7-fda7b4d69ca0
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193516
+[http]     X-Nonce: badc55af-9ae1-4764-91a8-b25badb5dd50
+[http]     X-App-Signature: ee9cc6a9570b2ff3c92b78324e2ccf110d60c69be0c42fdcb2f05b5311090f20
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 171346ad-5231-4637-9eb7-fda7b4d69ca0
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: es
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193517
+[http]     X-Nonce: be32dddb-a5e8-43a3-863f-1f48a8fa6652
+[http]     X-App-Signature: 12bcf6f497127de0731a0c718b781fc790a0e5f97389dbe67f0fdc9519bb1a91
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiración": [
+            Text("Inspiración", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiración", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  es selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +40 -8: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: es selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: es selection changes the real locale and persists
+  
+00:15 +40 -8: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: pt-BR selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 19a94163-846b-4e10-8537-6be9b0bfd5f0
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193518
+[http]     X-Nonce: dd9b9741-2ceb-4b6c-9e3c-c60fc751dd35
+[http]     X-App-Signature: e42342869eeab67cd2fa4e5420798cc0f8a65f1f276784bba10996579a8cf247
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 19a94163-846b-4e10-8537-6be9b0bfd5f0
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: pt-BR
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193518
+[http]     X-Nonce: efb2bd14-7cc0-4851-974e-94fc065887a5
+[http]     X-App-Signature: 473f6a47611e5417a57c03e93dc252987e2371ac3cf5ea115a534a43471c7e61
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspiração": [
+            Text("Inspiração", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspiração", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  pt-BR selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +40 -9: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: pt-BR selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: pt-BR selection changes the real locale and persists
+  
+00:16 +40 -9: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: hi selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 08fc29f5-7fe8-4a6c-b7c2-b57a169ad4cb
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193519
+[http]     X-Nonce: 8aba23ff-3324-4664-87f1-2b2188075a05
+[http]     X-App-Signature: b5ae07ad422a952232a415eed10bb6e479db6de6ec73cd9b576cd95c69ebbcf8
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 08fc29f5-7fe8-4a6c-b7c2-b57a169ad4cb
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: hi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193519
+[http]     X-Nonce: 0629ddcf-52a5-4203-8020-fc811ca9f61b
+[http]     X-App-Signature: 0ff0a4dc77f8ba6a664fcfda783c086c1b0cf2d36e6527f4523173748bfaa7f8
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "प्रेरणा": [
+            Text("प्रेरणा", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("प्रेरणा", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  hi selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:18 +40 -10: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: hi selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: hi selection changes the real locale and persists
+  
+00:18 +40 -10: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: id selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 800cb3a1-e048-4fa8-8edd-b051577ff251
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193521
+[http]     X-Nonce: 5ba5e004-8c33-441d-8f42-9762bb737463
+[http]     X-App-Signature: 2eebff816d2e6ba14e57d0bfca6b6608a58bc994580a1b7dd65c53ef9e5f6397
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 800cb3a1-e048-4fa8-8edd-b051577ff251
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: id
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193521
+[http]     X-Nonce: b47b20cd-f024-4a2c-9288-e98f48cc9122
+[http]     X-App-Signature: 1654a67f94a04db96c323cb1cc7d2ce2b78829db519dae91515d4d88afdc2f57
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Inspirasi": [
+            Text("Inspirasi", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Inspirasi", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  id selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +40 -11: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: id selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: id selection changes the real locale and persists
+  
+00:19 +40 -11: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: vi selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: b38c5ddb-8883-4dac-a9a2-2a7d1cacdec8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193522
+[http]     X-Nonce: c1cf785d-f7d2-4f99-8921-98eea0baf1ea
+[http]     X-App-Signature: 3fad6831a43cb7f77d205d58cfade3202f8974e421a0a06cd8f91dbcede71cfe
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: b38c5ddb-8883-4dac-a9a2-2a7d1cacdec8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: vi
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193522
+[http]     X-Nonce: 43d0bf46-7661-4da0-8f55-6ea00560b554
+[http]     X-App-Signature: 97b161eb924bec354b55895cc29c638cd2e137188a6214771c96a73547cb82ab
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Cảm hứng": [
+            Text("Cảm hứng", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Cảm hứng", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  vi selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:21 +40 -12: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: vi selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: vi selection changes the real locale and persists
+  
+00:21 +40 -12: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: tr selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: c75d4088-6542-463d-a8de-5ad7cc597ef8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193524
+[http]     X-Nonce: f66fef74-98ef-472d-bd7c-671bb80a86e2
+[http]     X-App-Signature: 7846e520453d19eaeb1d34e036e6e2a676d50b42512f61b29b7f1abd6dd923d9
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: c75d4088-6542-463d-a8de-5ad7cc597ef8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: tr
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193524
+[http]     X-Nonce: d2d20a45-2206-4b7c-9f1c-6e3cfa17ffe4
+[http]     X-App-Signature: d851729ada856306e8f3a44ac380d444511551bd1e7f95eb754027cbc1a2e040
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "İlham": [
+            Text("İlham", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("İlham", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  tr selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:22 +40 -13: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: tr selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: tr selection changes the real locale and persists
+  
+00:22 +40 -13: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ru selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 59c48f99-b18c-4727-bb1c-55092b93ce38
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193525
+[http]     X-Nonce: 1fe5cd25-3333-4788-bdad-14dff026d0e5
+[http]     X-App-Signature: a1ebc4fdfe4ce28af1ee97519331354818fb0027884a0cefacfce321b2e7a0e1
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 59c48f99-b18c-4727-bb1c-55092b93ce38
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ru
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193525
+[http]     X-Nonce: 0542bdfe-08a6-4baa-a49e-8c6e58dd7c74
+[http]     X-App-Signature: 0dffef305fa257fa1b6ea1c6926e5c7838569eecbf7fe9b18e29daf12933e4b7
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Вдохновение": [
+            Text("Вдохновение", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Вдохновение", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  ru selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:23 +40 -14: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ru selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: ru selection changes the real locale and persists
+  
+00:23 +40 -14: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ar selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: c62a6e51-532f-41e5-b7dc-aeb356af03a3
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193526
+[http]     X-Nonce: e7e91170-5f78-4d61-ac58-71c82623c710
+[http]     X-App-Signature: d4d66bcb2b9cae7c71fdd3bbc9e533620a4e4852303b211602c70c3d4694ec42
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: c62a6e51-532f-41e5-b7dc-aeb356af03a3
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ar
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193526
+[http]     X-Nonce: 4b54445b-208f-4c09-b18b-624f380dd153
+[http]     X-App-Signature: e7465a79e97caef5da45f7c8b2d924ffd9699ac837d58ce6deed85c421bb2cf3
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "إلهام": [
+            Text("إلهام", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green: 0.1137,
+blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4, height:
+1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("إلهام", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green: 0.4314,
+blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto
+Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5,
+weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  ar selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:24 +40 -15: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ar selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: ar selection changes the real locale and persists
+  
+00:24 +40 -15: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: th selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 71232a51-2bf7-4065-b746-f6a996228668
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193527
+[http]     X-Nonce: 6903aaee-b4e2-4f1e-8c49-9093e1c127c4
+[http]     X-App-Signature: 57717f6901d537f6959abde9befebeb61fedcfc127ded7a5e8b341b594f23b20
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 71232a51-2bf7-4065-b746-f6a996228668
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: th
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193528
+[http]     X-Nonce: 511a2812-9186-4f75-9653-cc08e56f231d
+[http]     X-App-Signature: 98271e9be3ec2ffc7dce314568a53d3cc4c52d24a7290e0a7101ec10e6797b26
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "แรงบันดาลใจ": [
+            Text("แรงบันดาลใจ", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("แรงบันดาลใจ", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  th selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:26 +40 -16: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: th selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: th selection changes the real locale and persists
+  
+00:26 +40 -16: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: it selection changes the real locale and persists
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 05ae8076-5099-404f-90ce-92637333d56f
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193529
+[http]     X-Nonce: 115224ca-8e5b-48a5-a263-9f6c2dabf57f
+[http]     X-App-Signature: e5d984662a437be439efc9a4bf438433a2320d1145d69e6b0f14562b7fa7e747
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 05ae8076-5099-404f-90ce-92637333d56f
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: it
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193529
+[http]     X-Nonce: b62e56c1-07a1-4876-b470-cbac77e573ac
+[http]     X-App-Signature: e5521004f16ef888c9d49de18acab2e22d87c59bb2b56b0d889763e06f4a11c5
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextWidgetFinder:<Found 2 widgets with text "Ispirazione": [
+            Text("Ispirazione", inherit: true, color: Color(alpha: 1.0000, red: 0.1137, green:
+0.1137, blue: 0.1216, colorSpace: ColorSpace.sRGB), size: 21.0, weight: 700, letterSpacing: -0.4,
+height: 1.2x, dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+            Text("Ispirazione", inherit: true, color: Color(alpha: 1.0000, red: 0.4314, green:
+0.4314, blue: 0.4510, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono,
+Consolas, Noto Sans Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText],
+size: 9.5, weight: 600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1,
+dependencies: [DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+          ]>
+   Which: is too many
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart:165:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/l10n/ui_language_test.dart line 165
+The test description was:
+  it selection changes the real locale and persists
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +40 -17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: it selection changes the real locale and persists [E]
+  Test failed. See exception logs above.
+  The test description was: it selection changes the real locale and persists
+  
+00:27 +40 -17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: system changes only apply in follow-system mode
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: df1c8c9f-be7a-46d6-98c8-5b8c9ca57f63
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193530
+[http]     X-Nonce: 0623bc7b-e1bd-4280-b3b0-c93aba3c818f
+[http]     X-App-Signature: 33f89b37c7926d34de8f4d1fc3d342bb7a8dbe5b120aabf543c41bb5947b2e4f
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: df1c8c9f-be7a-46d6-98c8-5b8c9ca57f63
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: ja
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193530
+[http]     X-Nonce: 6e5dd27e-f217-43d7-9c98-4baa24abc047
+[http]     X-App-Signature: a9bd0bed4cf8a6cf1c8588d0abcbb3b8c75f962bc22a1bc9ad6eee95acb719fe
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: df1c8c9f-be7a-46d6-98c8-5b8c9ca57f63
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193531
+[http]     X-Nonce: 1e0986e9-31c4-4ef9-8a83-8baa6b9c36b7
+[http]     X-App-Signature: 680cd3855432e97ac32792b043eccd2ab5099cff20a02bbe0a8ca9244e7ee2da
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: df1c8c9f-be7a-46d6-98c8-5b8c9ca57f63
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: zh-Hant
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193531
+[http]     X-Nonce: 1cee3e28-14a8-458b-8511-398ffdb3929e
+[http]     X-App-Signature: a4828753488785213854ffcd21411cc42d2edfa9a57c6cd769e4a2a2e2075fcd
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:28 +41 -17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: dismissal does not change the preference
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 0a31910e-ffaa-48ab-8e33-2ca9009d7699
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193531
+[http]     X-Nonce: bfddf9b4-e87b-413b-be82-7f40bbf4a774
+[http]     X-App-Signature: b9868a917f06205cab81a16d58c75ab12fe753da64024dfcb04698e8724e46df
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 0a31910e-ffaa-48ab-8e33-2ca9009d7699
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193531
+[http]     X-Nonce: a0b28b63-6ab4-4f9f-9cb7-253da582ba81
+[http]     X-App-Signature: 4202dfdcc5755adff521ba29338ea60efeeccd8e21dcd9199e8e5a67be882505
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:28 +42 -17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: save failure stays on the picker and preserves selection
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 4a4fbb11-58e7-4dfd-afbf-fe07bc89daa8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193531
+[http]     X-Nonce: d3dee9e9-be31-487a-b8a7-4a0df654bac7
+[http]     X-App-Signature: 9c37ad6ccb13ef03c1e54e254ef7275fc4f1586fbb855487c5ec286dacfbbc83
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 4a4fbb11-58e7-4dfd-afbf-fe07bc89daa8
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: de
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796193532
+[http]     X-Nonce: 7f709ab9-c74d-4bc9-b52b-b0ab4c47b0c9
+[http]     X-App-Signature: 91510192ab770f29cee30763c83fd63999a67792f6192834048e9fb1acc30dcd
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:29 +43 -17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: invalid stored values follow the system; serialized writes keep the latest choice
+00:29 +44 -17: C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: interface language does not change the draft or the default lyrics language
+00:29 +45 -17: Some tests failed.
+
+Failing tests:
+  C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: ar selection changes the real locale and persists
+  C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: de selection changes the real locale and persists
+  C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: en selection changes the real locale and persists
+  C:/7277work/其它/aiMusic/test/l10n/ui_language_test.dart: es selection changes the real locale and persists
+  ... and 13 more

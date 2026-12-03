@@ -1,0 +1,921 @@
+﻿dart.exe : Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+所在位置 行:1 字符: 616
++ ... t -First 8; & $dart $snap test test/pages/create_home_test.dart test/ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flutter assets ...st this source!:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 99.0.0 (111.0.0 available)
+  analyzer 12.1.0 (14.7.0 available)
+  archive 4.6.0 (4.7.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  built_value 8.13.0 (8.13.1 available)
+  cli_util 0.5.2 (0.6.2 available)
+  code_assets 2.1.0 (2.2.0 available)
+  coverage 1.15.1 (1.16.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  cupertino_ui 1.1.6 (1.1.7 available)
+  dart_style 3.1.8 (3.1.14 available)
+  device_info_plus 12.3.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  flutter_secure_storage 10.3.4 (11.2.0 available)
+  flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+  flutter_secure_storage_windows 4.1.0 (4.2.2 available)
+  go_router 18.1.2 (18.1.5 available)
+  image 4.12.0 (4.13.1 available)
+  image_picker_ios 0.8.13+14 (0.8.13+16 available)
+  in_app_purchase_storekit 0.4.16 (0.4.17 available)
+  jni 1.1.2 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.10.0 (1.12.0 available)
+  melos 7.8.2 (8.10.1 available)
+  native_toolchain_c 0.19.5 (0.19.6 available)
+  objective_c 9.6.2 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  package_info_plus 8.3.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  pigeon 27.3.0 (30.0.4 available)
+  pub_updater 0.5.0 (0.6.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences_android 2.5.4 (2.5.5 available)
+  shared_preferences_foundation 2.6.1 (2.6.2 available)
+  sqflite 2.4.5 (2.4.6 available)
+  sqflite_android 2.4.5 (2.4.6 available)
+  sqflite_common 2.5.14 (2.5.17 available)
+  sqflite_common_ffi 2.4.5 (2.4.7 available)
+  sqflite_darwin 2.4.4+1 (2.4.6 available)
+  sqflite_platform_interface 2.4.3 (2.4.4 available)
+  sqlite3 3.8.0 (3.9.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test 1.31.1 (1.33.0 available)
+  test_api 0.7.12 (0.7.15 available)
+  test_core 0.6.18 (0.6.21 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  video_player_android 2.12.2 (2.13.0 available)
+  video_player_avfoundation 2.12.3 (2.12.5 available)
+  win32 5.15.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+Got dependencies!
+55 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/7277work/其它/aiMusic/test/pages/create_home_test.dart
+00:00 +0: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: P01 default: one grid, the prompt, the summary row and one primary action
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'composer'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:37:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart line 37
+The test description was:
+  P01 default: one grid, the prompt, the summary row and one primary action
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -1: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:03 +0 -1: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: P01 default: one grid, the prompt, the summary row and one primary action [E]
+  Test failed. See exception logs above.
+  The test description was: P01 default: one grid, the prompt, the summary row and one primary action
+  
+Warning: At least one test in this suite creates an HttpClient. When running a test suite that uses
+TestWidgetsFlutterBinding, all HTTP requests will return status code 400, and no network request
+will actually be made. Any test expecting a real network connection and status code will fail.
+To test code that needs an HttpClient, provide your own HttpClient implementation to the code under
+test, so that your test can consistently provide a testable response to the code under test.
+00:04 +0 -1: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: removed: the Music chip, the Preview/Full control, the send arrow, the standing artist note
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _DescendantWidgetFinder:<Found 0 widgets with type "ObsButton" descending from widgets
+with key [<'composer'>]: []>
+   Which: means none were found but one was expected
+one primary action
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:105:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart line 105
+The test description was:
+  removed: the Music chip, the Preview/Full control, the send arrow, the standing artist note
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +0 -2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+00:04 +0 -2: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: removed: the Music chip, the Preview/Full control, the send arrow, the standing artist note [E]
+  Test failed. See exception logs above.
+  The test description was: removed: the Music chip, the Preview/Full control, the send arrow, the standing artist note
+  
+00:05 +0 -2: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:828:30)
+#2      main.picked (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:50:8)
+#3      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:111:16)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  tap picks, tap again unpicks; one pick at a time; the draft holds it
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -3: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: a typed prompt enables the action, starts a preview and opens the generating page
+00:05 +0 -3: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick tap picks, tap again unpicks; one pick at a time; the draft holds it [E]
+  Test failed. See exception logs above.
+  The test description was: tap picks, tap again unpicks; one pick at a time; the draft holds it
+  
+Warning: At least one test in this suite creates an HttpClient. When running a test suite that uses
+TestWidgetsFlutterBinding, all HTTP requests will return status code 400, and no network request
+will actually be made. Any test expecting a real network connection and status code will fail.
+To test code that needs an HttpClient, provide your own HttpClient implementation to the code under
+test, so that your test can consistently provide a testable response to the code under test.
+00:05 +0 -3: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: a typed prompt enables the action, starts a preview and opens the generating page
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:124:20)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  a typed prompt enables the action, starts a preview and opens the generating page
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:05 +0 -4: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the play button previews without touching the pick
+00:05 +0 -4: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: a typed prompt enables the action, starts a preview and opens the generating page [E]
+  Test failed. See exception logs above.
+  The test description was: a typed prompt enables the action, starts a preview and opens the generating page
+  
+00:07 +0 -4: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: an artist in the prompt: the inline error under the field, nothing sent
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:152:20)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  an artist in the prompt: the inline error under the field, nothing sent
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +0 -5: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the play button previews without touching the pick
+00:07 +0 -5: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: an artist in the prompt: the inline error under the field, nothing sent [E]
+  Test failed. See exception logs above.
+  The test description was: an artist in the prompt: the inline error under the field, nothing sent
+  
+00:07 +0 -5: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the play button previews without touching the pick
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:65:18)
+<asynchronous suspension>
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:139:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  the play button previews without touching the pick
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +0 -6: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) the summary row unfolds and folds them, as a route
+00:07 +0 -6: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the play button previews without touching the pick [E]
+  Test failed. See exception logs above.
+  The test description was: the play button previews without touching the pick
+  
+00:08 +0 -6: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) the summary row unfolds and folds them, as a route
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with key [<'composer.summary'>]: []" (used in a call to "tap()") could
+not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2095:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:173:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  the summary row unfolds and folds them, as a route
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +0 -7: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the head's close button unpicks too
+00:08 +0 -7: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) the summary row unfolds and folds them, as a route [E]
+  Test failed. See exception logs above.
+  The test description was: the summary row unfolds and folds them, as a route
+  
+00:09 +0 -7: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) the selectors open their panels as routes and come back to the options
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with key [<'composer.vocals'>]: []" (used in a call to "tap()") could
+not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2095:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:200:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  the selectors open their panels as routes and come back to the options
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +0 -8: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the head's close button unpicks too
+00:09 +0 -8: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) the selectors open their panels as routes and come back to the options [E]
+  Test failed. See exception logs above.
+  The test description was: the selectors open their panels as routes and come back to the options
+  
+00:09 +0 -8: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the head's close button unpicks too
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:828:30)
+#2      main.picked (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:50:8)
+#3      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:174:14)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  the head's close button unpicks too
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +0 -9: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) a panel deep link opens the options under it
+00:09 +0 -9: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: single pick the head's close button unpicks too [E]
+  Test failed. See exception logs above.
+  The test description was: the head's close button unpicks too
+  
+00:10 +0 -9: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) a panel deep link opens the options under it
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'composer.options'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:241:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart line 241
+The test description was:
+  a panel deep link opens the options under it
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:10 +0 -10: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt head, name and three words; no free prompt, no photos, no mic; the card sets vocals and genre
+00:10 +0 -10: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) a panel deep link opens the options under it [E]
+  Test failed. See exception logs above.
+  The test description was: a panel deep link opens the options under it
+  
+00:10 +1 -10: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) Standard: the video switch shows, the action names the full song; no client-side gate
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with key [<'composer.length'>]: []" (used in a call to "tap()") could
+not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2095:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:252:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  Standard: the video switch shows, the action names the full song; no client-side gate
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +1 -11: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt a pick starts at a preview whatever default_model says (ADR-0036); the name goes on the action
+00:11 +1 -11: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: options (state C) Standard: the video switch shows, the action names the full song; no client-side gate [E]
+  Test failed. See exception logs above.
+  The test description was: Standard: the video switch shows, the action names the full song; no client-side gate
+  
+00:11 +2 -11: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: the primary action and the ledger (ADR-0035) a plan: the preview is "1 preview"
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:828:30)
+#2      main.createLabel (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:17:8)
+#3      main.<anonymous closure>.labelFor (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:299:14)
+<asynchronous suspension>
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:308:14)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  a plan: the preview is "1 preview"
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +2 -12: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt the third word closes the keyboard
+00:12 +2 -12: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: the primary action and the ledger (ADR-0035) a plan: the preview is "1 preview" [E]
+  Test failed. See exception logs above.
+  The test description was: a plan: the preview is "1 preview"
+  
+00:13 +3 -12: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: the primary action and the ledger (ADR-0035) nothing left: no cost promised; pressing lets the server answer and the paywall opens
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.widget (package:flutter_test/src/controller.dart:828:30)
+#2      main.createLabel (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:17:8)
+#3      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:325:16)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  nothing left: no cost promised; pressing lets the server answer and the paywall opens
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:13 +3 -13: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt input_required: 'Your words' with the card's hint, the action waits for them
+00:13 +3 -13: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: the primary action and the ledger (ADR-0035) nothing left: no cost promised; pressing lets the server answer and the paywall opens [E]
+  Test failed. See exception logs above.
+  The test description was: nothing left: no cost promised; pressing lets the server answer and the paywall opens
+  
+00:14 +4 -13: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: photos: the "+" button says how many are added
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _WidgetPredicateWidgetFinder:<Found 0 widgets with widget matching predicate: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:354:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart line 354
+The test description was:
+  photos: the "+" button says how many are added
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:14 +4 -14: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt the hint follows the language: server zh, English for the rest
+00:14 +4 -14: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: photos: the "+" button says how many are added [E]
+  Test failed. See exception logs above.
+  The test description was: photos: the "+" button says how many are added
+  
+00:15 +5 -14: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: dictation without permission explains and leaves voice mode
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 0 widgets with text containing Allow the microphone:
+[]>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart:369:5)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_home_test.dart line 369
+The test description was:
+  dictation without permission explains and leaves voice mode
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +5 -15: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+00:15 +5 -15: C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: dictation without permission explains and leaves voice mode [E]
+  Test failed. See exception logs above.
+  The test description was: dictation without permission explains and leaves voice mode
+  
+00:16 +5 -15: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:302:20)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  switching between free input and cards keeps every word
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:16 +5 -16: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt switching between free input and cards keeps every word [E]
+  Test failed. See exception logs above.
+  The test description was: switching between free input and cards keeps every word
+  
+00:16 +5 -16: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt dictation is free input: a picked card drops the voice route
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '/create'
+  Actual: '/create?mode=voice'
+   Which: is different. Both strings start the same, but the actual value also has the following
+trailing characters: ?mode=voic ...
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:346:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart line 346
+The test description was:
+  dictation is free input: a picked card drops the voice route
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +5 -17: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt dictation is free input: a picked card drops the voice route [E]
+  Test failed. See exception logs above.
+  The test description was: dictation is free input: a picked card drops the voice route
+  
+00:17 +5 -17: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt dictation in free input: the words are the prompt
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown running a test:
+Null check operator used on a null value
+
+When the exception was thrown, this was the stack:
+#0      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:360:25)
+<asynchronous suspension>
+#1      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#2      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  dictation in free input: the words are the prompt
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:17 +5 -18: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt dictation in free input: the words are the prompt [E]
+  Test failed. See exception logs above.
+  The test description was: dictation in free input: the words are the prompt
+  
+00:17 +5 -18: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: state B: the card in place of the prompt the video switch follows the card's default under Standard
+00:18 +6 -18: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: deep links (the former form) restore state B /create/template/<id>: the home, that tile picked and in view, its fields in the composer
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TypeWidgetFinder:<Found 0 widgets with type "MusicCreateHomePage": []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:414:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart line 414
+The test description was:
+  /create/template/<id>: the home, that tile picked and in view, its fields in the composer
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +6 -19: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: deep links (the former form) restore state B /create/template/<id>: the home, that tile picked and in view, its fields in the composer [E]
+  Test failed. See exception logs above.
+  The test description was: /create/template/<id>: the home, that tile picked and in view, its fields in the composer
+  
+00:19 +6 -19: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: deep links (the former form) restore state B ?template=<id>&options=1 keeps the options open
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '/create?options=1'
+  Actual: '/create/compose?options=1'
+   Which: is different.
+          Expected: /create?options=1 ...
+            Actual: /create/compose?o ...
+                           ^
+           Differ at offset 7
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:447:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart line 447
+The test description was:
+  ?template=<id>&options=1 keeps the options open
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:20 +6 -20: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: deep links (the former form) restore state B ?template=<id>&options=1 keeps the options open [E]
+  Test failed. See exception logs above.
+  The test description was: ?template=<id>&options=1 keeps the options open
+  
+00:20 +6 -20: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: deep links (the former form) restore state B offline: a template id picks the built-in template; the server entry takes over when the list lands
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _HitTestableWidgetFinder:<Found 0 widgets with key [<'tile.pet_anthem'>] (considering only
+hit-testable widgets with a RenderBox): []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:465:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart line 465
+The test description was:
+  offline: a template id picks the built-in template; the server entry takes over when the list
+  lands
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:22 +6 -21: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: deep links (the former form) restore state B offline: a template id picks the built-in template; the server entry takes over when the list lands [E]
+  Test failed. See exception logs above.
+  The test description was: offline: a template id picks the built-in template; the server entry takes over when the list lands
+  
+00:22 +6 -21: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: deep links (the former form) restore state B /create/template/custom: free input
+00:22 +7 -21: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) the first session in three decisions: pick, name, press — and the body is right
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: fa92cea0-0b75-48f0-9614-eb09e478aaae
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796105005
+[http]     X-Nonce: 00885628-556c-4f27-a91e-25ac1b770413
+[http]     X-App-Signature: b9dd08c8e9dfc84967e84b98397987f2f44a8c64e667ec99610d681d9ff4270d
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: fa92cea0-0b75-48f0-9614-eb09e478aaae
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796105005
+[http]     X-Nonce: 31a7d5e2-ce74-4d56-b2e2-5ea18d31469c
+[http]     X-App-Signature: 730bafcb70d083f123cf2bac8ceab6b7a211a3f6993b8f908c41986184f560c5
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:24 +8 -21: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) a card never sends the free prompt left behind
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:568:20)
+<asynchronous suspension>
+#13     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#14     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  a card never sends the free prompt left behind
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:24 +8 -22: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) a card never sends the free prompt left behind [E]
+  Test failed. See exception logs above.
+  The test description was: a card never sends the free prompt left behind
+  
+00:24 +8 -22: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required: 'Your words' are the description
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 5c947426-4c79-40b5-bd08-0574c07315d3
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796105006
+[http]     X-Nonce: 8fa4f487-cdf5-4bf7-8781-21ad406cd4e0
+[http]     X-App-Signature: f6540b6b68893e190f0a69a9b358d1f8a7d919e992de3b73fea57674d4819933
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 5c947426-4c79-40b5-bd08-0574c07315d3
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796105006
+[http]     X-Nonce: c445d4e5-b123-4c4c-af5f-82a72fe133a1
+[http]     X-App-Signature: 88e1c43ecdb570a1822fcf1c0391b9f760a00fab9a29b1b07658c313eacd0845
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:25 +9 -22: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) input_required false: the card alone — never the style or hint
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 19d19d39-a9bd-4306-869d-8da6667ef9cc
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796105007
+[http]     X-Nonce: 960f0372-3e36-4193-98d9-2cef1b9cd50a
+[http]     X-App-Signature: 3316d8e61fb22a23d5002fb57b07429c8b60bd4d383ba9c41e295be03e50ead6
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 19d19d39-a9bd-4306-869d-8da6667ef9cc
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796105007
+[http]     X-Nonce: ebb45159-2b72-48e3-b92e-2270a0d788e3
+[http]     X-App-Signature: 48bf222f94868feb5f027ba43c18be8be8a3a979280293e6e78e3a757c9857e8
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:26 +10 -22: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) the offline grid: the template id is the scene slug
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 3533356d-5a7b-4036-a6a4-2056d0ef4909
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796105008
+[http]     X-Nonce: 24af9b34-fcbd-4243-b509-cd025ed50717
+[http]     X-App-Signature: 2926bdcdb3760d6d789c9a819e841df9c6e0b3e61f3376a2057e81cccf7a21df
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 3533356d-5a7b-4036-a6a4-2056d0ef4909
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796105008
+[http]     X-Nonce: 4d3f1bff-08d8-4a79-862c-6c271a12b041
+[http]     X-App-Signature: 1f3a857925e0ff9661303d02a2d085c0a967783b4a9eede85cb766eddb037f0e
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:27 +11 -22: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) free input: no scene, and the folded name and words are not sent
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.show (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:65:18)
+<asynchronous suspension>
+#4      main.tapTile (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:72:5)
+<asynchronous suspension>
+#5      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:635:9)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  free input: no scene, and the folded name and words are not sent
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:28 +11 -23: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) free input: no scene, and the folded name and words are not sent [E]
+  Test failed. See exception logs above.
+  The test description was: free input: no scene, and the folded name and words are not sent
+  
+00:28 +11 -23: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: what /v1/generate receives (contract 02 v2.1) an unknown scene refetches the list (40001 details.inspiration)
+00:29 +12 -23: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) a picked card never asks for a name or words (§1.3): the card alone is sent
+00:30 +13 -23: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) an artist in the name: the inline error under it, nothing sent
+00:31 +14 -23: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) an artist in the three words: the error under them, not in a banner
+00:31 +15 -23: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) own lyrics need the ownership confirmation; the options open to show it
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.send (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:88:18)
+<asynchronous suspension>
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/create_pick_test.dart:777:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  own lyrics need the ownership confirmation; the options open to show it
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:33 +15 -24: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) own lyrics need the ownership confirmation; the options open to show it [E]
+  Test failed. See exception logs above.
+  The test description was: own lyrics need the ownership confirmation; the options open to show it
+  
+00:33 +15 -24: C:/7277work/其它/aiMusic/test/pages/create_pick_test.dart: validation in the composer (P18) once the song opens, the Create tab is back on its home, draft kept
+00:34 +16 -24: Some tests failed.
+
+Failing tests:
+  C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: P01 default: one grid, the prompt, the summary row and one primary action
+  C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: a typed prompt enables the action, starts a preview and opens the generating page
+  C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: an artist in the prompt: the inline error under the field, nothing sent
+  C:/7277work/其它/aiMusic/test/pages/create_home_test.dart: dictation without permission explains and leaves voice mode
+  ... and 20 more

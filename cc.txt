@@ -1,0 +1,832 @@
+﻿dart.exe : Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+所在位置 行:1 字符: 739
++ ... ct -Last 2; & $dart $snap test packages/ui_kit/test/components/conten ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flutter assets ...st this source!:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 99.0.0 (111.0.0 available)
+  analyzer 12.1.0 (14.7.0 available)
+  archive 4.6.0 (4.7.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  cli_util 0.5.2 (0.6.1 available)
+  code_assets 2.1.0 (2.2.0 available)
+  coverage 1.15.1 (1.16.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  cupertino_ui 1.1.6 (1.1.7 available)
+  dart_style 3.1.8 (3.1.14 available)
+  device_info_plus 12.3.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  flutter_secure_storage 10.3.4 (11.2.0 available)
+  flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+  flutter_secure_storage_windows 4.1.0 (4.2.2 available)
+  go_router 18.1.2 (18.1.4 available)
+  image 4.12.0 (4.13.1 available)
+  image_picker_ios 0.8.13+14 (0.8.13+16 available)
+  in_app_purchase_storekit 0.4.16 (0.4.17 available)
+  jni 1.1.2 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.10.0 (1.11.1 available)
+  melos 7.8.2 (8.10.1 available)
+  native_toolchain_c 0.19.5 (0.19.6 available)
+  objective_c 9.6.2 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  package_info_plus 8.3.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  pigeon 27.3.0 (30.0.4 available)
+  pub_updater 0.5.0 (0.6.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences_android 2.5.4 (2.5.5 available)
+  shared_preferences_foundation 2.6.1 (2.6.2 available)
+  sqflite 2.4.5 (2.4.6 available)
+  sqflite_android 2.4.5 (2.4.6 available)
+  sqflite_common 2.5.14 (2.5.17 available)
+  sqflite_common_ffi 2.4.5 (2.4.7 available)
+  sqflite_darwin 2.4.4+1 (2.4.6 available)
+  sqflite_platform_interface 2.4.3 (2.4.4 available)
+  sqlite3 3.8.0 (3.9.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test 1.31.1 (1.33.0 available)
+  test_api 0.7.12 (0.7.15 available)
+  test_core 0.6.18 (0.6.21 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  video_player_android 2.12.2 (2.13.0 available)
+  video_player_avfoundation 2.12.3 (2.12.5 available)
+  win32 5.15.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+Got dependencies!
+54 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart
+00:00 +0: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: paywall golden · light
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/paywall_light.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 631
+Test Image: 393 X 602
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:01 +0 -1: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: paywall golden · light [E]
+  Test failed. See exception logs above.
+  The test description was: paywall golden · light
+  
+00:01 +0 -1: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: paywall golden · dark
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/paywall_dark.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 631
+Test Image: 393 X 602
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:01 +0 -2: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: paywall golden · dark [E]
+  Test failed. See exception logs above.
+  The test description was: paywall golden · dark
+  
+00:01 +0 -2: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: paywall golden · rtl
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/paywall_rtl.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 631
+Test Image: 393 X 602
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -3: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:01 +0 -3: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: paywall golden · rtl [E]
+  Test failed. See exception logs above.
+  The test description was: paywall golden · rtl
+  
+00:01 +0 -3: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: download golden · light
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/download_light.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 682
+Test Image: 393 X 544
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:01 +0 -4: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: download golden · light [E]
+  Test failed. See exception logs above.
+  The test description was: download golden · light
+  
+00:01 +0 -4: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: download golden · dark
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/download_dark.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 682
+Test Image: 393 X 544
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -5: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:01 +0 -5: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: download golden · dark [E]
+  Test failed. See exception logs above.
+  The test description was: download golden · dark
+  
+00:01 +0 -5: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: download golden · rtl
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/download_rtl.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 682
+Test Image: 393 X 544
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -6: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:01 +0 -6: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: download golden · rtl [E]
+  Test failed. See exception logs above.
+  The test description was: download golden · rtl
+  
+00:02 +0 -6: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: library golden · light
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/library_light.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 667
+Test Image: 393 X 598
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -7: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:02 +0 -7: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: library golden · light [E]
+  Test failed. See exception logs above.
+  The test description was: library golden · light
+  
+00:02 +0 -7: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: library golden · dark
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/library_dark.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 667
+Test Image: 393 X 598
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -8: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:02 +0 -8: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: library golden · dark [E]
+  Test failed. See exception logs above.
+  The test description was: library golden · dark
+  
+00:02 +0 -8: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: library golden · rtl
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/library_rtl.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 667
+Test Image: 393 X 598
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -9: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:02 +0 -9: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: library golden · rtl [E]
+  Test failed. See exception logs above.
+  The test description was: library golden · rtl
+  
+00:02 +0 -9: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: detail_settings golden · light
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/detail_settings_light.png": Pixel test failed, image sizes do not
+match.
+Master Image: 393 X 807
+Test Image: 393 X 766
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -10: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:02 +0 -10: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: detail_settings golden · light [E]
+  Test failed. See exception logs above.
+  The test description was: detail_settings golden · light
+  
+00:03 +0 -10: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: detail_settings golden · dark
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/detail_settings_dark.png": Pixel test failed, image sizes do not
+match.
+Master Image: 393 X 807
+Test Image: 393 X 766
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +0 -11: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:03 +0 -11: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: detail_settings golden · dark [E]
+  Test failed. See exception logs above.
+  The test description was: detail_settings golden · dark
+  
+00:03 +1 -11: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: detail_settings golden · rtl
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/detail_settings_rtl.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 807
+Test Image: 393 X 766
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -12: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region search narrows the list and reports no match
+00:03 +1 -12: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: detail_settings golden · rtl [E]
+  Test failed. See exception logs above.
+  The test description was: detail_settings golden · rtl
+  
+00:03 +1 -12: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: festival golden · light
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/festival_light.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 690
+Test Image: 393 X 765
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -13: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region search narrows the list and reports no match
+00:03 +1 -13: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: festival golden · light [E]
+  Test failed. See exception logs above.
+  The test description was: festival golden · light
+  
+00:03 +1 -13: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: festival golden · dark
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/festival_dark.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 690
+Test Image: 393 X 765
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +1 -14: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region search narrows the list and reports no match
+00:03 +1 -14: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: festival golden · dark [E]
+  Test failed. See exception logs above.
+  The test description was: festival golden · dark
+  
+00:04 +2 -14: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: festival golden · rtl
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown while running async test code:
+Golden "../goldens/components/festival_rtl.png": Pixel test failed, image sizes do not match.
+Master Image: 393 X 690
+Test Image: 393 X 765
+Failure feedback can be found at
+/C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/components/failures
+
+When the exception was thrown, this was the stack:
+#0      LocalFileComparator.compare (package:flutter_test/src/_goldens_io.dart:108:5)
+<asynchronous suspension>
+#1      MatchesGoldenFile.matchAsync.<anonymous closure> (package:flutter_test/src/_matchers_io.dart:124:32)
+<asynchronous suspension>
+<asynchronous suspension>
+#3      _expect.<anonymous closure> (package:matcher/src/expect/expect.dart:153:17)
+<asynchronous suspension>
+<asynchronous suspension>
+#5      expectLater.<anonymous closure> (package:flutter_test/src/widget_tester.dart:508:19)
+<asynchronous suspension>
+#6      goldenSheet.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/packages/ui_kit/test/support/harness.dart:77:7)
+<asynchronous suspension>
+#7      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#8      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 3 frames from dart:async and package:stack_trace)
+
+The exception was caught asynchronously.
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +2 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P04 photos opens the picker, shows the count, removes, creates
+00:04 +2 -15: C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: festival golden · rtl [E]
+  Test failed. See exception logs above.
+  The test description was: festival golden · rtl
+  
+00:04 +3 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P04 photos opens the picker, shows the count, removes, creates
+00:04 +4 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P04 photos opens the picker, shows the count, removes, creates
+00:04 +5 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P04 photos opens the picker, shows the count, removes, creates
+00:04 +6 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P04 photos opens the picker, shows the count, removes, creates
+00:04 +7 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P04 photos opens the picker, shows the count, removes, creates
+00:04 +8 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P04 photos opens the picker, shows the count, removes, creates
+00:04 +9 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Premier lists WAV only once the WAV switch is on
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 0c8d9cdd-6e6b-42cb-b50d-18416971c570
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1795593407
+[http]     X-Nonce: 48a205d1-a9fd-4b88-9763-935f2fbb3b27
+[http]     X-App-Signature: 1f70372d50f2176e150e081ad306be3b8964bf05b58de942695f37c67bc0ae52
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:05 +10 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall with the WAV switch on, Premier lists MP3 + WAV
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 947ae65a-026a-4869-b5e9-a2699d375b56
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1795593408
+[http]     X-Nonce: d5a1e268-01d0-478c-8818-43a72f42af9e
+[http]     X-App-Signature: a353c5c38d7b140c938874f0a9599a3bbcf7caabcbadc3fb93902773364afdfb
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:05 +11 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Weekly Pro leads and is preselected: price per week, the App Store's first-week discount, no free or unlimited wording
+00:05 +12 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall a pack changes the CTA and drops the renewal terms
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: a963a9bb-5dfc-4ffb-8e51-878197b90b79
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1795593408
+[http]     X-Nonce: e4bf7a50-d2ec-4611-be7c-ff45baab0e4e
+[http]     X-App-Signature: a3dcfdc0f33fdb2eb8b4de4ba97ce2f9eb20cc6dc29898e3fd9cc5db93d2f61a
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:06 +13 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall offer=packs: the credit packs lead with the recommended one preselected; subscriptions wait behind a link
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 9286b071-fed8-4847-9882-e48213076ed1
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1795593409
+[http]     X-Nonce: 78eb324b-77b2-4cb3-8e41-861a4bffcd2b
+[http]     X-App-Signature: bf3e844f54fdcf8feb70bdc30023fc74d5e6926dc561e91c2cf94c99ec0979b8
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:06 +14 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall offer=subscription leads with the plans even when a pack was recommended
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: ecc8b333-dceb-4da3-b511-8df8b70dc2ad
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1795593409
+[http]     X-Nonce: 9b8bf0d5-1f88-4eb7-975c-b0e7d9fc160a
+[http]     X-App-Signature: 2f583cb9ceaca49c8f327e120ced8f58ef9d2a56f5500aa6050033d1908deaeb
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:06 +15 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall no offer (only an error code): the plans, with the packs listed too
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: e2d4f1c5-ad57-481c-a430-311079b4a35e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1795593409
+[http]     X-Nonce: a7b68cbe-db7e-4632-be86-410dec835f35
+[http]     X-App-Signature: d1167fad38c8d0d3d44ad1397bd49d39f83d4c624a55dc7b5257e25857d5b750
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:06 +16 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Not now closes back to where it came from
+00:07 +17 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P10 share theme and layout change the card; lyrics copy
+00:07 +18 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P11 download no WAV row while the WAV switch is off (production default)
+00:08 +19 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P11 download Premier, switch on, a song without a WAV render: a note, never the paywall
+00:08 +20 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P11 download license details, MP3 save, WAV locked for non-Premier
+00:08 +21 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P11 download a refunded or free work shows the locked state (§8.4)
+00:08 +22 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 / P15 settings default lyrics language, about
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: d2e60dfc-8745-4cdb-9a3c-75ed3e483118
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1795593411
+[http]     X-Nonce: b71e4bcd-9302-49db-8b07-59ab2a38fa4d
+[http]     X-App-Signature: 019b8724f6d02b75bfc9e6bd1f2f9355c3f4c8892781cdec995a998829fb8d85
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:09 +23 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 profile credits and the full account ID; the copy button puts it on the clipboard
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: cece6fde-15fb-4d9e-8e58-a411e6a8f724
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1795593412
+[http]     X-Nonce: 3c9280bc-5555-4fa0-ba8d-b8c6b9f7fabd
+[http]     X-App-Signature: 7ea919b16b1943752b3a163c99ed99c94bdb75d97dfb3d3c6800ac96826f917c
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:09 +24 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 profile before the session and the balance are known: dashes, no copy button
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 590cbf97-dc93-483e-995e-00ee907cbe4a
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1795593412
+[http]     X-Nonce: 1fb354cf-b554-4d8a-8a0c-841c67be2243
+[http]     X-App-Signature: 2497b17ca32e563465e0045ead181536fadb6c0aa72fdb474a92d33f932ecc3d
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:10 +25 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P16 festival an occasion card picks its tile on the create home with the festival set
+00:10 +26 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P17 unavailable retry returns to create; the library stays reachable
+00:10 +27 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: deep links an unknown link opens the create home
+00:10 +28 -15: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: deep links each tab keeps its own stack
+00:11 +29 -15: Some tests failed.
+
+Failing tests:
+  C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: detail_settings golden · dark
+  C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: detail_settings golden · light
+  C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: detail_settings golden · rtl
+  C:/7277work/其它/aiMusic/packages/ui_kit/test/components/content_components_test.dart: download golden · dark
+  ... and 11 more

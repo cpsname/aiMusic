@@ -1,0 +1,53 @@
+﻿Analyzing lib, packages...
+
+warning - packages\ui_kit\lib\src\components\form_field_label.dart:4:8 - Unused import: '../tokens/songlet_metrics.dart'. Try removing the import directive. - unused_import
+warning - packages\ui_kit\lib\src\components\synced_lyrics_view.dart:5:8 - Unused import: '../tokens/songlet_elevation.dart'. Try removing the import directive. - unused_import
+warning - packages\ui_kit\lib\src\obs_button.dart:5:8 - Unused import: 'tokens/songlet_type.dart'. Try removing the import directive. - unused_import
+   info - lib\ui\create\music_composer_model.dart:100:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\ui\create\music_generating_page.dart:431:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\ui\create\music_inspiration_labels.dart:59:5 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\ui\create\music_inspiration_labels.dart:70:5 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\ui\create\music_inspiration_labels.dart:92:5 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\ui\create\music_region_sheet.dart:165:22 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - lib\ui\library\music_collection_page.dart:194:21 - The variable name '_LastSevenDays' isn't a lowerCamelCase identifier. Try changing the name to follow the lowerCamelCase style. - non_constant_identifier_names
+   info - lib\ui\mv\music_mv_entry.dart:262:18 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - lib\ui\paywall\music_paywall_page.dart:106:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\ui\paywall\music_paywall_page.dart:582:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\ui\paywall\music_paywall_page.dart:619:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\ui\paywall\music_paywall_page.dart:639:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib\ui\player\music_song_page.dart:108:29 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - lib\ui\routing\music_app_router.dart:9:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\songlet_kit.dart:37:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\songlet_kit.dart:57:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\songlet_kit.dart:74:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\creation\application\music_generation_controller.dart:15:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\export\application\music_export_service.dart:7:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\mv\application\music_mv_launcher.dart:8:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\mv\application\music_mv_providers.dart:16:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\mv\application\music_mv_runner.dart:7:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\mv\application\music_mv_state.dart:6:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\mv\data\music_sqlite_music_video_repository.dart:6:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\store\application\music_store_providers.dart:15:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\store\application\music_store_providers.dart:19:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\store\application\music_store_providers.dart:87:5 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - packages\songlet_kit\lib\src\store\data\music_account_repositories.dart:4:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\store\data\music_entitlement_remote_impl.dart:5:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\songlet_kit\lib\src\store\data\music_iap_repository.dart:5:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\ui_kit\lib\src\components\brand_header.dart:145:25 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\components\composer_card.dart:111:53 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\components\plan_card.dart:230:18 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\components\selection_mark.dart:32:18 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\components\status_pill.dart:52:48 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\components\story_cards.dart:289:37 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\components\story_cards.dart:371:16 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\components\surface_card.dart:90:33 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\components\surface_card.dart:216:72 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\components\surface_card.dart:262:55 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\obs_button.dart:85:18 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\obs_button.dart:92:31 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\pill_chip.dart:41:18 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\src\theme.dart:192:45 - The value of the argument is redundant because it matches the default value. Try removing the argument. - avoid_redundant_argument_values
+   info - packages\ui_kit\lib\ui_kit.dart:48:1 - Sort directive sections alphabetically. Try sorting the directives. - directives_ordering
+   info - packages\ui_kit\test\flutter_test_config.dart:5:8 - The import of 'package:flutter_test/flutter_test.dart' is unnecessary because all of the used elements are also provided by the import of 'dart:async'. Try removing the import directive. - unnecessary_import
+
+49 issues found.

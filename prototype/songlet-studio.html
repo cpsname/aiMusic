@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Songlet Studio — 4.0 可点击原型</title>
+<style>
+  :root{
+    --paper:#F3EFE6; --paper2:#EAE4D6; --ink:#12100F;
+    --pink:#FF3E8A; --cobalt:#2B3AF2; --sun:#FFD23F; --mint:#8CE0C4;
+    --line:rgba(18,16,15,.14);
+    --r:26px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%}
+  body{
+    font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--paper2);color:var(--ink);
+    display:flex;justify-content:center;align-items:flex-start;gap:34px;padding:26px;
+  }
+  /* left index */
+  .rail{width:246px;flex:0 0 246px;position:sticky;top:26px}
+  .rail .brand{display:flex;align-items:center;gap:8px;margin-bottom:2px}
+  .rail .dot{width:9px;height:9px;border-radius:50%;background:var(--pink)}
+  .rail h1{font-size:14px;letter-spacing:.18em;text-transform:uppercase;margin:0;font-weight:800}
+  .rail p{font-size:12.5px;line-height:1.5;color:#6c655c;margin:8px 0 14px}
+  .rail button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:transparent;
+    border:1.5px solid transparent;border-radius:12px;padding:8px 10px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
+  .rail button:hover{background:#fff7}
+  .rail button.on{background:#fff;border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+  .rail .n{font-size:11px;color:#8a8177;width:16px;font-variant-numeric:tabular-nums}
+  .tag{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#8a8177;margin:16px 0 4px;font-weight:800}
+
+  /* phone */
+  .phone{width:392px;height:846px;flex:0 0 392px;background:var(--paper);border:2px solid var(--ink);
+    border-radius:44px;position:relative;overflow:hidden;box-shadow:16px 16px 0 #00000014}
+  .notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:104px;height:24px;background:var(--ink);border-radius:12px;z-index:90}
+  .status{position:absolute;top:13px;left:24px;right:24px;display:flex;justify-content:space-between;
+    font-size:11px;font-weight:800;letter-spacing:.04em;z-index:89}
+  .screen{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;padding:50px 18px 40px;scrollbar-width:none;animation:enter .28s cubic-bezier(.2,0,0,1)}
+  .screen::-webkit-scrollbar{display:none}
+  @keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+  /* type */
+  .kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#7d746a;font-weight:800}
+  .display{font-size:38px;line-height:.95;letter-spacing:-.045em;font-weight:900;margin:8px 0 0}
+  .display.sm{font-size:27px}
+  .body{font-size:13.5px;line-height:1.5;color:#5f574e}
+  .mono{font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#7d746a}
+
+  /* surfaces */
+  .plate{background:var(--ink);color:var(--paper);border-radius:var(--r)}
+  .card{background:#fff;border:1.5px solid var(--ink);border-radius:22px;box-shadow:5px 5px 0 var(--ink);padding:14px}
+  .flat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:15px;
+    border:1.5px solid var(--ink);border-radius:999px;font:inherit;font-weight:900;font-size:15px;cursor:pointer;
+    background:var(--sun);color:var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .08s,box-shadow .08s}
+  .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+  .btn.ink{background:var(--ink);color:var(--paper)}
+  .btn.pink{background:var(--pink);color:#fff}
+  .btn.line{background:transparent;box-shadow:none;border-style:dashed}
+  .chip{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1.5px solid var(--ink);
+    background:transparent;font:inherit;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap}
+  .chip.on{background:var(--ink);color:var(--paper)}
+  .iconbtn{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;display:grid;place-items:center;
+    cursor:pointer;font-size:15px;font-weight:900;box-shadow:3px 3px 0 var(--ink)}
+  .row{display:flex;align-items:center;gap:10px}
+  .spread{display:flex;align-items:center;justify-content:space-between;gap:10px}
+
+  /* halftone + photo blocks */
+  .photo{position:relative;overflow:hidden;border-radius:20px;background:var(--paper2)}
+  .photo::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.22) 1px,transparent 1.1px);
+    background-size:5px 5px;mix-blend-mode:multiply;opacity:.5}
+  .p1{background:linear-gradient(155deg,#FF9E6B,#C0202B)}
+  .p2{background:linear-gradient(155deg,#8FA6FF,#1F2FA8)}
+  .p3{background:linear-gradient(155deg,#FFE39A,#CE8E18)}
+  .p4{background:linear-gradient(155deg,#B6F0DA,#1E7A5E)}
+  .p5{background:linear-gradient(155deg,#FFB3D2,#A01A56)}
+  .p6{background:linear-gradient(150deg,#E8E2D4,#A79A85)}
+  .photo .cap{position:absolute;left:12px;right:12px;bottom:11px;color:#fff;z-index:2;
+    font-size:17px;font-weight:900;letter-spacing:-.02em;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+  .photo .num{position:absolute;top:10px;left:12px;z-index:2;color:#fff;font-size:11px;font-weight:900;letter-spacing:.14em}
+
+  /* cover */
+  .cover{position:relative;margin:-50px -18px 0;height:470px}
+  .cover .photo{position:absolute;inset:0;border-radius:0}
+  .cover .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,7,.15) 0%,rgba(10,8,7,.05) 35%,rgba(10,8,7,.86) 100%)}
+  .cover .inner{position:absolute;left:20px;right:20px;bottom:22px;color:#fff}
+  .sticker{display:inline-block;transform:rotate(-4deg);background:var(--pink);color:#fff;border:1.5px solid #12100F;
+    padding:6px 11px;border-radius:6px;font-size:10px;font-weight:900;letter-spacing:.16em;
+    box-shadow:3px 3px 0 rgba(0,0,0,.45);animation:wobble 5s ease-in-out infinite}
+  @keyframes wobble{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-1.5deg) translateY(-2px)}}
+  .cover h2{font-size:44px;line-height:.9;letter-spacing:-.05em;font-weight:900;margin:12px 0 0;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+
+  /* gallery cards */
+  .stack{display:grid;gap:14px;margin-top:14px}
+  .gcard{position:relative;display:block;width:100%;padding:0;border:0;background:transparent;cursor:pointer;text-align:left}
+  .gcard .photo{height:196px;border:1.5px solid var(--ink);box-shadow:6px 6px 0 rgba(18,16,15,.85)}
+  .gcard:nth-child(odd) .photo{transform:rotate(-.5deg)}
+  .gcard:nth-child(even) .photo{transform:rotate(.5deg)}
+  .gcard:active .photo{transform:translate(2px,2px);box-shadow:3px 3px 0 rgba(18,16,15,.85)}
+  .gcard .meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:9px;padding:0 2px}
+
+  /* workbench */
+  .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 4px}
+  .slot{min-height:92px;border:1.5px dashed rgba(18,16,15,.35);border-radius:16px;padding:9px;
+    display:flex;flex-direction:column;justify-content:space-between;background:#fff8}
+  .slot.filled{border-style:solid;border-color:var(--ink);background:#fff;box-shadow:3px 3px 0 var(--ink)}
+  .slot .lab{font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:900;color:#8a8177}
+  .slot .val{font-size:13px;font-weight:900;line-height:1.15}
+  .slot .val.empty{color:#b6ada0;font-weight:700}
+  .deck{position:relative;margin-top:14px;padding-top:12px;border-top:1.5px solid var(--line)}
+  .deck .tabs{display:flex;gap:6px;margin-bottom:10px}
+  .deck .tabs button{flex:1;border:1.5px solid var(--ink);background:transparent;border-radius:999px;padding:8px;
+    font:inherit;font-size:11px;font-weight:900;cursor:pointer}
+  .deck .tabs button.on{background:var(--ink);color:var(--paper)}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .tile{border:1.5px solid var(--ink);border-radius:16px;background:#fff;padding:11px;cursor:pointer;text-align:left;
+    font:inherit;font-weight:900;font-size:13px;box-shadow:3px 3px 0 var(--ink);transition:transform .08s}
+  .tile small{display:block;font-weight:700;font-size:10px;color:#8a8177;margin-top:3px;letter-spacing:.02em}
+  .tile:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+
+  /* printing */
+  .printwrap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;
+    padding:40px 26px;background:var(--ink);color:var(--paper);gap:18px}
+  .printsheet{width:100%;border:1.5px solid #F3EFE6;border-radius:18px;padding:16px;background:#171412}
+  .pline{height:9px;border-radius:4px;background:#F3EFE633;margin:8px 0;animation:line 1.1s ease-in-out infinite}
+  .pline:nth-child(2){animation-delay:.12s;width:86%}
+  .pline:nth-child(3){animation-delay:.24s;width:72%}
+  .pline:nth-child(4){animation-delay:.36s;width:90%}
+  @keyframes line{0%,100%{opacity:.25}50%{opacity:1}}
+
+  /* song */
+  .sleeve{position:relative;aspect-ratio:1;border:1.5px solid var(--ink);border-radius:26px;overflow:hidden;
+    box-shadow:8px 8px 0 rgba(18,16,15,.85)}
+  .sleeve .stamp{position:absolute;top:12px;left:12px;transform:rotate(-3deg);background:var(--paper);border:1.5px solid var(--ink);
+    padding:4px 8px;border-radius:5px;font-size:9px;font-weight:900;letter-spacing:.14em}
+  .lyric{font-size:15.5px;line-height:1.55;font-weight:700;letter-spacing:-.01em;margin-top:12px}
+  .lyric em{font-style:normal;color:#8a8177;font-weight:600}
+
+  /* shelf */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .grid2 .photo{height:150px;border:1.5px solid var(--ink);box-shadow:4px 4px 0 rgba(18,16,15,.8)}
+  .stats{display:flex;gap:18px;margin-top:12px;padding:14px;border:1.5px solid var(--ink);border-radius:20px;background:#fff}
+  .stats div{flex:1}
+  .stats b{display:block;font-size:24px;letter-spacing:-.04em}
+
+  /* map sheet */
+  .sheet{position:absolute;inset:0;z-index:95;display:none}
+  .sheet.open{display:block}
+  .sheet .scrim{position:absolute;inset:0;background:rgba(10,8,7,.45)}
+  .sheet .panel{position:absolute;left:0;right:0;bottom:0;background:var(--paper);border-top:2px solid var(--ink);
+    border-radius:24px 24px 0 0;padding:20px 18px 26px;animation:up .24s cubic-bezier(.2,0,0,1)}
+  @keyframes up{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
+  .sheet .item{display:flex;justify-content:space-between;align-items:center;padding:13px 4px;border-bottom:1px solid var(--line);
+    font-size:14px;font-weight:800;cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;font-family:inherit;color:inherit}
+</style>
+</head>
+<body>
+
+<aside class="rail">
+  <div class="brand"><span class="dot"></span><h1>Songlet Studio</h1></div>
+  <p>4.0 可点击原型。旧版的三 Tab + 表单已被丢掉：现在是「封面 → 时刻 → 配料台 → 印刷 → 成曲」。</p>
+  <div class="tag">流程</div>
+  <button data-go="cover"><span class="n">01</span> 封面 / 开场</button>
+  <button data-go="gallery"><span class="n">02</span> 翻时刻</button>
+  <button data-go="bench"><span class="n">03</span> 配料台</button>
+  <button data-go="print"><span class="n">04</span> 印刷</button>
+  <button data-go="song"><span class="n">05</span> 成曲</button>
+  <div class="tag">常驻</div>
+  <button data-go="shelf"><span class="n">06</span> 收藏架</button>
+  <button data-go="you"><span class="n">07</span> 我的</button>
+  <div class="tag">说明</div>
+  <button data-go="map"><span class="n">◎</span> 页面地图</button>
+  <button data-go="reset"><span class="n">↺</span> 重置</button>
+</aside>
+
+<div class="phone">
+  <div class="notch"></div>
+  <div class="status"><span id="clock">9:41</span><span>●●●</span></div>
+  <div class="screen" id="screen"></div>
+  <div class="sheet" id="sheet">
+    <div class="scrim" data-close></div>
+    <div class="panel">
+      <div class="spread" style="margin-bottom:6px">
+        <div class="kicker">页面地图</div>
+        <button class="iconbtn" data-close>✕</button>
+      </div>
+      <button class="item" data-go="cover">封面 / 开场 <span>01</span></button>
+      <button class="item" data-go="gallery">翻时刻 <span>02</span></button>
+      <button class="item" data-go="bench">配料台 <span>03</span></button>
+      <button class="item" data-go="song">成曲 <span>05</span></button>
+      <button class="item" data-go="shelf">收藏架 <span>06</span></button>
+      <button class="item" data-go="you">我的 <span>07</span></button>
+    </div>
+  </div>
+</div>
+
+<script>
+const MOMENTS = [
+  {id:'birthday', n:'生日', en:'BIRTHDAY', p:'p1', hint:'给某个人的大日子'},
+  {id:'anniv',    n:'纪念日', en:'ANNIVERSARY', p:'p5', hint:'在一起的第几年'},
+  {id:'wedding',  n:'婚礼', en:'WEDDING', p:'p3', hint:'一生一次的场合'},
+  {id:'thanks',   n:'道谢', en:'THANKS', p:'p4', hint:'谢谢一直在的人'},
+  {id:'just',     n:'就是想说', en:'JUST BECAUSE', p:'p2', hint:'没有理由也可以'},
+];
+
+const DECKS = {
+  who:   [['妈妈','总会留一盏灯'],['朋友','一起熬过夜'],['爱人','走同一段路'],['自己','给自己一次']],
+  mood:  [['温柔','像清晨'],['热烈','像夏天'],['复古','像旧磁带'],['俏皮','像玩笑']],
+  memory:[['厨房的清晨','第一杯水'],['第一次旅行','走错的路'],['下雨的晚上','共用的伞'],['毕业那天','没说完的话']],
+};
+
+const S = {
+  screen:'cover', moment:null,
+  slot:{who:null, mood:null, memory:null},
+  deck:'who', playing:false,
+};
+
+const pad2 = n => String(n).padStart(2,'0');
+
+function slotsFilled(){ return Object.values(S.slot).every(Boolean); }
+function fill(tab, item){ S.slot[tab] = item; render(); }
+
+/* ---------- screens ---------- */
+const screens = {
+  cover: () => `
+    <div class="cover">
+      <div class="photo p1"></div>
+      <div class="veil"></div>
+      <div class="inner">
+        <span class="sticker">SONGLET · STUDIO</span>
+        <h2>把一句话<br>做成一首歌</h2>
+        <p style="color:#EDE7DA;font-size:13px;line-height:1.5;margin:12px 0 18px;max-width:280px">
+          不用表单。翻一张时刻，摆三样配料，按下印刷 —— 歌就出来了。
+        </p>
+        <button class="btn" data-go="gallery">开始翻时刻 →</button>
+        <div class="row" style="margin-top:12px;gap:8px">
+          <button class="btn ink" style="flex:1;box-shadow:none" data-go="shelf">我的收藏架</button>
+          <button class="btn line" style="flex:0 0 52px;color:#fff;border-color:#fff6;box-shadow:none" data-go="map">◎</button>
+        </div>
+      </div>
+    </div>
+  `,
+
+  gallery: () => `
+    <div class="spread">
+      <div>
+        <div class="kicker">第 1 步 / 共 3 步</div>
+        <div class="display sm" style="margin-top:6px">翻一个时刻</div>
+      </div>
+      <button class="iconbtn" data-go="cover">←</button>
+    </div>
+    <div class="stack">
+      ${MOMENTS.map((m,i)=>`
+        <button class="gcard" data-moment="${m.id}" data-go="bench">
+          <div class="photo ${m.p}">
+            <span class="num">${pad2(i+1)} / ${pad2(MOMENTS.length)}</span>
+            <span class="cap">${m.n}</span>
+          </div>
+          <div class="meta">
+            <span class="mono">${m.en}</span>
+            <span class="body" style="font-size:12px">${m.hint}</span>
+          </div>
+        </button>`).join('')}
+    </div>
+  `,
+
+  bench: () => {
+    const m = MOMENTS.find(x=>x.id===S.moment);
+    const deck = DECKS[S.deck];
+    const tab = (id,label) => `<button data-deck="${id}" class="${S.deck===id?'on':''}">${label}</button>`;
+    return `
+    <div class="spread">
+      <button class="iconbtn" data-go="gallery">←</button>
+      <div class="kicker">第 2 步 / 共 3 步</div>
+      <button class="iconbtn" data-go="map">◎</button>
+    </div>
+
+    <div style="margin-top:14px">
+      <div class="kicker">时刻</div>
+      <div class="display sm" style="margin-top:4px">${m ? m.n : '还没选时刻'}</div>
+    </div>
+
+    <div class="slots">
+      ${['who','mood','memory'].map(k=>{
+        const v = S.slot[k];
+        const lab = k==='who'?'写给谁':k==='mood'?'什么情绪':'哪段记忆';
+        return `<div class="slot ${v?'filled':''}" data-slot="${k}">
+          <span class="lab">${lab}</span>
+          <span class="val ${v?'':'empty'}">${v? v[0] : '点下面的卡片'}</span>
+        </div>`;
+      }).join('')}
+    </div>
+
+    <div class="deck">
+      <div class="tabs">
+        ${tab('who','写给谁')}${tab('mood','情绪')}${tab('memory','记忆')}
+      </div>
+      <div class="tiles">
+        ${deck.map(([name,hint])=>`
+          <button class="tile" data-fill="${S.deck}" data-name="${name}">
+            ${name}<small>${hint}</small>
+          </button>`).join('')}
+      </div>
+    </div>
+
+    <div style="height:16px"></div>
+    <button class="btn ${slotsFilled()?'pink':'line'}" ${slotsFilled()?'data-go="print"':'disabled style="opacity:.55"'}
+      >${slotsFilled()?'按下印刷 →':'还差 '+(3-Object.values(S.slot).filter(Boolean).length)+' 样配料'}</button>
+    <div class="body" style="font-size:11.5px;text-align:center;margin-top:10px">印刷先出 15 秒草稿，不满意可以再印</div>
+  `;
+  },
+
+  print: () => `
+    <div class="printwrap">
+      <div class="kicker" style="color:#8C8579">印刷中</div>
+      <div class="display" style="color:#F3EFE6;font-size:26px;text-align:center;line-height:1.1">
+        正在把<br>${S.slot.who?S.slot.who[0]:'这个人'}、${S.slot.mood?S.slot.mood[0]:'这种情绪'}<br>印成一首歌
+      </div>
+      <div class="printsheet">
+        <div class="pline" style="width:64%"></div>
+        <div class="pline"></div>
+        <div class="pline"></div>
+        <div class="pline"></div>
+        <div class="mono" style="margin-top:12px;color:#8C8579">15 秒草稿 · LYRIA</div>
+      </div>
+      <div class="mono" style="color:#8C8579">通常 8–12 秒</div>
+    </div>
+  `,
+
+  song: () => `
+    <div class="spread">
+      <button class="iconbtn" data-go="bench">←</button>
+      <div class="kicker">第 3 步 / 共 3 步</div>
+      <button class="iconbtn" data-go="map">◎</button>
+    </div>
+
+    <div class="sleeve ${(MOMENTS.find(m=>m.id===S.moment)||{}).p||'p1'}" style="margin-top:14px">
+      <div class="photo" style="position:absolute;inset:0;border-radius:0"></div>
+      <div class="stamp">A1 · LYRIA 3</div>
+      <div style="position:absolute;left:14px;right:14px;bottom:14px;color:#fff;z-index:3">
+        <div class="mono" style="color:#fffD">${(MOMENTS.find(m=>m.id===S.moment)||{}).en||'BIRTHDAY'}</div>
+        <div style="font-size:27px;font-weight:900;letter-spacing:-.03em;line-height:1.02;margin-top:3px">
+          给 ${S.slot.who?S.slot.who[0]:'你'} 的歌
+        </div>
+      </div>
+    </div>
+
+    <div class="row" style="justify-content:space-between;margin-top:14px">
+      <div>
+        <div class="mono">${S.slot.mood?S.slot.mood[0]:'温柔'} · ${S.slot.memory?S.slot.memory[0]:'厨房的清晨'} · 2:07</div>
+      </div>
+      <button class="iconbtn" style="width:52px;height:52px;background:var(--sun)" data-play>${S.playing?'❚❚':'▶'}</button>
+    </div>
+
+    <div class="lyric">
+      <em>— 主歌</em><br>
+      早上六点的厨房<br>
+      你总把第一杯水留给我<br><br>
+      <em>— 副歌</em><br>
+      ${S.slot.who?S.slot.who[0]:'妈妈'}，今天我想唱给你听<br>
+      唱那些没说出口的清晨
+    </div>
+
+    <div class="row" style="gap:8px;margin-top:16px">
+      <button class="btn ink" style="flex:1" data-go="shelf">收进收藏架</button>
+      <button class="btn line" style="flex:0 0 96px" data-go="bench">再印一版</button>
+    </div>
+    <div class="row" style="gap:8px;margin-top:8px">
+      <button class="btn line" style="flex:1">分享</button>
+      <button class="btn line" style="flex:1">下载 MP3</button>
+    </div>
+  `,
+
+  shelf: () => `
+    <div class="spread">
+      <div>
+        <div class="kicker">你的收藏架</div>
+        <div class="display sm" style="margin-top:6px">12 首</div>
+      </div>
+      <button class="iconbtn" data-go="you">☰</button>
+    </div>
+
+    <div class="stats">
+      <div><b>12</b><span class="mono">首歌</span></div>
+      <div><b>5</b><span class="mono">个时刻</span></div>
+      <div><b>25:24</b><span class="mono">总时长</span></div>
+    </div>
+
+    <div class="grid2">
+      ${['p1','p5','p3','p4','p2','p6'].map((p,i)=>`
+        <button class="photo ${p}" style="border:0;padding:0;cursor:pointer" data-go="song">
+          <span class="cap" style="font-size:13px">${['给妈妈','一周年','婚礼','道谢','就是想说','旧磁带'][i]}</span>
+        </button>`).join('')}
+    </div>
+
+    <div style="height:14px"></div>
+    <button class="btn" data-go="gallery">再做一首 →</button>
+  `,
+
+  you: () => `
+    <div class="spread">
+      <div>
+        <div class="kicker">我的</div>
+        <div class="display sm" style="margin-top:6px">设置与订阅</div>
+      </div>
+      <button class="iconbtn" data-go="shelf">←</button>
+    </div>
+
+    <div class="card" style="margin-top:16px;background:var(--ink);color:var(--paper);box-shadow:5px 5px 0 rgba(18,16,15,.4)">
+      <div class="spread">
+        <div>
+          <div class="mono" style="color:#8C8579">账户</div>
+          <div style="font-size:17px;font-weight:900;margin-top:4px">访客 · 本机</div>
+        </div>
+        <div class="mono" style="color:var(--mint)">离线可用</div>
+      </div>
+      <div class="mono" style="color:#8C8579;margin-top:10px">作品只存在这台设备上，不上传服务器</div>
+    </div>
+
+    <div style="height:12px"></div>
+    ${[
+      ['订阅 Pro','无限完整歌曲 · 无损 · 商用授权'],
+      ['语言','跟随系统（简体中文）'],
+      ['存储','12 首歌 · 约 86 MB'],
+      ['关于生成','Lyria 3 · 歌词为 AI 生成'],
+    ].map(([t,s])=>`
+      <div class="flat" style="margin-top:8px;display:flex;justify-content:space-between;align-items:center">
+        <div><div style="font-weight:900;font-size:14px">${t}</div>
+          <div class="body" style="font-size:11.5px;margin-top:2px">${s}</div></div>
+        <div style="font-size:16px;opacity:.45">›</div>
+      </div>`).join('')}
+
+    <div style="height:16px"></div>
+    <button class="btn line" data-go="cover">回到封面</button>
+  `,
+};
+
+/* ---------- render ---------- */
+function render(){
+  const el = document.getElementById('screen');
+  el.innerHTML = (screens[S.screen]||screens.cover)();
+  el.scrollTop = 0;
+  document.querySelectorAll('.rail button').forEach(b=>b.classList.toggle('on', b.dataset.go===S.screen));
+  if (S.screen === 'print') {
+    clearTimeout(window.__printTimer);
+    window.__printTimer = setTimeout(()=>{ if(S.screen==='print'){ S.screen='song'; render(); } }, 2600);
+  }
+}
+
+document.addEventListener('click', (e)=>{
+  const t = e.target.closest('[data-go],[data-moment],[data-deck],[data-fill],[data-slot],[data-play],[data-close]');
+  if (!t) return;
+
+  if (t.dataset.close !== undefined){ document.getElementById('sheet').classList.remove('open'); return; }
+  if (t.dataset.moment){ S.moment = t.dataset.moment; S.screen='bench'; render(); return; }
+  if (t.dataset.deck){ S.deck = t.dataset.deck; render(); return; }
+  if (t.dataset.fill){ S.slot[t.dataset.fill] = [t.dataset.name, '']; render(); return; }
+  if (t.dataset.slot){ S.deck = t.dataset.slot; render(); return; }
+  if (t.dataset.play !== undefined){ S.playing = !S.playing; render(); return; }
+  if (t.dataset.go){
+    const go = t.dataset.go;
+    if (go==='map'){ document.getElementById('sheet').classList.add('open'); return; }
+    if (go==='reset'){ S.moment=null; S.slot={who:null,mood:null,memory:null}; S.deck='who'; S.playing=false; S.screen='cover'; render(); return; }
+    S.screen = go; render();
+  }
+});
+
+document.querySelector('.rail').addEventListener('click',(e)=>{
+  const b = e.target.closest('button[data-go]'); if(!b) return;
+  const go = b.dataset.go;
+  if (go==='map'){ document.getElementById('sheet').classList.add('open'); return; }
+  if (go==='reset'){ S.moment=null; S.slot={who:null,mood:null,memory:null}; S.deck='who'; S.playing=false; S.screen='cover'; render(); return; }
+  S.screen = go; render();
+});
+
+setInterval(()=>{
+  const d = new Date();
+  document.getElementById('clock').textContent = pad2(d.getHours())+':'+pad2(d.getMinutes());
+}, 1000);
+
+render();
+</script>
+</body>
+</html>

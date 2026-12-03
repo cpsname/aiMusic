@@ -1,0 +1,975 @@
+﻿dart.exe : Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+所在位置 行:1 字符: 926
++ ... t { "test/pages/" + $_.Name }; & $dart $snap test @pages 2>&1 | Out-F ...
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flutter assets ...st this source!:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 99.0.0 (111.0.0 available)
+  analyzer 12.1.0 (14.7.0 available)
+  cli_util 0.5.2 (0.6.2 available)
+  coverage 1.15.1 (1.16.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  dart_style 3.1.8 (3.1.14 available)
+  device_info_plus 12.3.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  flutter_secure_storage 10.3.4 (11.2.0 available)
+  flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+  flutter_secure_storage_windows 4.1.0 (4.2.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  melos 7.8.2 (8.10.1 available)
+  package_config 2.2.0 (3.0.0 available)
+  package_info_plus 8.3.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  pigeon 27.3.0 (30.0.4 available)
+  pub_updater 0.5.0 (0.6.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  test 1.31.1 (1.33.0 available)
+  test_api 0.7.12 (0.7.15 available)
+  test_core 0.6.18 (0.6.21 available)
+  win32 5.15.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+Got dependencies!
+26 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart
+00:00 +0: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: (setUpAll)
+00:00 +0: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: export colour tokens
+00:00 +1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P01
+00:04 +2: C:/7277work/其它/aiMusic/test/pages/dev_keychain_reset_test.dart: outside DEV (no ENV=dev define) no entry, no section, and nothing to call
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 725bb593-3104-4d9e-a466-35a9808c9ec5
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108042
+[http]     X-Nonce: 0b5d2974-01d1-41f1-8950-8684450e368d
+[http]     X-App-Signature: 84827f568207aa1f933ab7ac90c9125b31489a83d6403d50cf16f3aa05ba6459
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:05 +3: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: P05 running: title, progress, meta, glimpse, cancel
+00:05 +3 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: P05 running: title, progress, meta, glimpse, cancel
+00:05 +4 ~1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: P05 running: title, progress, meta, glimpse, cancel
+00:06 +5 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:06 +6 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:06 +7 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:06 +8 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:07 +9 ~1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: P12 empty: the empty state leads to create
+00:07 +10 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:08 +11 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:08 +12 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:09 +13 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:09 +14 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:09 +15 ~1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P02 region picking a country moves genres and lyric language (culture only)
+00:10 +16 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:10 +17 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:11 +18 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:11 +19 ~1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:12 +19 ~1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P01-picked
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      reveal (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/support/music_harness.dart:1084:16)
+#4      pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:65:13)
+#5      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/design_capture_test.dart:69:27)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  capture P01-picked
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:12 +19 ~1 -1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:12 +19 ~1 -1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P01-picked [E]
+  Test failed. See exception logs above.
+  The test description was: capture P01-picked
+  
+00:12 +20 ~1 -1: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub prices the three levels on entry; chorus is preselected and recommended
+00:12 +21 ~1 -1: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview autoplays once, with the AI badge, timed lyrics and actions
+00:13 +22 ~1 -1: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview autoplays once, with the AI badge, timed lyrics and actions
+00:13 +23 ~1 -1: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview autoplays once, with the AI badge, timed lyrics and actions
+00:13 +24 ~1 -1: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: after the song opens, the Create tab is back on its home
+00:13 +25 ~1 -1: C:/7277work/其它/aiMusic/test/pages/library_test.dart: more → Details opens P13; delete confirms and removes
+00:15 +25 ~1 -1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Premier lists WAV only once the WAV switch is on
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 8c3184d6-dcc9-427f-b766-9d83183d96c2
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+00:15 +25 ~1 -1: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/design_capture_test.dart:69:7)
+<asynchronous suspension>
+#14     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#15     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  capture P03
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:15 +25 ~1 -1: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Premier lists WAV only once the WAV switch is on
+[http]     X-Os-Version: 26.0
+00:15 +25 ~1 -2: C:/7277work/其它/aiMusic/test/pages/library_test.dart: more → Details opens P13; delete confirms and removes
+00:15 +25 ~1 -2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Premier lists WAV only once the WAV switch is on
+[http]     X-Device-Model: iPhone
+00:15 +25 ~1 -2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03 [E]
+  Test failed. See exception logs above.
+  The test description was: capture P03
+  
+00:15 +25 ~1 -2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Premier lists WAV only once the WAV switch is on
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108053
+[http]     X-Nonce: 82e51d1f-5d28-4298-8e6a-89ea596abd4e
+00:15 +26 ~1 -2: C:/7277work/其它/aiMusic/test/pages/library_test.dart: more → Details opens P13; delete confirms and removes
+00:15 +26 ~1 -2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall Premier lists WAV only once the WAV switch is on
+[http]     X-App-Signature: 64f50341add3f73fed9799772cf3ef1d50b58e56b2af3a28502ddc61780bb714
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:15 +27 ~1 -2: C:/7277work/其它/aiMusic/test/pages/library_test.dart: more → Details opens P13; delete confirms and removes
+00:15 +28 ~1 -2: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P20 / P21 hub Make video sends the options with a fresh client_ref and follows that video
+00:15 +29 ~1 -2: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview moving to another work gives it its own page and autoplay
+00:16 +30 ~1 -2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P01-options
+00:16 +30 ~1 -2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall with the WAV switch on, Premier lists MP3 + WAV
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 8e1d5258-ffff-423b-9d7f-32ee5727f28c
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108054
+[http]     X-Nonce: 454c02b1-2bb5-4c25-b520-e833a8e0affe
+[http]     X-App-Signature: f2e9838a0d961519569e63be48c93aca3b3dfd2dac90922bd47cf934ef2e0597
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:16 +31 ~1 -2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P01-options
+00:16 +32 ~1 -2: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) closed after the ledger gained the song: the song is made all the same
+00:17 +33 ~1 -2: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) closed after the ledger gained the song: the song is made all the same
+00:17 +34 ~1 -2: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) closed after the ledger gained the song: the song is made all the same
+00:17 +35 ~1 -2: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) closed after the ledger gained the song: the song is made all the same
+00:17 +36 ~1 -2: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview loop toggles through the native player; a lyric line seeks
+00:17 +37 ~1 -2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-options
+00:18 +37 ~1 -2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall a pack changes the CTA and drops the renewal terms
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 8cc0c609-3e1b-43cc-8f3b-d7a1783e8fd7
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108056
+[http]     X-Nonce: f019d522-99db-479c-8cda-9e5bf1e4153c
+[http]     X-App-Signature: 298df9e5e08ff3b520be59d6727afef220c8a732f16ea9de7278cce6729d465f
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:18 +38 ~1 -2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-options
+00:18 +39 ~1 -2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-options
+00:18 +40 ~1 -2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-options
+00:18 +40 ~1 -2: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall offer=packs: the credit packs lead with the recommended one preselected; subscriptions wait behind a link
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 66cc66d5-0e82-49a3-ad88-a315bc7f70d0
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108057
+[http]     X-Nonce: 5c4a5152-c43d-408a-8b4d-a515bbf74b45
+[http]     X-App-Signature: 826ef8645110c68d2855c02ad06d1c3fede6e141fae1c1158cac6febc57aa3e8
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:19 +40 ~1 -2: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-options
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:114:20)
+<asynchronous suspension>
+#13     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/design_capture_test.dart:69:7)
+<asynchronous suspension>
+#14     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#15     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  capture P03-options
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:19 +40 ~1 -3: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+00:19 +40 ~1 -3: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-options [E]
+  Test failed. See exception logs above.
+  The test description was: capture P03-options
+  
+00:19 +41 ~1 -3: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 3914de2e-febf-4e40-a94e-2fe442c8aacd
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108057
+[http]     X-Nonce: 71ae81e6-4c6c-4096-b9e6-9beb088c2898
+[http]     X-App-Signature: 6c0a466a550e4a86611ec15896607e0727012e832efd2af5f6ba7fdce4ac6372
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:19 +41 ~1 -3: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall offer=subscription leads with the plans even when a pack was recommended
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 03edbe30-aa96-4993-b14c-a35bf9ca879f
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108057
+[http]     X-Nonce: cb2ab420-fa8f-4040-bc41-268d9ee45b8f
+[http]     X-App-Signature: c947870cedc4a4e3ee9f4b904775b1aae1d0d373800654fade6c7a28fd465ec1
+00:19 +42 ~1 -3: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+00:19 +42 ~1 -3: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall offer=subscription leads with the plans even when a pack was recommended
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+00:19 +43 ~1 -3: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+00:19 +43 ~1 -3: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall offer=subscription leads with the plans even when a pack was recommended
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:19 +43 ~2 -3: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+00:19 +44 ~2 -3: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+[http] → GET /wallet
+[http]     content-type: application/json
+[http]     X-Device-ID: 3914de2e-febf-4e40-a94e-2fe442c8aacd
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108058
+[http]     X-Nonce: 30d9b469-fa8a-4982-8230-68074962571c
+[http]     X-App-Signature: 8f396300ae1a9d41261e8ea49b332c714e78d7fc2107923b529cfbabb4b1af2d
+[http] ✗ 400 /wallet (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:19 +45 ~2 -3: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: a purchase that lands outside the paywall (ADR-0031: the ledger is server-side) the real run: refused, granted outside the sheet, retried — its progress shows cleanly
+00:19 +46 ~2 -3: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P07 preview a work without audio on the device shows the missing state
+00:20 +47 ~2 -3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:20 +47 ~2 -3: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P08 paywall no offer (only an error code): the plans, with the packs listed too
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 70f7daf3-3b1f-4434-855e-38aa90498725
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108058
+[http]     X-Nonce: 6518e5f4-116d-4a15-82b5-40968b45a377
+[http]     X-App-Signature: 37faea25822dc105a198373687838092c8043470865875bca3eb888ad7a70fcf
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:20 +48 ~2 -3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:20 +49 ~2 -3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:21 +50 ~2 -3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:21 +51 ~2 -3: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:21 +51 ~2 -3: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: QUOTA_EXHAUSTED offer=packs: the credit packs lead, the recommended pack preselected
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 32ed6e8b-2978-45d3-bf49-b836daf41986
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108060
+[http]     X-Nonce: f468d026-5403-4e8e-9843-b5590772aedc
+[http]     X-App-Signature: fb67f28acc525294781105dff3dc2fd31a2eba71a93e931371a74e46dd007d85
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+00:22 +51 ~2 -3: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-keyboard
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:145:20)
+<asynchronous suspension>
+#13     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/design_capture_test.dart:69:7)
+<asynchronous suspension>
+#14     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#15     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  capture P03-keyboard
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:22 +51 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:22 +51 ~2 -4: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-keyboard [E]
+  Test failed. See exception logs above.
+  The test description was: capture P03-keyboard
+  
+00:22 +51 ~2 -4: C:/7277work/其它/aiMusic/test/pages/generating_test.dart: QUOTA_EXHAUSTED offer=packs: the credit packs lead, the recommended pack preselected
+[http]     body: 
+00:22 +52 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:22 +53 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:22 +54 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:22 +55 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:22 +56 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:22 +57 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:23 +58 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:23 +59 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:23 +60 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: hub → a lyric video → Make another → the chorus level is ready to make
+00:23 +61 ~2 -4: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P09 full song the action tiles route to download and share
+00:23 +62 ~2 -4: C:/7277work/其它/aiMusic/test/pages/player_test.dart: P09 full song the action tiles route to download and share
+00:23 +63 ~2 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P11 download license details, MP3 save, WAV locked for non-Premier
+00:24 +64 ~2 -4: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P05
+00:24 +65 ~2 -4: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P05
+00:24 +66 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet not enough credits: the sheet buys the pack and the same request goes again
+00:24 +67 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet not enough credits: the sheet buys the pack and the same request goes again
+00:24 +68 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet not enough credits: the sheet buys the pack and the same request goes again
+00:24 +68 ~2 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 / P15 settings default lyrics language, about
+[http] → POST /app/init
+[http]     content-type: application/json
+00:24 +69 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet not enough credits: the sheet buys the pack and the same request goes again
+00:24 +69 ~2 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 / P15 settings default lyrics language, about
+[http]     X-Device-ID: 1eb777de-7ff1-4437-8275-b5a176e94178
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108063
+[http]     X-Nonce: 499cd217-ed55-4b51-a2a1-b6e758e6883d
+[http]     X-App-Signature: 2aaa2beb4920abca1bb220ec69ca14cc279b5022af0fdd90f900d590d4f0feab
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:24 +70 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet not enough credits: the sheet buys the pack and the same request goes again
+00:25 +71 ~2 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 / P15 settings default lyrics language, about
+00:25 +72 ~2 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 / P15 settings default lyrics language, about
+00:25 +73 ~2 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 / P15 settings default lyrics language, about
+00:25 +74 ~2 -4: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P07
+00:25 +75 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet after a finished video, "Make another" and short of credits: the sheet
+00:25 +75 ~2 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 profile credits and the full account ID; the copy button puts it on the clipboard
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 7920a1d1-d642-4210-81f3-4c381ebff3bf
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108063
+[http]     X-Nonce: a6c0b402-03c6-48ce-9970-64c0004ecfaa
+[http]     X-App-Signature: fef3b93fbb349a6da313066cdf9769dad3dc136ef98f7518bfe1f50ded4ee391
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:25 +76 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet after a finished video, "Make another" and short of credits: the sheet
+00:26 +77 ~2 -4: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P08
+00:26 +77 ~2 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P14 profile before the session and the balance are known: dashes, no copy button
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: f9265a48-1eb0-4fd2-bc2d-52208a9ed461
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108064
+[http]     X-Nonce: 7462c911-7157-4841-b496-09b698a52d99
+[http]     X-App-Signature: 7417a2c034241c2974bf8e0b36f5a95c6105445ca0d987c78d4f7b7c00ea0b05
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:26 +78 ~2 -4: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P08
+00:26 +79 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:27 +80 ~2 -4: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:27 +80 ~2 -4: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P16 festival an occasion card picks its tile on the create home with the festival set
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: '/create'
+  Actual: '/create?template=wedding'
+   Which: is different. Both strings start the same, but the actual value also has the following
+trailing characters: ?template= ...
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/misc_pages_test.dart:488:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/misc_pages_test.dart line 488
+The test description was:
+  an occasion card picks its tile on the create home with the festival set
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +80 ~2 -5: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:27 +80 ~2 -5: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: P16 festival an occasion card picks its tile on the create home with the festival set [E]
+  Test failed. See exception logs above.
+  The test description was: an occasion card picks its tile on the create home with the festival set
+  
+00:27 +81 ~2 -5: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:27 +82 ~2 -5: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:27 +83 ~2 -5: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P22 credits sheet a cancelled purchase closes the sheet and keeps every choice; leaving the hub gives it up
+00:27 +84 ~2 -5: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P11
+00:28 +85 ~2 -5: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: deep links each tab keeps its own stack
+00:28 +86 ~2 -5: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: deep links each tab keeps its own stack
+00:28 +87 ~2 -5: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: deep links each tab keeps its own stack
+00:28 +88 ~2 -5: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: deep links each tab keeps its own stack
+00:29 +89 ~2 -5: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: deep links each tab keeps its own stack
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 2 widgets with text "Library": [
+  Text("Library", inherit: true, color: Color(alpha: 1.0000, red: 0.0784, green: 0.0667, blue:
+0.0627, colorSpace: ColorSpace.sRGB), size: 16.0, weight: 800, letterSpacing: -0.3, height: 1.3x,
+overflow: ellipsis, maxLines: 1, dependencies: [DefaultSelectionStyle, DefaultTextStyle,
+MediaQuery]),
+  Text("Library", inherit: true, color: Color(alpha: 0.7200, red: 0.9373, green: 0.9176, blue:
+0.8784, colorSpace: ColorSpace.sRGB), family: Menlo, familyFallback: [SF Mono, Consolas, Noto Sans
+Mono, DejaVu Sans Mono, Courier New, Roboto, .SF Pro Text, CupertinoSystemText], size: 9.5, weight:
+600, letterSpacing: 0.4, height: 1.2x, overflow: ellipsis, maxLines: 1, dependencies:
+[DefaultSelectionStyle, DefaultTextStyle, MediaQuery]),
+]" (used in a call to "tap()") ambiguously found multiple matching widgets. The "tap()" method needs
+a single target.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2100:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/misc_pages_test.dart:520:20)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  each tab keeps its own stack
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:29 +89 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P13
+00:29 +89 ~2 -6: C:/7277work/其它/aiMusic/test/pages/misc_pages_test.dart: deep links each tab keeps its own stack [E]
+  Test failed. See exception logs above.
+  The test description was: each tab keeps its own stack
+  
+00:29 +90 ~2 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P24 / P25 making cancel while queued: asks, refunds, removes the video and returns to the hub
+00:29 +90 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P14
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 1e7f48ab-da97-407a-9599-fcba0ae0044d
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108067
+[http]     X-Nonce: a5f0bbd8-a4cb-4c28-986b-e4fc28a415df
+[http]     X-App-Signature: df34856a40cd5b2c6e60be2e7580da81538711d9cc389d6539f46e2ca75a3f6a
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:29 +91 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P14
+00:29 +92 ~2 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P24 / P25 making cancel while rendering: the platform stops after the scene; the banner replaces Cancel
+00:30 +92 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P15
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 1267972c-ee75-4bff-a4e6-ac59656a2b6b
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108068
+[http]     X-Nonce: d1f25c97-03e8-4cbf-90b7-4057504895ee
+[http]     X-App-Signature: 38a9169888bd24261cdee320bd4e6be4fb6fc08973e5fe810fe270e2f192ba39
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:30 +93 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P15
+00:30 +94 ~2 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P24 / P25 making a finished video opens the player
+00:30 +95 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P16
+00:30 +96 ~2 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P24 / P25 making P25 a declined photo: the credits back, the photo count, adjust and try again
+00:31 +97 ~2 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P24 / P25 making P25 a declined photo: the credits back, the photo count, adjust and try again
+00:31 +98 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P19
+00:31 +99 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P19
+00:31 +100 ~2 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P24 / P25 making P25 a song too long for a full video offers a chorus video
+00:31 +101 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P20
+00:31 +102 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P20
+00:31 +103 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P20
+00:31 +104 ~2 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P26 / P27 video immersive: the file, the AI disclosure, the meta line and the actions
+00:32 +105 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P21
+00:32 +106 ~2 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P26 / P27 video a full video shows the song sections and synced lyrics; a chorus video without a window shows neither
+00:32 +107 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P22
+00:32 +108 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P22
+00:33 +109 ~2 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P26 / P27 video Make another opens the hub with this video’s options
+00:33 +110 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P23
+00:33 +111 ~2 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P23
+00:33 +111 ~3 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P23
+00:33 +112 ~3 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P23
+00:33 +113 ~3 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries the song page card opens the hub
+00:33 +114 ~3 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P24
+00:34 +115 ~3 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries while a video is made the card shows its progress and follows it
+00:34 +116 ~3 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P25
+00:34 +117 ~3 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries an unfinished song cannot be filmed yet
+00:34 +118 ~3 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P26
+00:34 +119 ~3 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries the work detail lists every video; each opens where it stands
+00:34 +120 ~3 -6: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P27
+00:35 +121 ~3 -6: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries the library row carries the video chip
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _KeyWidgetFinder:<Found 0 widgets with key [<'library.video.song-1'>]: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/mv_test.dart:882:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/mv_test.dart line 882
+The test description was:
+  the library row carries the video chip
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:35 +121 ~3 -7: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P28
+00:35 +121 ~3 -7: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P19 entries the library row carries the video chip [E]
+  Test failed. See exception logs above.
+  The test description was: the library row carries the video chip
+  
+00:35 +122 ~3 -7: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P28
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:389:20)
+<asynchronous suspension>
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/design_capture_test.dart:69:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  capture P28
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:35 +122 ~3 -8: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video the lyric video counts down too — it costs credits, so it never starts unseen
+00:35 +122 ~3 -8: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P28 [E]
+  Test failed. See exception logs above.
+  The test description was: capture P28
+  
+00:36 +123 ~3 -8: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P29
+00:36 +124 ~3 -8: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video the lyric video being made shows its real progress and opens it
+00:36 +124 ~3 -8: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P30
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 1be6b5d6-4993-4f90-911c-aa8c3387eaec
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108074
+[http]     X-Nonce: 8c87c63b-5202-40ef-a572-a8520f3b9fbd
+[http]     X-App-Signature: 9104216bb666656be6cb2e4bc6a2ba36b5e126121876dce31ed6ae5319bada9a
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:36 +125 ~3 -8: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video the lyric video being made shows its real progress and opens it
+00:36 +126 ~3 -8: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P18
+00:37 +127 ~3 -8: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P18
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:425:20)
+<asynchronous suspension>
+#13     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/design_capture_test.dart:69:7)
+<asynchronous suspension>
+#14     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#15     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  capture P18
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:37 +127 ~3 -9: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video an automatic video that could not start says so and can be dismissed
+00:37 +127 ~3 -9: C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P18 [E]
+  Test failed. See exception logs above.
+  The test description was: capture P18
+  
+00:37 +127 ~3 -9: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P23 automatic video an automatic video that could not start says so and can be dismissed
+00:37 +128 ~3 -9: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P28 length panel and the video switch off Premier, a Premier-only song + chorus video; the lyric-video switch sits with Standard in the options
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: exactly one matching candidate
+  Actual: _TextContainingWidgetFinder:<Found 0 widgets with text containing Song + chorus video: []>
+   Which: means none were found but one was expected
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/mv_test.dart:1044:9)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/mv_test.dart line 1044
+The test description was:
+  off Premier, a Premier-only song + chorus video; the lyric-video switch sits with Standard in the
+  options
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:38 +128 ~3 -10: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P28 length panel and the video switch off Premier, a Premier-only song + chorus video; the lyric-video switch sits with Standard in the options [E]
+  Test failed. See exception logs above.
+  The test description was: off Premier, a Premier-only song + chorus video; the lyric-video switch sits with Standard in the options
+  
+00:38 +128 ~3 -10: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P28 length panel and the video switch on Premier the bundle sets the full song and the chorus video
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following assertion was thrown running a test:
+The finder "Found 0 widgets with key [<'panel.length.songChorus'>]: []" (used in a call to "tap()")
+could not find any matching widgets.
+
+When the exception was thrown, this was the stack:
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2095:7)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.tap (package:flutter_test/src/controller.dart:1080:7)
+#3      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/mv_test.dart:1092:22)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  on Premier the bundle sets the full song and the chorus video
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:38 +128 ~3 -11: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P28 length panel and the video switch on Premier the bundle sets the full song and the chorus video [E]
+  Test failed. See exception logs above.
+  The test description was: on Premier the bundle sets the full song and the chorus video
+  
+00:38 +128 ~3 -11: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P28 length panel and the video switch templates made to be posted start with the lyric video on
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following _TypeError was thrown running a test:
+Null check operator used on a null value
+
+When the exception was thrown, this was the stack:
+#0      main.<anonymous closure>.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/mv_test.dart:1114:52)
+<asynchronous suspension>
+#1      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#2      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  templates made to be posted start with the lyric video on
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:39 +128 ~3 -12: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P28 length panel and the video switch templates made to be posted start with the lyric video on [E]
+  Test failed. See exception logs above.
+  The test description was: templates made to be posted start with the lyric video on
+  
+00:39 +128 ~3 -12: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P29 paywall / P30 settings opened for a video, the video packs lead under their own title; Premier says it also makes videos
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: ec4c9489-dde9-465c-a910-686d60c7cf85
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108077
+[http]     X-Nonce: 69c5a902-10ec-4922-bbb8-76a2a649ba5b
+[http]     X-App-Signature: 3859ffbfbfb15105cf1bb19a91fe1e0eea5568cff6ea4b826faf9ccc7aba1776
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:39 +129 ~3 -12: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P29 paywall / P30 settings otherwise the video packs follow the song packs
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: a740dfd4-58fa-449a-a143-6266e9be01a6
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108078
+[http]     X-Nonce: e011a9b6-d5ae-4c11-91a4-e98806354527
+[http]     X-App-Signature: 5d3b217584c2c204e678037188178716ec5c7392593fbbd1aa4a9b00487acff3
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:39 +130 ~3 -12: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P29 paywall / P30 settings settings profile shows unknown credits while the platform does not report them
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 089a59e0-0857-45c9-938f-a6537686097e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108078
+[http]     X-Nonce: 7b5bb03b-611a-4882-ab0c-d40f000fd531
+[http]     X-App-Signature: e059e67e064ea70c49e589f959774733134e0927eb80a792d7c7903dfe5d430e
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:40 +131 ~3 -12: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: P29 paywall / P30 settings settings profile shows the credits the platform reports
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: ee5b969c-6e11-480b-a508-c9fd9166ea68
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796108078
+[http]     X-Nonce: 80685cf0-e78f-49d3-b467-68afcc2027a6
+[http]     X-App-Signature: 5a9fec127995374f53b44daf6f6cc6159cb8554fd33af9a6954bebac031f3263
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:40 +132 ~3 -12: C:/7277work/其它/aiMusic/test/pages/mv_test.dart: notifications the copy is localized and opening one goes to the video
+00:40 +133 ~3 -12: Some tests failed.
+
+Failing tests:
+  C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P01-picked
+  C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03
+  C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-keyboard
+  C:/7277work/其它/aiMusic/test/pages/design_capture_test.dart: capture P03-options
+  ... and 8 more

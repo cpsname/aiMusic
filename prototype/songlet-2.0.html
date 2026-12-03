@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Songlet 2.0 — 可点击原型</title>
+<style>
+  :root{
+    --paper:#EFEAE0; --ink:#141110; --card:#FFFCF5;
+    --blue:#2B4BF2; --acid:#D9FF3D; --coral:#FF5A1F; --violet:#7B61FF;
+    --line:#141110; --muted:#6C655C;
+    --r:22px;
+    --shadow:6px 6px 0 var(--ink);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%}
+  body{
+    font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:#DED8CC;color:var(--ink);
+    display:flex;align-items:flex-start;justify-content:center;gap:34px;
+    padding:28px;min-height:100%;
+  }
+  /* ---------- left rail ---------- */
+  .rail{width:250px;flex:0 0 250px;position:sticky;top:28px}
+  .rail h1{font-size:15px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 4px}
+  .rail p{font-size:12.5px;line-height:1.5;color:var(--muted);margin:0 0 16px}
+  .rail button{
+    display:flex;align-items:center;gap:10px;width:100%;text-align:left;
+    background:transparent;border:1.5px solid transparent;border-radius:12px;
+    padding:9px 10px;font:inherit;font-size:13.5px;color:var(--ink);cursor:pointer;
+  }
+  .rail button:hover{background:#fff5}
+  .rail button.on{background:var(--card);border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+  .rail .n{font-variant-numeric:tabular-nums;font-size:11px;color:var(--muted);width:18px}
+  .rail hr{border:0;border-top:1.5px solid #0003;margin:14px 0}
+  .tag{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+
+  /* ---------- phone ---------- */
+  .phone{
+    width:390px;height:844px;flex:0 0 390px;background:var(--paper);
+    border:2.5px solid var(--ink);border-radius:46px;position:relative;overflow:hidden;
+    box-shadow:14px 14px 0 #0002;
+  }
+  .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:104px;height:26px;background:var(--ink);border-radius:14px;z-index:60}
+  .status{position:absolute;top:14px;left:26px;right:26px;display:flex;justify-content:space-between;font-size:11.5px;font-weight:700;z-index:59;letter-spacing:.02em}
+  .screen{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;padding:52px 18px 118px;scrollbar-width:none}
+  .screen::-webkit-scrollbar{display:none}
+  .screen.noDock{padding-bottom:36px}
+
+  /* ---------- shared bits ---------- */
+  .kicker{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  h2.big{font-size:34px;line-height:.98;letter-spacing:-.035em;margin:6px 0 0;font-weight:850}
+  h3{font-size:19px;letter-spacing:-.02em;margin:0;font-weight:800}
+  .sub{color:var(--muted);font-size:13px;line-height:1.45;margin:6px 0 0}
+  .row{display:flex;align-items:center;gap:10px}
+  .spread{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .card{background:var(--card);border:2px solid var(--ink);border-radius:var(--r);box-shadow:var(--shadow);padding:16px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+    border:2px solid var(--ink);border-radius:16px;padding:15px 16px;font:inherit;font-weight:800;
+    font-size:15.5px;cursor:pointer;background:var(--acid);color:var(--ink);box-shadow:5px 5px 0 var(--ink);
+    transition:transform .08s, box-shadow .08s;
+  }
+  .btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+  .btn.blue{background:var(--blue);color:#fff}
+  .btn.coral{background:var(--coral);color:#1a0d06}
+  .btn.ghost{background:transparent;box-shadow:none;border-style:dashed}
+  .chip{display:inline-flex;align-items:center;gap:6px;padding:8px 13px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+  .chip.on{background:var(--ink);color:var(--paper)}
+  .iconbtn{width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);background:var(--card);display:grid;place-items:center;cursor:pointer;font-weight:900;box-shadow:3px 3px 0 var(--ink);flex:0 0 auto}
+  .hr{height:2px;background:var(--ink);border-radius:2px;margin:16px 0;opacity:.9}
+  .hair{height:1.5px;background:#0002;margin:12px 0}
+
+  /* ---------- dock ---------- */
+  .dockwrap{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;align-items:flex-end;gap:10px;z-index:70;pointer-events:none}
+  .dock{
+    pointer-events:auto;display:flex;gap:4px;padding:7px;background:var(--ink);border-radius:999px;
+    box-shadow:0 10px 24px #0004;
+  }
+  .dock button{
+    border:0;background:transparent;color:#B9B2A6;font:inherit;font-size:11px;font-weight:800;
+    padding:9px 13px;border-radius:999px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;
+    letter-spacing:.02em;min-width:58px;
+  }
+  .dock button .g{font-size:15px;line-height:1}
+  .dock button.on{background:var(--paper);color:var(--ink)}
+  .fab{
+    pointer-events:auto;width:58px;height:58px;border-radius:50%;background:var(--acid);border:2px solid var(--ink);
+    box-shadow:4px 4px 0 var(--ink);font-size:26px;font-weight:800;display:grid;place-items:center;cursor:pointer;
+  }
+  .fab:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+
+  /* ---------- bento ---------- */
+  .bento{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+  .bento .card{padding:14px;display:flex;flex-direction:column;justify-content:space-between;min-height:112px}
+  .bento .wide{grid-column:span 2}
+  .bento .tall{grid-row:span 2}
+  .plate{border-radius:16px;border:2px solid var(--ink);overflow:hidden;position:relative}
+  .plate .cap{position:absolute;left:10px;right:10px;bottom:9px;color:#fff;font-weight:800;font-size:13px;line-height:1.15;text-shadow:0 1px 8px #0007}
+  .g1{background:linear-gradient(150deg,#FF8A4C,#C62410)}
+  .g2{background:linear-gradient(150deg,#8FA6FF,#2B4BF2)}
+  .g3{background:linear-gradient(150deg,#FFE9A8,#E5B93C)}
+  .g4{background:linear-gradient(150deg,#C9F7C1,#3E9A5B)}
+  .g5{background:linear-gradient(150deg,#F7C6E8,#9C3F8B)}
+  .g6{background:linear-gradient(150deg,#CFE9FF,#2C6C9B)}
+  .num{font-size:44px;font-weight:850;letter-spacing:-.04em;line-height:.9;font-variant-numeric:tabular-nums}
+
+  /* ---------- builder ---------- */
+  .steps{display:flex;gap:6px;margin:14px 0 4px}
+  .steps i{height:5px;flex:1;border-radius:99px;background:#0002}
+  .steps i.on{background:var(--blue)}
+  .field{border:2px solid var(--ink);border-radius:16px;background:var(--card);padding:14px;margin-top:12px}
+  .field label{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:800}
+  .field input{border:0;outline:0;background:transparent;font:inherit;font-size:20px;font-weight:750;margin-top:6px;width:100%;color:var(--ink)}
+  .field input::placeholder{color:#9d968b}
+  .pick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .pick button{
+    text-align:left;border:2px solid var(--ink);border-radius:18px;background:var(--card);padding:12px;cursor:pointer;font:inherit;
+    display:flex;flex-direction:column;gap:26px;min-height:104px;box-shadow:4px 4px 0 var(--ink);
+  }
+  .pick button.on{background:var(--acid)}
+  .pick .em{font-size:22px}
+  .pick .nm{font-weight:800;font-size:14.5px;letter-spacing:-.01em}
+
+  /* ---------- sketch / player ---------- */
+  .wave{display:flex;align-items:flex-end;gap:3px;height:96px;margin:18px 0}
+  .wave i{flex:1;background:var(--ink);border-radius:2px;opacity:.85;animation:none}
+  .playing .wave i{animation:pulse .9s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scaleY(.45)}50%{transform:scaleY(1)}}
+  .wave i{transform-origin:bottom;height:100%}
+  .sleeve{aspect-ratio:1;border:2px solid var(--ink);border-radius:26px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .lyric{font-size:16.5px;line-height:1.5;font-weight:650;letter-spacing:-.01em}
+  .lyric span{color:var(--muted);font-weight:500}
+
+  /* ---------- paywall ---------- */
+  .plan{border:2px solid var(--ink);border-radius:18px;padding:14px;background:var(--card);box-shadow:4px 4px 0 var(--ink);margin-top:10px;cursor:pointer}
+  .plan.on{background:var(--blue);color:#fff}
+  .plan .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .plan .p{font-size:26px;font-weight:850;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .badge{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:6px;background:var(--acid);color:#141110;border:1.5px solid var(--ink)}
+  .checks{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px;font-size:12.5px}
+  .checks li{display:flex;gap:8px;align-items:flex-start}
+  .checks li::before{content:"—";opacity:.6}
+
+  /* ---------- stats ---------- */
+  .bars{display:flex;align-items:flex-end;gap:8px;height:92px;margin-top:12px}
+  .bars div{flex:1;background:var(--blue);border-radius:6px 6px 0 0;border:2px solid var(--ink);border-bottom:0}
+  .kv{display:flex;justify-content:space-between;font-size:13px;padding:11px 0;border-bottom:1.5px solid #0002}
+  .kv b{font-variant-numeric:tabular-nums}
+  .fade{animation:fade .22s ease-out}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<aside class="rail">
+  <h1>Songlet 2.0</h1>
+  <p>可点击原型 · 点左侧跳转，或在手机里直接点。<br>所有流程都是真实可走的假数据。</p>
+  <div class="tag">入口</div>
+  <button data-go="onboard"><span class="n">01</span> 引导 · 先听一首</button>
+  <button data-go="home"><span class="n">02</span> 仪表盘 Home</button>
+  <div class="tag">核心流程</div>
+  <button data-go="plaza"><span class="n">03</span> 灵感广场</button>
+  <button data-go="build"><span class="n">04</span> 三步访谈</button>
+  <button data-go="sketch"><span class="n">05</span> 15 秒试听</button>
+  <button data-go="paywall"><span class="n">06</span> 解锁完整版</button>
+  <button data-go="song"><span class="n">07</span> 成曲页</button>
+  <div class="tag">辅助</div>
+  <button data-go="collection"><span class="n">08</span> 收藏与数据</button>
+  <hr>
+  <button data-go="reset"><span class="n">↺</span> 重置原型</button>
+</aside>
+
+<div class="phone" id="phone">
+  <div class="notch"></div>
+  <div class="status"><span id="clock">9:41</span><span>◉ ◉ ▮</span></div>
+  <div class="screen" id="screen"></div>
+  <div id="dockSlot"></div>
+</div>
+
+<script>
+const S = {
+  screen: 'onboard',
+  step: 1,
+  occasion: null,
+  recipient: '',
+  words: '',
+  vibe: '温暖流行',
+  filter: 'all',
+  playing: false,
+  plan: 'year',
+  sketch: 0,
+};
+
+const OCCASIONS = [
+  {id:'birthday', em:'🎂', nm:'生日',   hint:'给某个人的大日子'},
+  {id:'anniversary', em:'💞', nm:'纪念日', hint:'在一起的第几年'},
+  {id:'wedding', em:'💍', nm:'婚礼',   hint:'一生一次的场合'},
+  {id:'apology', em:'🕊', nm:'道歉',   hint:'把说不出口的唱出来'},
+  {id:'thanks', em:'🌿', nm:'道谢',    hint:'谢谢一直在的人'},
+  {id:'just', em:'✨', nm:'就是想说', hint:'没有理由也可以'},
+];
+
+const PLATES = ['g1','g2','g3','g4','g5','g6'];
+
+/* ---------------- dock ---------------- */
+function dock(){
+  if (['onboard','build','sketch','paywall'].includes(S.screen)) return '';
+  const item = (id, glyph, label) => `
+    <button data-go="${id}" class="${S.screen===id||(id==='home'&&S.screen==='song')?'on':''}">
+      <span class="g">${glyph}</span>${label}
+    </button>`;
+  return `<div class="dockwrap">
+    <div class="dock">
+      ${item('home','◉','首页')}
+      ${item('plaza','▦','灵感')}
+      ${item('collection','▤','收藏')}
+    </div>
+    <button class="fab" data-go="build" aria-label="做一首歌">＋</button>
+  </div>`;
+}
+
+/* ---------------- screens ---------------- */
+const screens = {
+
+  onboard: () => `
+    <div class="card" style="background:var(--blue);color:#fff;border-color:var(--ink);padding:22px">
+      <div class="kicker" style="color:#c9d2ff">Songlet 2.0</div>
+      <h2 class="big" style="color:#fff;font-size:38px;margin-top:8px">把某个瞬间<br>做成一首歌</h2>
+      <p style="color:#dfe4ff;font-size:13.5px;line-height:1.5;margin:10px 0 0">
+        先听 15 秒，再决定要不要完整版。<br>不用填长表单，三步就够。
+      </p>
+    </div>
+
+    <div class="row" style="justify-content:space-between;margin:22px 0 8px">
+      <div class="kicker">这是什么场合？</div>
+      <div class="kicker" style="color:var(--blue)">可跳过</div>
+    </div>
+    <div class="pick">
+      ${OCCASIONS.slice(0,4).map(o => `
+        <button data-occasion="${o.id}" class="${S.occasion===o.id?'on':''}">
+          <span class="em">${o.em}</span>
+          <span><span class="nm">${o.nm}</span><br><span style="font-size:11.5px;color:var(--muted)">${o.hint}</span></span>
+        </button>`).join('')}
+    </div>
+    <div style="height:16px"></div>
+    <button class="btn blue" data-occ-pick>开始做第一首 →</button>
+    <p class="sub" style="text-align:center;margin-top:12px">不需要登录 · 不写邮件也能用</p>
+  `,
+
+  home: () => `
+    <div class="spread" style="margin-top:6px">
+      <div>
+        <div class="kicker">星期二 · 9:41</div>
+        <h2 class="big" style="font-size:30px">今天想送给谁？</h2>
+      </div>
+      <div class="iconbtn" style="background:var(--violet);color:#fff">A</div>
+    </div>
+
+    <div class="bento">
+      <div class="card wide" style="background:var(--ink);color:var(--paper);padding:16px">
+        <div class="spread">
+          <div class="kicker" style="color:#a9a199">继续未完成的</div>
+          <div class="kicker" style="color:var(--acid)">2 / 3</div>
+        </div>
+        <div class="row" style="margin-top:8px;gap:12px">
+          <div class="plate g1" style="width:64px;height:64px;flex:0 0 64px"></div>
+          <div style="flex:1">
+            <h3 style="color:var(--paper);font-size:17px">给妈妈的生日歌</h3>
+            <div style="font-size:11.5px;color:#a9a199;margin-top:3px">还差：选一个声音</div>
+          </div>
+          <div class="iconbtn" style="background:var(--acid)">→</div>
+        </div>
+        <button class="btn" style="margin-top:14px;background:var(--acid)" data-go="build">继续这一步 →</button>
+      </div>
+
+      <button class="card" data-go="plaza" style="text-align:left;cursor:pointer">
+        <div class="kicker">灵感</div>
+        <div class="num" style="margin-top:6px">24</div>
+        <div style="font-size:12px;font-weight:700">个场合模板</div>
+      </button>
+
+      <button class="card" data-go="collection" style="text-align:left;cursor:pointer;background:var(--acid)">
+        <div class="kicker">你的歌</div>
+        <div class="num" style="margin-top:6px">12</div>
+        <div style="font-size:12px;font-weight:700">首，跨 5 个场合</div>
+      </button>
+
+      <button class="card wide plate g2" style="min-height:132px;text-align:left;cursor:pointer;padding:0" data-go="song">
+        <div class="cap" style="bottom:12px;left:14px;right:14px;font-size:17px">本周为你播放最多<br><span style="opacity:.85;font-weight:600;font-size:12px">《给 Alex 的生日歌》 · 2:07</span></div>
+        <div style="position:absolute;top:12px;left:14px;background:var(--paper);border:2px solid var(--ink);border-radius:999px;padding:5px 10px;font-size:10.5px;font-weight:800;letter-spacing:.1em">▶ 继续听</div>
+      </button>
+
+      <div class="card wide" style="border-style:dashed;box-shadow:none;background:transparent">
+        <div class="kicker">小提示</div>
+        <div style="font-size:13px;line-height:1.45;margin-top:6px;font-weight:600">
+          先听 15 秒草稿，再决定要不要完整版 —— 每一首都先试再买。
+        </div>
+      </div>
+    </div>
+  `,
+
+  plaza: () => `
+    <div class="spread" style="margin-top:6px">
+      <h2 class="big" style="font-size:28px">灵感广场</h2>
+      <div class="iconbtn">⌕</div>
+    </div>
+    <div class="row" style="gap:8px;overflow:auto;padding:12px 0 4px;margin:0 -18px;padding-left:18px">
+      ${['全部','生日','纪念日','婚礼','道歉','道谢'].map((f,i)=>`
+        <button class="chip ${(S.filter===f)?'on':''}" data-filter="${f}">${f}</button>`).join('')}
+    </div>
+    <div class="bento" style="margin-top:8px">
+      ${OCCASIONS.map((o,i)=>`
+        <button class="card ${i%5===0?'wide':''}" data-occasion="${o.id}" data-go="build"
+          style="text-align:left;cursor:pointer;padding:0;min-height:${i%5===0?150:128}px;overflow:hidden;position:relative">
+          <div class="plate ${PLATES[i%6]}" style="position:absolute;inset:0;border:0;border-radius:0"></div>
+          <div class="cap" style="bottom:12px"><span style="font-size:15px">${o.nm}</span><br>
+            <span style="font-weight:600;font-size:11px;opacity:.9">${o.hint}</span></div>
+          <div style="position:absolute;top:10px;right:10px;width:26px;height:26px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);display:grid;place-items:center;font-size:12px">＋</div>
+        </button>`).join('')}
+    </div>
+  `,
+
+  build: () => {
+    const step = S.step;
+    const occ = OCCASIONS.find(o=>o.id===S.occasion);
+    return `
+    <div class="spread" style="margin-top:4px">
+      <div class="iconbtn" data-go="home">←</div>
+      <div class="kicker">第 ${step} / 3 步</div>
+      <div class="iconbtn" data-go="plaza">▦</div>
+    </div>
+    <div class="steps">
+      <i class="${step>=1?'on':''}"></i><i class="${step>=2?'on':''}"></i><i class="${step>=3?'on':''}"></i>
+    </div>
+
+    ${step===1?`
+      <h2 class="big">给什么场合<br>写这首歌？</h2>
+      <p class="sub">选一个就好，之后随时能改。</p>
+      <div class="pick">
+        ${OCCASIONS.map(o=>`
+          <button data-occasion="${o.id}" class="${S.occasion===o.id?'on':''}">
+            <span class="em">${o.em}</span>
+            <span><span class="nm">${o.nm}</span><br>
+            <span style="font-size:11.5px;color:var(--muted)">${o.hint}</span></span>
+          </button>`).join('')}
+      </div>
+      <div style="height:16px"></div>
+      <button class="btn blue" data-next>下一步 · 写给谁 →</button>
+    `:''}
+
+    ${step===2?`
+      <h2 class="big">写给谁？<br>三个词形容 TA。</h2>
+      <p class="sub">不用写整句，词更像歌词。</p>
+      <div class="field">
+        <label>TA 的名字</label>
+        <input id="nameInput" value="${S.recipient}" placeholder="妈妈 / Alex / 我们的猫">
+      </div>
+      <div class="field">
+        <label>三个词</label>
+        <input id="wordsInput" value="${S.words}" placeholder="爱笑、早起、爱吃辣">
+      </div>
+      <div class="row" style="gap:8px;margin-top:12px;overflow:auto">
+        ${['爱笑','爱做饭','总在加班','爱旅行'].map(w=>`<button class="chip" data-word="${w}">＋ ${w}</button>`).join('')}
+      </div>
+      <div style="height:16px"></div>
+      <button class="btn blue" data-next>下一步 · 声音 →</button>
+    `:''}
+
+    ${step===3?`
+      <h2 class="big">想要什么声音？</h2>
+      <p class="sub">先听 15 秒草稿，不满意就再来一版。</p>
+      <div class="card" style="margin-top:12px;background:var(--ink);color:var(--paper);padding:14px">
+        <div class="spread">
+          <div class="kicker" style="color:#a9a199">你的草稿</div>
+          <div class="kicker" style="color:var(--acid)">${occ?occ.nm:'未选场合'}</div>
+        </div>
+        <div style="font-size:17px;font-weight:800;margin-top:6px">
+          给 ${S.recipient||'TA'} 的${occ?occ.nm:'歌'}
+        </div>
+        <div style="font-size:12px;color:#a9a199;margin-top:4px">${S.words||'还没有关键词'} · ${S.vibe}</div>
+        <div class="wave playing" style="margin:12px 0 0;height:56px">
+          ${Array.from({length:26},(_,i)=>`<i style="height:${20+Math.abs(Math.sin(i*1.7))*80}%"></i>`).join('')}
+        </div>
+      </div>
+      <div class="row" style="gap:8px;margin-top:14px;flex-wrap:wrap">
+        ${['温暖流行','民谣','City Pop','Lo-fi'].map(v=>`
+          <button class="chip ${S.vibe===v?'on':''}" data-vibe="${v}">${v}</button>`).join('')}
+      </div>
+      <div style="height:18px"></div>
+      <button class="btn coral" data-go="sketch">生成 15 秒草稿 →</button>
+      <button class="btn ghost" style="margin-top:10px" data-go="paywall">直接做完整版</button>
+    `:''}
+    `;
+  },
+
+  sketch: () => `
+    <div class="spread" style="margin-top:4px">
+      <div class="iconbtn" data-go="build">←</div>
+      <div class="kicker">免费试听</div>
+      <div class="iconbtn" data-sketch-regen>↻</div>
+    </div>
+    <div class="plate g1 ${S.playing?'playing':''}" style="width:100%;aspect-ratio:1;margin-top:14px;border-radius:28px;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center">
+      <div class="wave" style="width:78%;margin:0;height:52%">
+        ${Array.from({length:22},(_,i)=>`<i style="height:${18+Math.abs(Math.sin(i*1.3+S.sketch))*74}%;background:#fff;opacity:.92"></i>`).join('')}
+      </div>
+      <div style="position:absolute;left:14px;bottom:12px;color:#fff;font-weight:800;font-size:13px">15 秒草稿 · 第 ${S.sketch+1} 版</div>
+    </div>
+    <div class="row" style="justify-content:space-between;margin-top:16px">
+      <div>
+        <h3>给 ${S.recipient||'TA'} 的生日歌</h3>
+        <div class="sub">温暖流行 · ${S.words||'爱笑、早起'}</div>
+      </div>
+      <button class="iconbtn" style="width:56px;height:56px;font-size:20px;background:var(--acid)" data-play>${S.playing?'❚❚':'▶'}</button>
+    </div>
+    <div class="card" style="margin-top:14px;border-style:dashed;box-shadow:none;background:transparent">
+      <div class="kicker">草稿里已经有的</div>
+      <div class="lyric" style="margin-top:8px">
+        早上六点的厨房<br><span>你总把第一杯水留给我</span>
+      </div>
+    </div>
+    <div style="height:14px"></div>
+    <button class="btn blue" data-go="paywall">做成完整歌曲 · 2 分钟</button>
+    <button class="btn ghost" style="margin-top:10px" data-go="plaza">换个灵感</button>
+  `,
+
+  paywall: () => `
+    <div class="spread" style="margin-top:4px">
+      <div class="iconbtn" data-go="sketch">←</div>
+      <div class="kicker">解锁完整版</div>
+      <div class="iconbtn" data-go="home">✕</div>
+    </div>
+    <h2 class="big" style="margin-top:16px">草稿挺好，<br>把它变成 2 分钟。</h2>
+    <p class="sub">完整歌曲 + 无损下载 + 商用授权，一次买断或订阅。</p>
+
+    <div class="plan ${S.plan==='song'?'on':''}" data-plan="song">
+      <div class="top"><h3 style="${S.plan==='song'?'color:#fff':''}">一首歌</h3><div class="p">￥12</div></div>
+      <div style="font-size:11.5px;opacity:.75;margin-top:2px">买断 · 永久拥有这一首</div>
+      <ul class="checks">
+        <li>完整 2 分钟成曲</li><li>MP3 无损下载</li><li>商用授权文件</li>
+      </ul>
+    </div>
+
+    <div class="plan ${S.plan==='year'?'on':''}" data-plan="year">
+      <div class="top">
+        <h3 style="${S.plan==='year'?'color:#fff':''}">Pro 年付</h3>
+        <div class="p">￥198</div>
+      </div>
+      <div class="row" style="margin-top:4px;gap:8px">
+        <span class="badge">省 45%</span>
+        <span style="font-size:11.5px;opacity:.75">每年 ≈ 40 首完整歌</span>
+      </div>
+      <ul class="checks">
+        <li>无限完整歌曲</li><li>无损 + 商用授权</li><li>优先生成、去水印</li>
+      </ul>
+    </div>
+
+    <div style="height:16px"></div>
+    <button class="btn coral" data-go="song">${S.plan==='song'?'￥12 解锁这一首':'开始 7 天免费试用'}</button>
+    <p class="sub" style="text-align:center;margin-top:10px;font-size:11px">
+      试用结束前 24 小时可随时取消 · 条款 / 隐私
+    </p>
+  `,
+
+  song: () => `
+    <div class="spread" style="margin-top:4px">
+      <div class="iconbtn" data-go="home">←</div>
+      <div class="kicker">你的歌</div>
+      <div class="iconbtn" data-go="collection">⋯</div>
+    </div>
+    <div class="sleeve g1 ${S.playing?'playing':''}" style="margin-top:14px;display:flex;align-items:flex-end;padding:16px">
+      <div style="color:#fff">
+        <div style="font-size:10.5px;letter-spacing:.18em;font-weight:800;opacity:.9">A1 · LYRIA 3</div>
+        <div style="font-size:26px;font-weight:850;letter-spacing:-.03em;line-height:1.05;margin-top:4px">给 Alex 的<br>生日歌</div>
+      </div>
+      <button class="iconbtn" style="position:absolute;right:14px;bottom:14px;width:56px;height:56px;font-size:18px;background:var(--acid)" data-play>${S.playing?'❚❚':'▶'}</button>
+    </div>
+    <div class="row" style="justify-content:space-between;margin-top:14px">
+      <div class="wave" style="flex:1;height:46px;margin:0">
+        ${Array.from({length:34},(_,i)=>`<i style="height:${16+Math.abs(Math.sin(i))*78}%"></i>`).join('')}
+      </div>
+      <div style="font-size:11px;font-weight:800;font-variant-numeric:tabular-nums;margin-left:10px">2:07</div>
+    </div>
+
+    <div class="row" style="gap:8px;margin-top:14px">
+      <button class="chip on">歌词</button><button class="chip">版本 3</button><button class="chip">授权</button>
+    </div>
+
+    <div class="lyric" style="margin-top:14px">
+      <span>— 主歌</span><br>
+      早上六点的厨房<br>
+      你总把第一杯水留给我<br><br>
+      <span>— 副歌</span><br>
+      妈妈，今天我想唱歌给你听<br>
+      唱你那些没说出口的清晨
+    </div>
+
+    <div class="hr"></div>
+    <div class="row" style="gap:10px">
+      <button class="btn blue" style="flex:1" data-go="collection">分享</button>
+      <button class="btn" style="flex:1">下载 MP3</button>
+    </div>
+    <button class="btn ghost" style="margin-top:10px" data-go="build">再来一版</button>
+  `,
+
+  collection: () => `
+    <div class="spread" style="margin-top:6px">
+      <h2 class="big" style="font-size:28px">收藏</h2>
+      <div class="iconbtn" data-go="home">▦</div>
+    </div>
+
+    <div class="bento">
+      <div class="card wide" style="background:var(--ink);color:var(--paper)">
+        <div class="spread">
+          <div>
+            <div class="kicker" style="color:#a9a199">今年送出的歌</div>
+            <div class="num" style="color:var(--acid);margin-top:6px">12</div>
+          </div>
+          <div style="text-align:right">
+            <div class="kicker" style="color:#a9a199">总时长</div>
+            <div style="font-size:20px;font-weight:850;margin-top:8px">25:24</div>
+          </div>
+        </div>
+        <div class="bars">
+          ${[3,5,2,6,4,7,5].map(h=>`<div style="height:${h*12}%;background:var(--acid);border-color:#0000"></div>`).join('')}
+        </div>
+        <div class="kicker" style="color:#a9a199;margin-top:6px">最近 7 天 · 每天写的歌</div>
+      </div>
+
+      <div class="card"><div class="kicker">场合</div><div class="num" style="margin-top:6px">5</div><div style="font-size:12px;font-weight:700">个不同场合</div></div>
+      <div class="card" style="background:var(--acid)"><div class="kicker">最常送</div><div style="font-size:17px;font-weight:850;margin-top:8px">生日</div><div style="font-size:12px;font-weight:700">6 首</div></div>
+    </div>
+
+    <div class="kicker" style="margin:20px 0 4px">全部歌曲</div>
+    ${[
+      ['给 Alex 的生日歌','生日 · 2:07','g1'],
+      ['给妈妈的道谢歌','道谢 · 2:03','g4'],
+      ['我们的一周年','纪念日 · 1:58','g5'],
+      ['给同事的告别歌','就是想说 · 2:11','g2'],
+    ].map(([t,m,g])=>`
+      <button class="card" data-go="song" style="display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin-top:10px;padding:10px;cursor:pointer">
+        <div class="plate ${g}" style="width:54px;height:54px;flex:0 0 54px;border-radius:14px"></div>
+        <div style="flex:1">
+          <div style="font-weight:800;font-size:14.5px">${t}</div>
+          <div style="font-size:11.5px;color:var(--muted);margin-top:2px">${m}</div>
+        </div>
+        <div style="font-size:16px;opacity:.5">›</div>
+      </button>`).join('')}
+  `,
+};
+
+/* ---------------- render ---------------- */
+function render(){
+  const el = document.getElementById('screen');
+  el.className = 'screen fade' + (['onboard','build','sketch','paywall'].includes(S.screen)?' noDock':'');
+  el.innerHTML = (screens[S.screen] || screens.home)();
+  document.getElementById('dockSlot').innerHTML = dock();
+  document.querySelectorAll('.rail button').forEach(b=>{
+    b.classList.toggle('on', b.dataset.go === S.screen);
+  });
+  bindInputs();
+  el.scrollTop = 0;
+}
+
+function bindInputs(){
+  const n = document.getElementById('nameInput');
+  if (n) n.oninput = e => S.recipient = e.target.value;
+  const w = document.getElementById('wordsInput');
+  if (w) w.oninput = e => S.words = e.target.value;
+}
+
+document.addEventListener('click', (e)=>{
+  const t = e.target.closest('[data-go],[data-occasion],[data-filter],[data-vibe],[data-plan],[data-next],[data-play],[data-sketch-regen],[data-occ-pick],[data-word]');
+  if (!t) return;
+
+  if (t.dataset.reset !== undefined) { /* handled by rail */ }
+  if (t.dataset.occasion){
+    S.occasion = t.dataset.occasion;
+    if (!t.dataset.go) { render(); return; }
+  }
+  if (t.dataset.word){
+    S.words = (S.words ? S.words + '、' : '') + t.dataset.word;
+    render(); return;
+  }
+  if (t.dataset.filter){ S.filter = t.dataset.filter; render(); return; }
+  if (t.dataset.vibe){ S.vibe = t.dataset.vibe; render(); return; }
+  if (t.dataset.plan){ S.plan = t.dataset.plan; render(); return; }
+  if (t.dataset.play !== undefined){ S.playing = !S.playing; render(); return; }
+  if (t.dataset.sketchRegen !== undefined){ S.sketch++; S.playing=true; render(); return; }
+  if (t.dataset.occPick !== undefined){ S.step = 1; S.screen='build'; render(); return; }
+  if (t.dataset.next !== undefined){
+    if (S.step < 3) S.step++;
+    else S.screen = 'sketch';
+    render(); return;
+  }
+  if (t.dataset.go){
+    const go = t.dataset.go;
+    if (go === 'reset'){
+      S.screen='onboard'; S.step=1; S.occasion=null; S.recipient=''; S.words=''; S.playing=false; S.plan='year'; S.sketch=0;
+      render(); return;
+    }
+    S.screen = go;
+    if (go === 'build') S.step = S.occasion ? 2 : 1;
+    if (go === 'sketch') S.playing = true;
+    render();
+  }
+});
+
+document.querySelector('.rail').addEventListener('click', (e)=>{
+  const b = e.target.closest('button[data-go]');
+  if (!b) return;
+  const go = b.dataset.go;
+  if (go === 'reset'){
+    S.screen='onboard'; S.step=1; S.occasion=null; S.recipient=''; S.words=''; S.playing=false; S.plan='year'; S.sketch=0;
+  } else {
+    S.screen = go;
+    if (go === 'build') S.step = S.occasion ? 2 : 1;
+    if (go === 'sketch') S.playing = true;
+  }
+  render();
+});
+
+// clock
+setInterval(()=>{
+  const d = new Date();
+  document.getElementById('clock').textContent =
+    String(d.getHours()).padStart(2,'0') + ':' + String(d.getMinutes()).padStart(2,'0');
+}, 1000);
+
+render();
+</script>
+</body>
+</html>

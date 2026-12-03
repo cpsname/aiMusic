@@ -1,0 +1,331 @@
+﻿dart.exe : Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+所在位置 行:1 字符: 354
++ ... .snapshot'; & $dart $snap test tool\preview\design_preview_test.dart  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flutter assets ...st this source!:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 99.0.0 (111.0.0 available)
+  analyzer 12.1.0 (14.7.0 available)
+  cli_util 0.5.2 (0.6.2 available)
+  coverage 1.15.1 (1.16.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  dart_style 3.1.8 (3.1.14 available)
+  device_info_plus 12.3.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  flutter_secure_storage 10.3.4 (11.2.0 available)
+  flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+  flutter_secure_storage_windows 4.1.0 (4.2.2 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  melos 7.8.2 (8.10.1 available)
+  package_config 2.2.0 (3.0.0 available)
+  package_info_plus 8.3.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  pigeon 27.3.0 (30.0.4 available)
+  pub_updater 0.5.0 (0.6.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  test 1.31.1 (1.33.0 available)
+  test_api 0.7.12 (0.7.15 available)
+  test_core 0.6.18 (0.6.21 available)
+  win32 5.15.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+Got dependencies!
+26 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/7277work/其它/aiMusic/tool/preview/design_preview_test.dart
+00:00 +0: P01 preview
+00:02 +1: P02a preview
+00:03 +2: P01-inspirations preview
+00:03 +3: P02b preview
+00:04 +4: P02c preview
+00:05 +5: P02 preview
+00:06 +6: P01-picked preview
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: Too many elements
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:696:24)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      reveal (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/support/music_harness.dart:1084:16)
+#4      pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:65:13)
+#5      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/tool/preview/design_preview_test.dart:28:27)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  P01-picked preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:07 +6 -1: P01-picked preview [E]
+  Test failed. See exception logs above.
+  The test description was: P01-picked preview
+  
+00:07 +6 -1: P03 preview
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:84:20)
+<asynchronous suspension>
+#13     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/tool/preview/design_preview_test.dart:28:7)
+<asynchronous suspension>
+#14     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#15     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  P03 preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +6 -2: P03 preview [E]
+  Test failed. See exception logs above.
+  The test description was: P03 preview
+  
+00:08 +6 -2: P01-options preview
+00:08 +7 -2: P03-options preview
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:114:20)
+<asynchronous suspension>
+#13     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/tool/preview/design_preview_test.dart:28:7)
+<asynchronous suspension>
+#14     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#15     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  P03-options preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:09 +7 -3: P03-options preview [E]
+  Test failed. See exception logs above.
+  The test description was: P03-options preview
+  
+00:09 +7 -3: P01-keyboard preview
+00:10 +8 -3: P03-keyboard preview
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:145:20)
+<asynchronous suspension>
+#13     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/tool/preview/design_preview_test.dart:28:7)
+<asynchronous suspension>
+#14     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#15     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  P03-keyboard preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:11 +8 -4: P03-keyboard preview [E]
+  Test failed. See exception logs above.
+  The test description was: P03-keyboard preview
+  
+00:11 +8 -4: P03a preview
+00:11 +9 -4: P04 preview
+00:12 +10 -4: P05 preview
+00:12 +11 -4: P06 preview
+00:13 +12 -4: P07 preview
+00:13 +13 -4: P08 preview
+00:14 +14 -4: P09 preview
+00:15 +15 -4: P10 preview
+00:16 +16 -4: P11 preview
+00:16 +17 -4: P12 preview
+00:17 +18 -4: P13 preview
+00:18 +19 -4: P14 preview
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 8c8847ea-8ba5-48be-bfca-e77f88138051
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796110823
+[http]     X-Nonce: 419a211a-8ea4-4fe8-bfa4-60f00e8dcaec
+[http]     X-App-Signature: 25a0255def3377e4dd44f14c77b169f67c43bacf348103e2a6842b9b4db12e22
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:18 +20 -4: P15 preview
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 67694bcd-8478-4f42-9533-7d9ef969d558
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796110824
+[http]     X-Nonce: ba5b89a2-8b5b-4c09-baab-0fd357a83219
+[http]     X-App-Signature: e5d99cc2f9c378886364f8d4e218e57e074e27dd9089162f52298e47d7df2178
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:19 +21 -4: P16 preview
+00:20 +22 -4: P17 preview
+00:20 +23 -4: P19 preview
+00:21 +24 -4: P20 preview
+00:21 +25 -4: P21 preview
+00:22 +26 -4: P22 preview
+00:23 +27 -4: P23 preview
+00:24 +28 -4: P24 preview
+00:25 +29 -4: P25 preview
+00:25 +30 -4: P26 preview
+00:26 +31 -4: P27 preview
+00:27 +32 -4: P28 preview
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:389:20)
+<asynchronous suspension>
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/tool/preview/design_preview_test.dart:28:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  P28 preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +32 -5: P28 preview [E]
+  Test failed. See exception logs above.
+  The test description was: P28 preview
+  
+00:27 +32 -5: P29 preview
+00:28 +33 -5: P30 preview
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 3af9fafa-9d21-495c-9805-fd779dd42715
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796110833
+[http]     X-Nonce: 2c3e1679-8f43-4b31-b39e-b7c4d5f75bb7
+[http]     X-App-Signature: 07f103cc8a2d62170b86b215291ea3b3e0d526e95cdbd4e5258f6abf70915e2d
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:28 +34 -5: P18 preview
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.state (package:flutter_test/src/controller.dart:932:42)
+#2      WidgetTester.showKeyboard.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1125:42)
+#5      TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#6      WidgetTester.showKeyboard (package:flutter_test/src/widget_tester.dart:1124:27)
+#7      WidgetTester.enterText.<anonymous closure> (package:flutter_test/src/widget_tester.dart:1160:13)
+#10     TestAsyncUtils.guard (package:flutter_test/src/test_async_utils.dart:74:41)
+#11     WidgetTester.enterText (package:flutter_test/src/widget_tester.dart:1159:27)
+#12     pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:425:20)
+<asynchronous suspension>
+#13     main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/tool/preview/design_preview_test.dart:28:7)
+<asynchronous suspension>
+#14     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#15     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 5 frames from dart:async and package:stack_trace)
+
+The test description was:
+  P18 preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:30 +34 -6: P18 preview [E]
+  Test failed. See exception logs above.
+  The test description was: P18 preview
+  
+00:30 +34 -6: P31 lyrics preview
+00:30 +35 -6: P32 compose preview
+00:30 +36 -6: P33 plaza preview
+00:31 +37 -6: P35 bench preview
+00:32 +38 -6: P34 collection preview
+00:32 +39 -6: Some tests failed.
+
+Failing tests:
+  C:/7277work/其它/aiMusic/tool/preview/design_preview_test.dart: P01-picked preview
+  C:/7277work/其它/aiMusic/tool/preview/design_preview_test.dart: P03 preview
+  C:/7277work/其它/aiMusic/tool/preview/design_preview_test.dart: P03-keyboard preview
+  C:/7277work/其它/aiMusic/tool/preview/design_preview_test.dart: P03-options preview
+  ... and 2 more

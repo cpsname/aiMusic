@@ -1,0 +1,234 @@
+﻿dart.exe : Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+所在位置 行:1 字符: 551
++ ...  $_.Line }; & $dart $snap test tool\preview\design_preview_test.dart  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Flutter assets ...st this source!:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Resolving dependencies...
+Downloading packages...
+  _fe_analyzer_shared 99.0.0 (111.0.0 available)
+  analyzer 12.1.0 (14.7.0 available)
+  archive 4.6.0 (4.7.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  built_value 8.13.0 (8.13.1 available)
+  cli_util 0.5.2 (0.6.2 available)
+  code_assets 2.1.0 (2.2.0 available)
+  coverage 1.15.1 (1.16.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  cupertino_ui 1.1.6 (1.1.7 available)
+  dart_style 3.1.8 (3.1.14 available)
+  device_info_plus 12.3.0 (13.3.0 available)
+  device_info_plus_platform_interface 7.0.3 (8.1.0 available)
+  flutter_riverpod 3.4.3 (3.5.0 available)
+  flutter_secure_storage 10.3.4 (11.2.0 available)
+  flutter_secure_storage_darwin 0.3.2 (0.4.3 available)
+  flutter_secure_storage_windows 4.1.0 (4.2.2 available)
+  go_router 18.1.2 (18.1.5 available)
+  image 4.12.0 (4.13.1 available)
+  image_picker_ios 0.8.13+14 (0.8.13+16 available)
+  in_app_purchase_storekit 0.4.16 (0.4.17 available)
+  jni 1.1.2 (1.2.1 available)
+  jni_flutter 1.0.4+1 (1.1.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.10.0 (1.12.0 available)
+  melos 7.8.2 (8.10.1 available)
+  native_toolchain_c 0.19.5 (0.19.6 available)
+  objective_c 9.6.2 (9.6.4 available)
+  package_config 2.2.0 (3.0.0 available)
+  package_info_plus 8.3.1 (10.2.2 available)
+  package_info_plus_platform_interface 3.2.1 (4.1.0 available)
+  pigeon 27.3.0 (30.0.4 available)
+  pub_updater 0.5.0 (0.6.0 available)
+  riverpod 3.4.3 (3.5.0 available)
+  share_plus 12.0.2 (13.3.1 available)
+  share_plus_platform_interface 6.1.0 (7.2.0 available)
+  shared_preferences_android 2.5.4 (2.5.5 available)
+  shared_preferences_foundation 2.6.1 (2.6.2 available)
+  sqflite 2.4.5 (2.4.6 available)
+  sqflite_android 2.4.5 (2.4.6 available)
+  sqflite_common 2.5.14 (2.5.17 available)
+  sqflite_common_ffi 2.4.5 (2.4.7 available)
+  sqflite_darwin 2.4.4+1 (2.4.6 available)
+  sqflite_platform_interface 2.4.3 (2.4.4 available)
+  sqlite3 3.8.0 (3.9.2 available)
+  synchronized 3.5.0 (3.6.1+1 available)
+  test 1.31.1 (1.33.0 available)
+  test_api 0.7.12 (0.7.15 available)
+  test_core 0.6.18 (0.6.21 available)
+  url_launcher_android 6.3.33 (6.3.35 available)
+  video_player_android 2.12.2 (2.13.0 available)
+  video_player_avfoundation 2.12.3 (2.12.5 available)
+  win32 5.15.0 (6.4.0 available)
+  win32_registry 2.1.0 (3.0.3 available)
+Got dependencies!
+55 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/7277work/其它/aiMusic/tool/preview/design_preview_test.dart
+00:00 +0: P01 preview
+00:02 +1: P02a preview
+00:03 +2: P01-inspirations preview
+00:04 +3: P02b preview
+00:05 +4: P02c preview
+00:06 +5: P02 preview
+00:07 +6: P01-picked preview
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.first (dart:core/iterable.dart:663:7)
+#1      _FirstFinderMixin.filter (package:flutter_test/src/finders.dart:1383:28)
+#3      _AncestorFinderMixin.allCandidates (package:flutter_test/src/finders.dart:1857:49)
+#4      FinderBase.evaluate (package:flutter_test/src/finders.dart:1030:76)
+#5      WidgetController.widgetList (package:flutter_test/src/controller.dart:848:19)
+#6      WidgetController._maybeViewOf (package:flutter_test/src/controller.dart:795:34)
+#7      WidgetController.tap (package:flutter_test/src/controller.dart:1078:31)
+#8      pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:66:20)
+<asynchronous suspension>
+#9      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/tool/preview/design_preview_test.dart:28:7)
+<asynchronous suspension>
+#10     testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#11     TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided 2 frames from dart:async-patch and package:stack_trace)
+
+The test description was:
+  P01-picked preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:08 +6 -1: P01-picked preview [E]
+  Test failed. See exception logs above.
+  The test description was: P01-picked preview
+  
+00:08 +6 -1: P03 preview
+00:09 +7 -1: P01-options preview
+00:10 +8 -1: P03-options preview
+00:11 +9 -1: P01-keyboard preview
+00:12 +10 -1: P03-keyboard preview
+00:13 +11 -1: P03a preview
+00:14 +12 -1: P04 preview
+00:14 +13 -1: P05 preview
+00:14 +14 -1: P06 preview
+00:15 +15 -1: P07 preview
+00:16 +16 -1: P08 preview
+00:16 +17 -1: P09 preview
+00:17 +18 -1: P10 preview
+00:18 +19 -1: P11 preview
+00:18 +20 -1: P12 preview
+00:19 +21 -1: P13 preview
+00:19 +22 -1: P14 preview
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 584110b2-40d8-44cd-b0ff-69f3166b777f
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796106239
+[http]     X-Nonce: 6a5204e4-8992-4d99-a9aa-0872b8bf0a2b
+[http]     X-App-Signature: c4256c55875805c6afaa848081aad2442042286f6de5572e93d1b24cac58d5fb
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:20 +23 -1: P15 preview
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: a625ce05-78f4-4049-abe4-786e3b022b3e
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796106240
+[http]     X-Nonce: 7b19f6f1-8047-40ba-b37c-72aa713d0490
+[http]     X-App-Signature: 99034874708ad241cfa2eaf23f24c52444de9bc1992d9ee3e1ea2e6a948da53d
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:20 +24 -1: P16 preview
+00:21 +25 -1: P17 preview
+00:21 +26 -1: P19 preview
+00:22 +27 -1: P20 preview
+00:23 +28 -1: P21 preview
+00:23 +29 -1: P22 preview
+00:24 +30 -1: P23 preview
+00:25 +31 -1: P24 preview
+00:25 +32 -1: P25 preview
+00:26 +33 -1: P26 preview
+00:26 +34 -1: P27 preview
+00:27 +35 -1: P28 preview
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      pageCases.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/test/pages/page_goldens_test.dart:389:20)
+<asynchronous suspension>
+#4      main.<anonymous closure> (file:///C:/7277work/%E5%85%B6%E5%AE%83/aiMusic/tool/preview/design_preview_test.dart:28:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  P28 preview
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:27 +35 -2: P28 preview [E]
+  Test failed. See exception logs above.
+  The test description was: P28 preview
+  
+00:27 +35 -2: P29 preview
+00:28 +36 -2: P30 preview
+[http] → POST /app/init
+[http]     content-type: application/json
+[http]     X-Device-ID: 4fd103c2-ae6b-4224-ac53-134a1740fc83
+[http]     X-Platform: ios
+[http]     X-App-Version: 1.0.0
+[http]     X-App-Build: 1
+[http]     X-Os-Version: 26.0
+[http]     X-Device-Model: iPhone
+[http]     X-Language: en-US
+[http]     X-Timezone: +08:00
+[http]     X-Distribution-Code: 
+[http]     X-Timestamp: 1796106248
+[http]     X-Nonce: 5c4cc389-dafe-432d-ae8c-66cc028f1f8d
+[http]     X-App-Signature: 30c3f457c98978aac8815e08ea72f539ac3a34c20287994d3ae78f599ce84dea
+[http]     body: {"distribution_code":"","client_version":"1.0.0"}
+[http] ✗ 400 /app/init (This exception was thrown because the response has a status code of 400 and RequestOptions.validateStatus was configured to throw for this status code.
+The status code of 400 has the following meaning: "Client error - the request contains bad syntax or cannot be fulfilled"
+Read more about status codes at https://developer.mozilla.org/en-US/docs/Web/HTTP/Status
+In order to resolve this exception you typically have either to verify and fix your request code or you have to fix the server code.
+)
+[http]     body: 
+00:28 +37 -2: P18 preview
+00:29 +38 -2: P31 lyrics preview
+00:29 +39 -2: P32 compose preview
+00:30 +40 -2: Some tests failed.
+
+Failing tests:
+  C:/7277work/其它/aiMusic/tool/preview/design_preview_test.dart: P01-picked preview
+  C:/7277work/其它/aiMusic/tool/preview/design_preview_test.dart: P28 preview

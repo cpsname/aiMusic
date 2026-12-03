@@ -1,0 +1,22 @@
+#!/bin/sh
+# Refuses to commit files that are never source: Finder metadata, build and
+# package caches, logs, compiled artefacts. `.gitignore` only stops untracked
+# files, so tracked junk (added before a rule existed) would otherwise slip
+# through forever.
+set -e
+
+staged=$(git diff --cached --name-only --diff-filter=ACM)
+if [ -z "$staged" ]; then
+  exit 0
+fi
+
+bad=$(printf '%s\n' "$staged" | grep -E \
+  '(^|/)\.DS_Store$|(^|/)\._|(^|/)\.dart_tool/|(^|/)build/|(^|/)Pods/|(^|/)ephemeral/|\.pyc$|(^|/)__pycache__/|\.log$|(^|/)\.idea/|(^|/)xcuserdata/' \
+  || true)
+
+if [ -n "$bad" ]; then
+  echo "pre-commit: refusing to commit non-source files:" >&2
+  printf '%s\n' "$bad" >&2
+  echo "Unstage them with: git rm --cached <path>" >&2
+  exit 1
+fi
